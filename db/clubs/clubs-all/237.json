@@ -34,7 +34,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 400,
       "resourceId": 70007,
       "assetId": 70007
     },
@@ -68,7 +68,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 71176,
       "assetId": 71176
     },
@@ -103,7 +103,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 550,
       "resourceId": 71781,
       "assetId": 71781
     },
@@ -146,7 +146,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 72754,
       "assetId": 72754
     },
@@ -221,7 +221,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 550,
       "resourceId": 75150,
       "assetId": 75150
     },
@@ -293,7 +293,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 400,
       "resourceId": 82746,
       "assetId": 82746
     },
@@ -333,7 +333,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 82948,
       "assetId": 82948
     },
@@ -491,7 +491,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 850,
       "resourceId": 245158,
       "assetId": 245158
     },
@@ -580,7 +580,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 252144,
       "assetId": 252144
     },
@@ -623,7 +623,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 254262,
       "assetId": 254262
     },
@@ -709,7 +709,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 255634,
       "assetId": 255634
     },
@@ -789,7 +789,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 258015,
       "assetId": 258015
     },
@@ -883,7 +883,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 266245,
       "assetId": 266245
     },
@@ -956,7 +956,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 270865,
       "assetId": 270865
     },
@@ -992,7 +992,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 276471,
       "assetId": 276471
     },
@@ -1030,7 +1030,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 277971,
       "assetId": 277971
     },
@@ -1238,6 +1238,68 @@
       "price": 11750,
       "resourceId": 50586465,
       "assetId": 254817
+    },
+    "50597893": {
+      "name": "Nestory Irankunda",
+      "cardName": "Irankunda",
+      "originalVersionId": "33",
+      "clubId": 237,
+      "leagueId": 308,
+      "countryId": 195,
+      "versionId": "33",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        2,
+        20,
+        21,
+        25,
+        3
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        95,
+        83,
+        82,
+        84,
+        50,
+        83
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 25450,
+      "price": 0,
+      "resourceId": 50597893,
+      "assetId": 266245
     }
   }
 }
