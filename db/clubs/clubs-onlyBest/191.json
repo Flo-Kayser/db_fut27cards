@@ -107,7 +107,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 71261,
       "assetId": 71261
     },
@@ -145,7 +145,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 400,
       "resourceId": 72975,
       "assetId": 72975
     },
@@ -262,43 +262,6 @@
       "price": 400,
       "resourceId": 75825,
       "assetId": 75825
-    },
-    "77376": {
-      "name": "Bartosz Mazurek",
-      "cardName": "Mazurek",
-      "originalVersionId": "0",
-      "clubId": 191,
-      "leagueId": 80,
-      "countryId": 37,
-      "versionId": "2001",
-      "rating": 67,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 3,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        31,
-        33
-      ],
-      "attributes": [
-        75,
-        60,
-        61,
-        70,
-        47,
-        51
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 77376,
-      "assetId": 77376
     },
     "79917": {
       "name": "Enrique Aguilar",
@@ -566,7 +529,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 212002,
       "assetId": 212002
     },
@@ -681,7 +644,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 239016,
       "assetId": 239016
     },
@@ -758,7 +721,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 260020,
       "assetId": 260020
     },
@@ -883,7 +846,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 267862,
       "assetId": 267862
     },
@@ -962,7 +925,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 269084,
       "assetId": 269084
     },
@@ -1039,7 +1002,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 274445,
       "assetId": 274445
     },
@@ -1114,9 +1077,63 @@
         56
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 277668,
       "assetId": 277668
+    },
+    "50409024": {
+      "name": "Bartosz Mazurek",
+      "cardName": "Mazurek",
+      "originalVersionId": "8",
+      "clubId": 191,
+      "leagueId": 80,
+      "countryId": 37,
+      "versionId": "8",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        0,
+        11,
+        17,
+        22
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        149
+      ],
+      "attributes": [
+        85,
+        82,
+        82,
+        84,
+        78,
+        80
+      ],
+      "hasDynamicImage": true,
+      "price": 17000,
+      "resourceId": 50409024,
+      "assetId": 77376
     },
     "50577389": {
       "name": "Jesper Lindstrøm",

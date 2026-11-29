@@ -65,7 +65,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 76740,
       "assetId": 76740
     },
@@ -176,7 +176,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 212602,
       "assetId": 212602
     },
@@ -298,49 +298,9 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 235945,
       "assetId": 235945
-    },
-    "237034": {
-      "name": "Cucho Hernández",
-      "cardName": "Cucho Hernández",
-      "originalVersionId": "0",
-      "clubId": 449,
-      "leagueId": 53,
-      "countryId": 56,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        5
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        32,
-        41,
-        42,
-        43
-      ],
-      "attributes": [
-        81,
-        78,
-        75,
-        81,
-        45,
-        78
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 237034,
-      "assetId": 237034
     },
     "241184": {
       "name": "Junior Firpo",
@@ -374,7 +334,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 1000,
       "resourceId": 241184,
       "assetId": 241184
     },
@@ -457,7 +417,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 246606,
       "assetId": 246606
     },
@@ -581,7 +541,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 252324,
       "assetId": 252324
     },
@@ -623,7 +583,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 252865,
       "assetId": 252865
     },
@@ -665,7 +625,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 255475,
       "assetId": 255475
     },
@@ -741,7 +701,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 264432,
       "assetId": 264432
     },
@@ -858,7 +818,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 273849,
       "assetId": 273849
     },
@@ -898,6 +858,53 @@
       "price": 700,
       "resourceId": 277537,
       "assetId": 277537
+    },
+    "50568682": {
+      "name": "Cucho Hernández",
+      "cardName": "Cucho Hernández",
+      "originalVersionId": "8",
+      "clubId": 449,
+      "leagueId": 53,
+      "countryId": 56,
+      "versionId": "8",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        25,
+        4,
+        5
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        86,
+        79,
+        84,
+        50,
+        81
+      ],
+      "hasDynamicImage": true,
+      "price": 18000,
+      "resourceId": 50568682,
+      "assetId": 237034
     },
     "50577550": {
       "name": "Troy Parrott",
@@ -941,7 +948,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 17500,
       "resourceId": 50577550,
       "assetId": 245902
     },
@@ -1094,7 +1101,7 @@
         67
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 77500,
+      "sbcPrice": 96700,
       "price": 0,
       "resourceId": 117638293,
       "assetId": 197781

@@ -1,6 +1,53 @@
 {
   "clubName": "Real Betis",
   "players": {
+    "50568682": {
+      "name": "Cucho Hernández",
+      "cardName": "Cucho Hernández",
+      "originalVersionId": "8",
+      "clubId": 449,
+      "leagueId": 53,
+      "countryId": 56,
+      "versionId": "8",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        25,
+        4,
+        5
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        86,
+        79,
+        84,
+        50,
+        81
+      ],
+      "hasDynamicImage": true,
+      "price": 18000,
+      "resourceId": 50568682,
+      "assetId": 237034
+    },
     "50577550": {
       "name": "Troy Parrott",
       "cardName": "Parrott",
@@ -43,7 +90,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 17500,
       "resourceId": 50577550,
       "assetId": 245902
     },
@@ -196,7 +243,7 @@
         67
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 77500,
+      "sbcPrice": 96700,
       "price": 0,
       "resourceId": 117638293,
       "assetId": 197781
