@@ -42,7 +42,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 10250,
+    "price": 9800,
     "resourceId": 50403898,
     "assetId": 72250
   },
@@ -98,7 +98,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 19250,
+    "price": 19750,
     "resourceId": 50410197,
     "assetId": 78549
   },
@@ -148,9 +148,95 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 18750,
     "resourceId": 50413981,
     "assetId": 82333
+  },
+  "50414616": {
+    "name": "Alysson",
+    "cardName": "Alysson",
+    "originalVersionId": "62",
+    "clubId": 2,
+    "leagueId": 13,
+    "countryId": 54,
+    "versionId": "62",
+    "rating": 73,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "RM",
+    "possiblePositions": [
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      21,
+      23,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      135,
+      136,
+      137
+    ],
+    "attributes": [
+      83,
+      70,
+      73,
+      76,
+      36,
+      68
+    ],
+    "hasDynamicImage": true,
+    "price": 18750,
+    "resourceId": 50414616,
+    "assetId": 82968
+  },
+  "50417754": {
+    "name": "Hamza Abdelkarim",
+    "cardName": "Abdelkarim",
+    "originalVersionId": "62",
+    "clubId": 241,
+    "leagueId": 53,
+    "countryId": 111,
+    "versionId": "62",
+    "rating": 73,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      4,
+      7
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      84,
+      70,
+      58,
+      71,
+      26,
+      74
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 50417754,
+    "assetId": 86106
   },
   "50418505": {
     "name": "Alessandro Longoni",
@@ -187,9 +273,48 @@
       66
     ],
     "hasDynamicImage": true,
-    "price": 11250,
+    "price": 9000,
     "resourceId": 50418505,
     "assetId": 86857
+  },
+  "50535894": {
+    "name": "Marcus Bettinelli",
+    "cardName": "Bettinelli",
+    "originalVersionId": "62",
+    "clubId": 10,
+    "leagueId": 13,
+    "countryId": 14,
+    "versionId": "62",
+    "rating": 72,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      30,
+      33
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      71,
+      71,
+      70,
+      72,
+      33,
+      72
+    ],
+    "hasDynamicImage": false,
+    "price": 7900,
+    "resourceId": 50535894,
+    "assetId": 204246
   },
   "50578973": {
     "name": "Cade Cowell",
@@ -241,7 +366,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 8300,
+    "price": 8900,
     "resourceId": 50578973,
     "assetId": 247325
   },
@@ -292,9 +417,262 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 10500,
+    "price": 10000,
     "resourceId": 50585403,
     "assetId": 253755
+  },
+  "50608354": {
+    "name": "Antonio Vergara",
+    "cardName": "Vergara",
+    "originalVersionId": "62",
+    "clubId": 48,
+    "leagueId": 31,
+    "countryId": 27,
+    "versionId": "62",
+    "rating": 72,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      2,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134
+    ],
+    "attributes": [
+      79,
+      70,
+      71,
+      75,
+      50,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 9900,
+    "resourceId": 50608354,
+    "assetId": 276706
+  },
+  "50609709": {
+    "name": "Tidiam Gomis",
+    "cardName": "Gomis",
+    "originalVersionId": "62",
+    "clubId": 112172,
+    "leagueId": 19,
+    "countryId": 18,
+    "versionId": "62",
+    "rating": 72,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "LM",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      12,
+      20,
+      25
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      84,
+      69,
+      67,
+      76,
+      35,
+      61
+    ],
+    "hasDynamicImage": true,
+    "price": 11000,
+    "resourceId": 50609709,
+    "assetId": 278061
+  },
+  "50610904": {
+    "name": "Théo",
+    "cardName": "Théo",
+    "originalVersionId": "62",
+    "clubId": 1867,
+    "leagueId": 54,
+    "countryId": 18,
+    "versionId": "62",
+    "rating": 72,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CDM",
+      "CM",
+      "ST"
+    ],
+    "playStyles": [
+      11,
+      20,
+      22
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144,
+      149
+    ],
+    "attributes": [
+      76,
+      73,
+      71,
+      72,
+      65,
+      72
+    ],
+    "hasDynamicImage": true,
+    "price": 9600,
+    "resourceId": 50610904,
+    "assetId": 279256
+  },
+  "67182160": {
+    "name": "Nosa Edward Obaretin",
+    "cardName": "Obaretin",
+    "originalVersionId": "62",
+    "clubId": 217,
+    "leagueId": 16,
+    "countryId": 27,
+    "versionId": "62",
+    "rating": 71,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB"
+    ],
+    "playStyles": [
+      15,
+      17,
+      19
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      148
+    ],
+    "attributes": [
+      72,
+      39,
+      54,
+      62,
+      73,
+      80
+    ],
+    "hasDynamicImage": true,
+    "price": 7600,
+    "resourceId": 67182160,
+    "assetId": 73296
+  },
+  "67192245": {
+    "name": "Souza",
+    "cardName": "Souza",
+    "originalVersionId": "62",
+    "clubId": 236,
+    "leagueId": 308,
+    "countryId": 54,
+    "versionId": "62",
+    "rating": 72,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "LB",
+    "possiblePositions": [
+      "LB",
+      "LM"
+    ],
+    "playStyles": [
+      16,
+      20,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      107,
+      108,
+      109,
+      110,
+      127,
+      128,
+      129,
+      130,
+      147
+    ],
+    "attributes": [
+      83,
+      48,
+      68,
+      72,
+      70,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 11250,
+    "resourceId": 67192245,
+    "assetId": 83381
   },
   "67316655": {
     "name": "Yussuf Poulsen",
@@ -334,7 +712,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 11250,
+    "price": 9000,
     "resourceId": 67316655,
     "assetId": 207791
   },
@@ -393,7 +771,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 7000,
+    "price": 8200,
     "resourceId": 117682450,
     "assetId": 241938
   }

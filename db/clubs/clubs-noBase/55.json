@@ -1,4 +1,49 @@
 {
   "clubName": "Udinese Calcio",
-  "players": {}
+  "players": {
+    "67306309": {
+      "name": "David Alaba",
+      "cardName": "Alaba",
+      "originalVersionId": "33",
+      "clubId": 55,
+      "leagueId": 31,
+      "countryId": 4,
+      "versionId": "33",
+      "rating": 87,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB"
+      ],
+      "playStyles": [
+        14,
+        16,
+        17,
+        3,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        111,
+        112,
+        113,
+        148
+      ],
+      "attributes": [
+        81,
+        75,
+        86,
+        83,
+        88,
+        84
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 17000,
+      "price": 0,
+      "resourceId": 67306309,
+      "assetId": 197445
+    }
+  }
 }

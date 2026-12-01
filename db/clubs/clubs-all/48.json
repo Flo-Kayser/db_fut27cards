@@ -33,7 +33,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 1100,
       "resourceId": 79270,
       "assetId": 79270
     },
@@ -70,7 +70,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 80283,
       "assetId": 80283
     },
@@ -114,7 +114,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 3700,
+      "price": 4000,
       "resourceId": 192985,
       "assetId": 192985
     },
@@ -235,7 +235,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 800,
       "resourceId": 216435,
       "assetId": 216435
     },
@@ -274,7 +274,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 217870,
       "assetId": 217870
     },
@@ -345,7 +345,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 224836,
       "assetId": 224836
     },
@@ -459,7 +459,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 236632,
       "assetId": 236632
     },
@@ -500,7 +500,7 @@
         86
       ],
       "hasDynamicImage": false,
-      "price": 5800,
+      "price": 5000,
       "resourceId": 237238,
       "assetId": 237238
     },
@@ -617,7 +617,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 1500,
+      "price": 1600,
       "resourceId": 242578,
       "assetId": 242578
     },
@@ -692,7 +692,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 244263,
       "assetId": 244263
     },
@@ -730,7 +730,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 245992,
       "assetId": 245992
     },
@@ -845,7 +845,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 2000,
+      "price": 2500,
       "resourceId": 268474,
       "assetId": 268474
     },
@@ -881,7 +881,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 276706,
       "assetId": 276706
     },
@@ -915,7 +915,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 850,
       "resourceId": 277244,
       "assetId": 277244
     },
@@ -986,7 +986,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 278319,
       "assetId": 278319
     },
@@ -1036,7 +1036,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 14000,
+      "price": 13750,
       "resourceId": 50524633,
       "assetId": 192985
     },
@@ -1085,7 +1085,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 14000,
       "resourceId": 50558884,
       "assetId": 227236
     },
@@ -1141,7 +1141,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 99500,
+      "price": 88500,
       "resourceId": 50568886,
       "assetId": 237238
     },
@@ -1182,9 +1182,56 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 15250,
+      "price": 14750,
       "resourceId": 50591047,
       "assetId": 259399
+    },
+    "50608354": {
+      "name": "Antonio Vergara",
+      "cardName": "Vergara",
+      "originalVersionId": "62",
+      "clubId": 48,
+      "leagueId": 31,
+      "countryId": 27,
+      "versionId": "62",
+      "rating": 72,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM"
+      ],
+      "playStyles": [
+        11,
+        2,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134
+      ],
+      "attributes": [
+        79,
+        70,
+        71,
+        75,
+        50,
+        70
+      ],
+      "hasDynamicImage": true,
+      "price": 9900,
+      "resourceId": 50608354,
+      "assetId": 276706
     },
     "84079065": {
       "name": "Kevin De Bruyne",

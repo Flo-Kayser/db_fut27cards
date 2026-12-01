@@ -40,7 +40,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 73398,
       "assetId": 73398
     },
@@ -119,7 +119,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 79107,
       "assetId": 79107
     },
@@ -265,7 +265,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 600,
       "resourceId": 185427,
       "assetId": 185427
     },
@@ -305,7 +305,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 204638,
       "assetId": 204638
     },
@@ -342,7 +342,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 2300,
+      "price": 1400,
       "resourceId": 222331,
       "assetId": 222331
     },
@@ -469,7 +469,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 800,
       "resourceId": 236703,
       "assetId": 236703
     },
@@ -511,7 +511,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 240709,
       "assetId": 240709
     },
@@ -599,7 +599,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 257876,
       "assetId": 257876
     },
@@ -680,7 +680,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 262042,
       "assetId": 262042
     },
@@ -801,51 +801,9 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 400,
       "resourceId": 277887,
       "assetId": 277887
-    },
-    "278061": {
-      "name": "Tidiam Gomis",
-      "cardName": "Gomis",
-      "originalVersionId": "0",
-      "clubId": 112172,
-      "leagueId": 19,
-      "countryId": 18,
-      "versionId": "2001",
-      "rating": 71,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW",
-        "RM",
-        "RW",
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        26,
-        27,
-        30,
-        39,
-        42
-      ],
-      "attributes": [
-        82,
-        63,
-        62,
-        73,
-        33,
-        58
-      ],
-      "hasDynamicImage": false,
-      "price": 300,
-      "resourceId": 278061,
-      "assetId": 278061
     },
     "50403898": {
       "name": "Abdoul Koné",
@@ -890,7 +848,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 10250,
+      "price": 9800,
       "resourceId": 50403898,
       "assetId": 72250
     },
@@ -930,7 +888,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 31000,
+      "price": 25750,
       "resourceId": 50574527,
       "assetId": 242879
     },
@@ -978,7 +936,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 24750,
+      "price": 20500,
       "resourceId": 50593786,
       "assetId": 262138
     },
@@ -1188,6 +1146,66 @@
       "price": 0,
       "resourceId": 50607864,
       "assetId": 276216
+    },
+    "50609709": {
+      "name": "Tidiam Gomis",
+      "cardName": "Gomis",
+      "originalVersionId": "62",
+      "clubId": 112172,
+      "leagueId": 19,
+      "countryId": 18,
+      "versionId": "62",
+      "rating": 72,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        12,
+        20,
+        25
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        84,
+        69,
+        67,
+        76,
+        35,
+        61
+      ],
+      "hasDynamicImage": true,
+      "price": 11000,
+      "resourceId": 50609709,
+      "assetId": 278061
     },
     "50610461": {
       "name": "Marc Guiu",
