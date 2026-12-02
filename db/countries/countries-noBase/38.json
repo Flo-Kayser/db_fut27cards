@@ -41,7 +41,7 @@
     ],
     "hasDynamicImage": false,
     "sbcPrice": 216900,
-    "price": 40750,
+    "price": 41250,
     "resourceId": 1025,
     "assetId": 1025
   },
@@ -84,7 +84,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 150000,
+    "price": 165000,
     "resourceId": 3622,
     "assetId": 3622
   },
@@ -132,7 +132,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 250000,
+    "price": 254000,
     "resourceId": 5589,
     "assetId": 5589
   },
@@ -181,7 +181,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 104000,
+    "price": 99500,
     "resourceId": 20775,
     "assetId": 20775
   },
@@ -224,7 +224,7 @@
       89
     ],
     "hasDynamicImage": false,
-    "price": 273000,
+    "price": 264000,
     "resourceId": 120533,
     "assetId": 120533
   },
@@ -274,9 +274,60 @@
       61
     ],
     "hasDynamicImage": false,
-    "price": 222000,
+    "price": 225000,
     "resourceId": 214101,
     "assetId": 214101
+  },
+  "224458": {
+    "name": "Diogo Jota",
+    "cardName": "Diogo Jota",
+    "originalVersionId": "72",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 38,
+    "versionId": "72",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      21,
+      22,
+      26,
+      4,
+      6,
+      7
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      30,
+      41,
+      43,
+      139,
+      142
+    ],
+    "attributes": [
+      86,
+      85,
+      76,
+      86,
+      57,
+      79
+    ],
+    "hasDynamicImage": false,
+    "price": 0,
+    "resourceId": 224458,
+    "assetId": 224458
   },
   "242519": {
     "name": "Eusébio",
@@ -318,7 +369,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 5849000,
+    "price": 5588000,
     "resourceId": 242519,
     "assetId": 242519
   },
@@ -557,7 +608,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 316000,
+    "price": 355000,
     "resourceId": 50543846,
     "assetId": 212198
   },
@@ -723,7 +774,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 78000,
+    "price": 76000,
     "resourceId": 50574092,
     "assetId": 242444
   },
@@ -782,7 +833,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 26500,
+    "price": 31750,
     "resourceId": 50579480,
     "assetId": 247832
   },
@@ -834,7 +885,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 879000,
+    "price": 896000,
     "resourceId": 50583793,
     "assetId": 252145
   },
@@ -894,8 +945,10 @@
     "skillMoves": 4,
     "preferredPosition": "CM",
     "possiblePositions": [
+      "CAM",
       "CDM",
-      "CM"
+      "CM",
+      "RM"
     ],
     "playStyles": [
       0,
@@ -918,6 +971,14 @@
       120,
       121,
       122,
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
       149
     ],
     "attributes": [
@@ -929,7 +990,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 1176000,
+    "price": 1353000,
     "resourceId": 50586901,
     "assetId": 255253
   },
@@ -1029,7 +1090,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 53500,
+    "price": 57000,
     "resourceId": 50592698,
     "assetId": 261050
   },
@@ -1100,7 +1161,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 16000,
     "resourceId": 50593491,
     "assetId": 261843
   },
@@ -1155,7 +1216,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 48250,
+    "price": 47500,
     "resourceId": 50593503,
     "assetId": 261855
   },
@@ -1208,7 +1269,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 13000,
     "resourceId": 50602505,
     "assetId": 270857
   },
@@ -1295,7 +1356,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 15500,
     "resourceId": 50608549,
     "assetId": 276901
   },
@@ -1412,7 +1473,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 14250,
     "resourceId": 50611417,
     "assetId": 279769
   },
@@ -1454,7 +1515,7 @@
       144
     ],
     "attributes": [
-      99,
+      90,
       89,
       79,
       87,
@@ -1462,7 +1523,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 1435000,
+    "price": 1588000,
     "resourceId": 67129665,
     "assetId": 20801
   },
@@ -1507,7 +1568,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 221000,
+    "price": 249000,
     "resourceId": 67229397,
     "assetId": 120533
   },
@@ -1565,7 +1626,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 49750,
+    "price": 61000,
     "resourceId": 67350585,
     "assetId": 241721
   },
@@ -1612,7 +1673,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 16250,
     "resourceId": 67379423,
     "assetId": 270559
   },
@@ -1668,14 +1729,14 @@
     ],
     "attributes": [
       88,
-      99,
+      85,
       86,
       91,
       31,
       72
     ],
     "hasDynamicImage": true,
-    "price": 290000,
+    "price": 257000,
     "resourceId": 83906855,
     "assetId": 20775
   },

@@ -43,7 +43,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 255000,
+    "price": 259000,
     "resourceId": 4231,
     "assetId": 4231
   },
@@ -90,7 +90,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 660000,
+    "price": 631000,
     "resourceId": 5003,
     "assetId": 5003
   },
@@ -138,7 +138,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 5997000,
+    "price": 5099000,
     "resourceId": 28130,
     "assetId": 28130
   },
@@ -188,7 +188,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 203000,
+    "price": 228000,
     "resourceId": 28765,
     "assetId": 28765
   },
@@ -236,7 +236,7 @@
       87
     ],
     "hasDynamicImage": false,
-    "price": 100000,
+    "price": 104000,
     "resourceId": 47390,
     "assetId": 47390
   },
@@ -279,7 +279,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 142000,
+    "price": 129000,
     "resourceId": 77790,
     "assetId": 77790
   },
@@ -325,7 +325,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 293000,
+    "price": 288000,
     "resourceId": 135455,
     "assetId": 135455
   },
@@ -369,7 +369,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 1063000,
+    "price": 1175000,
     "resourceId": 138449,
     "assetId": 138449
   },
@@ -416,7 +416,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 2998000,
+    "price": 2899000,
     "resourceId": 166691,
     "assetId": 166691
   },
@@ -459,7 +459,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 580000,
+    "price": 593000,
     "resourceId": 176676,
     "assetId": 176676
   },
@@ -507,7 +507,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 644000,
+    "price": 608000,
     "resourceId": 184943,
     "assetId": 184943
   },
@@ -554,7 +554,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 1582000,
+    "price": 1556000,
     "resourceId": 226895,
     "assetId": 226895
   },
@@ -600,7 +600,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 6098000,
+    "price": 6298000,
     "resourceId": 237067,
     "assetId": 237067
   },
@@ -646,7 +646,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 0,
+    "price": 1991000,
     "resourceId": 238430,
     "assetId": 238430
   },
@@ -694,7 +694,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 1867000,
+    "price": 1817000,
     "resourceId": 268513,
     "assetId": 268513
   },
@@ -713,8 +713,10 @@
     "preferredPosition": "RM",
     "possiblePositions": [
       "CAM",
+      "LW",
       "RM",
-      "RW"
+      "RW",
+      "ST"
     ],
     "playStyles": [
       0,
@@ -737,7 +739,14 @@
       134,
       135,
       136,
-      137
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
     ],
     "attributes": [
       96,
@@ -748,7 +757,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 275000,
+    "price": 387000,
     "resourceId": 50408335,
     "assetId": 76687
   },
@@ -844,7 +853,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 18500,
+    "price": 19000,
     "resourceId": 50411277,
     "assetId": 79629
   },
@@ -935,7 +944,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 18750,
+    "price": 9700,
     "resourceId": 50414616,
     "assetId": 82968
   },
@@ -993,7 +1002,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 622000,
+    "price": 623000,
     "resourceId": 50415142,
     "assetId": 83494
   },
@@ -1034,7 +1043,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 17250,
     "resourceId": 50418277,
     "assetId": 86629
   },
@@ -1088,7 +1097,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 16750,
+    "price": 16000,
     "resourceId": 50418776,
     "assetId": 87128
   },
@@ -1145,7 +1154,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 361000,
+    "price": 416000,
     "resourceId": 50511592,
     "assetId": 179944
   },
@@ -1203,7 +1212,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 208000,
+    "price": 230000,
     "resourceId": 50511823,
     "assetId": 180175
   },
@@ -1263,7 +1272,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 635000,
+    "price": 618000,
     "resourceId": 50521010,
     "assetId": 189362
   },
@@ -1406,10 +1415,10 @@
       80,
       79,
       87,
-      99
+      89
     ],
     "hasDynamicImage": true,
-    "price": 40000,
+    "price": 33000,
     "resourceId": 50541147,
     "assetId": 209499
   },
@@ -1463,7 +1472,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 16750,
+    "price": 15500,
     "resourceId": 50557344,
     "assetId": 225696
   },
@@ -1514,7 +1523,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 17000,
     "resourceId": 50558541,
     "assetId": 226893
   },
@@ -1574,7 +1583,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 16000,
     "resourceId": 50566153,
     "assetId": 234505
   },
@@ -1677,7 +1686,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 15500,
     "resourceId": 50571130,
     "assetId": 239482
   },
@@ -1728,14 +1737,14 @@
     ],
     "attributes": [
       84,
-      99,
+      90,
       81,
       87,
       46,
       77
     ],
     "hasDynamicImage": true,
-    "price": 46500,
+    "price": 39250,
     "resourceId": 50571891,
     "assetId": 240243
   },
@@ -1798,7 +1807,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 60500,
+    "price": 62500,
     "resourceId": 50578905,
     "assetId": 247257
   },
@@ -1849,7 +1858,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 10000,
+    "price": 11000,
     "resourceId": 50585403,
     "assetId": 253755
   },
@@ -1905,62 +1914,6 @@
     "price": 0,
     "resourceId": 50590296,
     "assetId": 258648
-  },
-  "50598882": {
-    "name": "Kerolin Nicoli",
-    "cardName": "Kerolin Nicoli",
-    "originalVersionId": "3",
-    "clubId": 116325,
-    "leagueId": 2222,
-    "countryId": 54,
-    "versionId": "3",
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      13,
-      14,
-      20,
-      25
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      131,
-      132,
-      133,
-      134,
-      135,
-      136,
-      137,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      86,
-      80,
-      83,
-      86,
-      44,
-      79
-    ],
-    "hasDynamicImage": true,
-    "price": 14500,
-    "resourceId": 50598882,
-    "assetId": 267234
   },
   "50602057": {
     "name": "Sávio",
@@ -2074,7 +2027,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 15750,
+    "price": 16250,
     "resourceId": 50602780,
     "assetId": 271132
   },
@@ -2276,7 +2229,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 11250,
+    "price": 7700,
     "resourceId": 67192245,
     "assetId": 83381
   },
@@ -2329,7 +2282,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 1570000,
+    "price": 1450000,
     "resourceId": 67335759,
     "assetId": 226895
   },
@@ -2374,7 +2327,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 380000,
+    "price": 400000,
     "resourceId": 67375554,
     "assetId": 266690
   },
@@ -2415,7 +2368,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 17500,
     "resourceId": 67376538,
     "assetId": 267674
   },
@@ -2649,7 +2602,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 1046000,
+    "price": 1190000,
     "resourceId": 84053215,
     "assetId": 167135
   },
@@ -2705,7 +2658,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 446000,
+    "price": 453000,
     "resourceId": 84076126,
     "assetId": 190046
   },
@@ -2760,7 +2713,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 691000,
+    "price": 724000,
     "resourceId": 84077270,
     "assetId": 191190
   },
@@ -3076,7 +3029,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 1335000,
+    "price": 1376000,
     "resourceId": 84133633,
     "assetId": 247553
   },
@@ -3130,65 +3083,9 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 16500,
     "resourceId": 84137646,
     "assetId": 251566
-  },
-  "84153314": {
-    "name": "Kerolin Nicoli",
-    "cardName": "Kerolin Nicoli",
-    "originalVersionId": "19",
-    "clubId": 116325,
-    "leagueId": 2222,
-    "countryId": 54,
-    "versionId": "19",
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      13,
-      14,
-      20,
-      25
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      131,
-      132,
-      133,
-      134,
-      135,
-      136,
-      137,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      86,
-      80,
-      83,
-      86,
-      44,
-      79
-    ],
-    "hasDynamicImage": true,
-    "price": 0,
-    "resourceId": 84153314,
-    "assetId": 267234
   },
   "100896715": {
     "name": "Raphinha",
@@ -3250,12 +3147,12 @@
       93,
       88,
       90,
-      99,
+      89,
       57,
       79
     ],
     "hasDynamicImage": true,
-    "price": 3810000,
+    "price": 3996000,
     "resourceId": 100896715,
     "assetId": 233419
   },
@@ -3273,7 +3170,9 @@
     "skillMoves": 2,
     "preferredPosition": "CB",
     "possiblePositions": [
-      "CB"
+      "CB",
+      "CDM",
+      "LB"
     ],
     "playStyles": [
       15,
@@ -3286,10 +3185,20 @@
       14
     ],
     "rolesPlus": [
+      107,
+      108,
+      109,
+      110,
       111,
       112,
       113,
-      148
+      114,
+      115,
+      116,
+      117,
+      147,
+      148,
+      149
     ],
     "attributes": [
       81,
@@ -3300,8 +3209,66 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 182000,
+    "price": 210000,
     "resourceId": 117673092,
     "assetId": 232580
+  },
+  "117707746": {
+    "name": "Kerolin Nicoli",
+    "cardName": "Kerolin Nicoli",
+    "originalVersionId": "33",
+    "clubId": 116325,
+    "leagueId": 2222,
+    "countryId": 54,
+    "versionId": "33",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      13,
+      20,
+      21,
+      25
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      88,
+      83,
+      85,
+      88,
+      45,
+      82
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 42650,
+    "price": 0,
+    "resourceId": 117707746,
+    "assetId": 267234
   }
 }

@@ -42,7 +42,7 @@
       61
     ],
     "hasDynamicImage": false,
-    "price": 222000,
+    "price": 225000,
     "resourceId": 214101,
     "assetId": 214101,
     "name": "Paulo Futre",
@@ -81,7 +81,7 @@
       87
     ],
     "hasDynamicImage": false,
-    "price": 64500,
+    "price": 67500,
     "resourceId": 8348,
     "assetId": 8348,
     "name": "Míchel Salgado",
@@ -121,7 +121,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 63000,
+    "price": 81500,
     "resourceId": 25924,
     "assetId": 25924,
     "name": "Capdevila",
@@ -165,95 +165,11 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 94500,
+    "price": 101000,
     "resourceId": 142754,
     "assetId": 142754,
     "name": "Javier Mascherano",
     "cardName": "Mascherano"
-  },
-  {
-    "clubId": 114605,
-    "leagueId": 53,
-    "countryId": 52,
-    "versionId": "72",
-    "rating": 87,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 4,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM"
-    ],
-    "playStyles": [
-      13,
-      20,
-      22,
-      4,
-      8
-    ],
-    "playStylesPlus": [
-      11
-    ],
-    "rolesPlus": [
-      32,
-      34,
-      131
-    ],
-    "attributes": [
-      84,
-      79,
-      87,
-      88,
-      46,
-      65
-    ],
-    "hasDynamicImage": false,
-    "price": 27000,
-    "resourceId": 10959,
-    "assetId": 10959,
-    "name": "Pablo Aimar",
-    "cardName": "Aimar"
-  },
-  {
-    "clubId": 114605,
-    "leagueId": 53,
-    "countryId": 45,
-    "versionId": "72",
-    "rating": 87,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      1,
-      2,
-      22,
-      29
-    ],
-    "playStylesPlus": [
-      4
-    ],
-    "rolesPlus": [
-      42,
-      144
-    ],
-    "attributes": [
-      84,
-      88,
-      77,
-      83,
-      45,
-      85
-    ],
-    "hasDynamicImage": false,
-    "price": 23000,
-    "resourceId": 5661,
-    "assetId": 5661,
-    "name": "Fernando Morientes",
-    "cardName": "Fernando Morientes"
   },
   {
     "clubId": 114605,
@@ -292,7 +208,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 33750,
+    "price": 37750,
     "resourceId": 262285,
     "assetId": 262285,
     "name": "Guti",
@@ -301,10 +217,10 @@
   {
     "clubId": 114605,
     "leagueId": 53,
-    "countryId": 34,
+    "countryId": 10,
     "versionId": "72",
     "rating": 87,
-    "preferredFoot": "Right",
+    "preferredFoot": "Left",
     "weakFoot": 4,
     "skillMoves": 4,
     "preferredPosition": "ST",
@@ -312,32 +228,32 @@
       "ST"
     ],
     "playStyles": [
+      0,
+      1,
+      20,
       22,
-      24,
-      29,
-      4
-    ],
-    "playStylesPlus": [
       6
     ],
+    "playStylesPlus": [
+      7
+    ],
     "rolesPlus": [
-      42,
       141
     ],
     "attributes": [
-      84,
-      86,
-      76,
-      81,
-      40,
-      80
+      83,
+      89,
+      79,
+      88,
+      43,
+      75
     ],
     "hasDynamicImage": false,
-    "price": 26000,
-    "resourceId": 238424,
-    "assetId": 238424,
-    "name": "Patrick Kluivert",
-    "cardName": "Kluivert"
+    "price": 34500,
+    "resourceId": 214649,
+    "assetId": 214649,
+    "name": "Davor Šuker",
+    "cardName": "Šuker"
   },
   {
     "clubId": 114605,
@@ -377,52 +293,11 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 67500,
+    "price": 78500,
     "resourceId": 266691,
     "assetId": 266691,
     "name": "Diego Forlán",
     "cardName": "Forlán"
-  },
-  {
-    "clubId": 114605,
-    "leagueId": 53,
-    "countryId": 10,
-    "versionId": "72",
-    "rating": 87,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      1,
-      20,
-      22,
-      6
-    ],
-    "playStylesPlus": [
-      7
-    ],
-    "rolesPlus": [
-      141
-    ],
-    "attributes": [
-      83,
-      89,
-      79,
-      88,
-      43,
-      75
-    ],
-    "hasDynamicImage": false,
-    "price": 32750,
-    "resourceId": 214649,
-    "assetId": 214649,
-    "name": "Davor Šuker",
-    "cardName": "Šuker"
   },
   {
     "clubId": 114605,
@@ -462,11 +337,136 @@
       88
     ],
     "hasDynamicImage": false,
-    "price": 101000,
+    "price": 136000,
     "resourceId": 26709,
     "assetId": 26709,
     "name": "Rafael Márquez",
     "cardName": "Márquez"
+  },
+  {
+    "clubId": 114605,
+    "leagueId": 53,
+    "countryId": 52,
+    "versionId": "72",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM"
+    ],
+    "playStyles": [
+      13,
+      20,
+      22,
+      4,
+      8
+    ],
+    "playStylesPlus": [
+      11
+    ],
+    "rolesPlus": [
+      32,
+      34,
+      131
+    ],
+    "attributes": [
+      84,
+      79,
+      87,
+      88,
+      46,
+      65
+    ],
+    "hasDynamicImage": false,
+    "price": 28000,
+    "resourceId": 10959,
+    "assetId": 10959,
+    "name": "Pablo Aimar",
+    "cardName": "Aimar"
+  },
+  {
+    "clubId": 114605,
+    "leagueId": 53,
+    "countryId": 34,
+    "versionId": "72",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      22,
+      24,
+      29,
+      4
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      42,
+      141
+    ],
+    "attributes": [
+      84,
+      86,
+      76,
+      81,
+      40,
+      80
+    ],
+    "hasDynamicImage": false,
+    "price": 23500,
+    "resourceId": 238424,
+    "assetId": 238424,
+    "name": "Patrick Kluivert",
+    "cardName": "Kluivert"
+  },
+  {
+    "clubId": 114605,
+    "leagueId": 53,
+    "countryId": 45,
+    "versionId": "72",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      1,
+      2,
+      22,
+      29
+    ],
+    "playStylesPlus": [
+      4
+    ],
+    "rolesPlus": [
+      42,
+      144
+    ],
+    "attributes": [
+      84,
+      88,
+      77,
+      83,
+      45,
+      85
+    ],
+    "hasDynamicImage": false,
+    "price": 25500,
+    "resourceId": 5661,
+    "assetId": 5661,
+    "name": "Fernando Morientes",
+    "cardName": "Fernando Morientes"
   },
   {
     "clubId": 114605,
@@ -503,7 +503,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 30250,
+    "price": 31000,
     "resourceId": 77787,
     "assetId": 77787,
     "name": "Iván Zamorano",

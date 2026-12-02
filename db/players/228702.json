@@ -36,7 +36,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 6300,
+    "price": 6800,
     "resourceId": 228702,
     "assetId": 228702,
     "originalVersionId": 0
@@ -53,8 +53,10 @@
     "preferredPosition": "CM",
     "possiblePositions": [
       "CAM",
+      "CB",
       "CDM",
-      "CM"
+      "CM",
+      "RB"
     ],
     "playStyles": [
       11,
@@ -66,6 +68,13 @@
       8
     ],
     "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      111,
+      112,
+      113,
       114,
       115,
       116,
@@ -79,6 +88,8 @@
       132,
       133,
       134,
+      146,
+      148,
       149
     ],
     "attributes": [
@@ -90,7 +101,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 330000,
+    "price": 358000,
     "resourceId": 50560350,
     "assetId": 228702,
     "originalVersionId": 33
