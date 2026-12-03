@@ -43,7 +43,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 79500,
+    "price": 83000,
     "resourceId": 6235,
     "assetId": 6235
   },
@@ -91,7 +91,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 18000,
+    "price": 19000,
     "resourceId": 8473,
     "assetId": 8473
   },
@@ -130,7 +130,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 399000,
+    "price": 244000,
     "resourceId": 48940,
     "assetId": 48940
   },
@@ -185,8 +185,50 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 85000,
+    "price": 77500,
     "resourceId": 83892315,
     "assetId": 6235
+  },
+  "83935020": {
+    "name": "Petr Čech",
+    "cardName": "Čech",
+    "originalVersionId": "21",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 12,
+    "versionId": "21",
+    "rating": 87,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      30,
+      35,
+      9
+    ],
+    "playStylesPlus": [
+      34
+    ],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      85,
+      84,
+      76,
+      87,
+      56,
+      89
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 83935020,
+    "assetId": 48940
   }
 }

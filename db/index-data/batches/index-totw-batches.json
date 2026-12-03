@@ -1,5 +1,368 @@
 [
   {
+    "id": 251,
+    "name": "TOTW 12",
+    "allIds": [
+      134451147,
+      84114173,
+      50597739,
+      50577707,
+      50552345,
+      117718358,
+      50576397,
+      50558994,
+      50543876,
+      84151775,
+      84144809,
+      50597200,
+      67377911,
+      67364014,
+      67352836,
+      50602904,
+      50598030,
+      50597660,
+      50591464,
+      50576038,
+      50568809,
+      50566359,
+      50408416
+    ],
+    "highlightedPlayers": [
+      {
+        "clubId": 241,
+        "leagueId": 53,
+        "countryId": 54,
+        "versionId": 3,
+        "rating": 90,
+        "preferredFoot": "Left",
+        "weakFoot": 4,
+        "skillMoves": 4,
+        "preferredPosition": "ST",
+        "possiblePositions": [
+          "CAM",
+          "LM",
+          "LW",
+          "RM",
+          "RW",
+          "ST"
+        ],
+        "playStyles": [
+          0,
+          2,
+          21,
+          23,
+          26,
+          6
+        ],
+        "playStylesPlus": [
+          25
+        ],
+        "rolesPlus": [
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144
+        ],
+        "attributes": [
+          93,
+          88,
+          89,
+          89,
+          57,
+          80
+        ],
+        "hasDynamicImage": true,
+        "price": 1095000,
+        "resourceId": 134451147,
+        "assetId": 233419,
+        "cardName": "Raphinha",
+        "name": "Raphinha"
+      },
+      {
+        "clubId": 131682,
+        "leagueId": 31,
+        "countryId": 18,
+        "versionId": 3,
+        "rating": 87,
+        "preferredFoot": "Right",
+        "weakFoot": 4,
+        "skillMoves": 3,
+        "preferredPosition": "ST",
+        "possiblePositions": [
+          "ST"
+        ],
+        "playStyles": [
+          25,
+          29,
+          4,
+          6
+        ],
+        "playStylesPlus": [
+          21
+        ],
+        "rolesPlus": [
+          141,
+          142,
+          143,
+          144
+        ],
+        "attributes": [
+          88,
+          87,
+          79,
+          85,
+          52,
+          84
+        ],
+        "hasDynamicImage": true,
+        "price": 24750,
+        "resourceId": 84114173,
+        "assetId": 228093,
+        "cardName": "Thuram",
+        "name": "Marcus Thuram"
+      },
+      {
+        "clubId": 116303,
+        "leagueId": 2221,
+        "countryId": 95,
+        "versionId": 3,
+        "rating": 86,
+        "preferredFoot": "Right",
+        "weakFoot": 3,
+        "skillMoves": 4,
+        "preferredPosition": "RM",
+        "possiblePositions": [
+          "CDM",
+          "CM",
+          "LM",
+          "LW",
+          "RM",
+          "RW"
+        ],
+        "playStyles": [
+          10,
+          12,
+          17,
+          2,
+          20,
+          21
+        ],
+        "playStylesPlus": [],
+        "rolesPlus": [
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          149
+        ],
+        "attributes": [
+          88,
+          84,
+          84,
+          86,
+          40,
+          65
+        ],
+        "hasDynamicImage": true,
+        "price": 13250,
+        "resourceId": 50597739,
+        "assetId": 266091,
+        "cardName": "Sanchez",
+        "name": "Ashley Sanchez"
+      },
+      {
+        "clubId": 116307,
+        "leagueId": 2221,
+        "countryId": 83,
+        "versionId": 3,
+        "rating": 86,
+        "preferredFoot": "Left",
+        "weakFoot": 3,
+        "skillMoves": 3,
+        "preferredPosition": "LM",
+        "possiblePositions": [
+          "LM",
+          "LW",
+          "RM",
+          "RW"
+        ],
+        "playStyles": [
+          0,
+          22,
+          25,
+          8
+        ],
+        "playStylesPlus": [
+          20
+        ],
+        "rolesPlus": [
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "attributes": [
+          85,
+          87,
+          86,
+          87,
+          59,
+          70
+        ],
+        "hasDynamicImage": true,
+        "price": 13500,
+        "resourceId": 50577707,
+        "assetId": 246059,
+        "cardName": "Ovalle",
+        "name": "Lizbeth Ovalle"
+      },
+      {
+        "clubId": 18,
+        "leagueId": 13,
+        "countryId": 14,
+        "versionId": 3,
+        "rating": 86,
+        "preferredFoot": "Right",
+        "weakFoot": 4,
+        "skillMoves": 4,
+        "preferredPosition": "CAM",
+        "possiblePositions": [
+          "CAM",
+          "CM"
+        ],
+        "playStyles": [
+          0,
+          12,
+          13,
+          7,
+          8
+        ],
+        "playStylesPlus": [
+          3
+        ],
+        "rolesPlus": [
+          118,
+          119,
+          120,
+          121,
+          122,
+          131,
+          132,
+          133,
+          134
+        ],
+        "attributes": [
+          80,
+          85,
+          90,
+          88,
+          61,
+          60
+        ],
+        "hasDynamicImage": true,
+        "price": 15000,
+        "resourceId": 50552345,
+        "assetId": 220697,
+        "cardName": "Maddison",
+        "name": "James Maddison"
+      },
+      {
+        "clubId": 1745,
+        "leagueId": 31,
+        "countryId": 52,
+        "versionId": 3,
+        "rating": 86,
+        "preferredFoot": "Left",
+        "weakFoot": 3,
+        "skillMoves": 4,
+        "preferredPosition": "CAM",
+        "possiblePositions": [
+          "CAM",
+          "ST"
+        ],
+        "playStyles": [
+          0,
+          20,
+          3,
+          6,
+          8
+        ],
+        "playStylesPlus": [],
+        "rolesPlus": [
+          131,
+          132,
+          133,
+          134,
+          141,
+          142,
+          143,
+          144
+        ],
+        "attributes": [
+          85,
+          82,
+          83,
+          88,
+          56,
+          70
+        ],
+        "hasDynamicImage": true,
+        "price": 13500,
+        "resourceId": 117718358,
+        "assetId": 277846,
+        "cardName": "Nico Paz",
+        "name": "Nico Paz"
+      }
+    ]
+  },
+  {
     "id": 249,
     "name": "TOTW 11",
     "allIds": [
@@ -79,7 +442,7 @@
           77
         ],
         "hasDynamicImage": true,
-        "price": 323000,
+        "price": 391000,
         "resourceId": 84137934,
         "assetId": 251854,
         "cardName": "Pedri",
@@ -132,7 +495,7 @@
           86
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 14750,
         "resourceId": 50541656,
         "assetId": 210008,
         "cardName": "Rabiot",
@@ -172,7 +535,7 @@
           70
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 14500,
         "resourceId": 67340311,
         "assetId": 231447,
         "cardName": "Malen",
@@ -213,7 +576,7 @@
           86
         ],
         "hasDynamicImage": true,
-        "price": 15500,
+        "price": 13500,
         "resourceId": 50578078,
         "assetId": 246430,
         "cardName": "Vlahović",
@@ -260,7 +623,7 @@
           73
         ],
         "hasDynamicImage": true,
-        "price": 15500,
+        "price": 13000,
         "resourceId": 50571130,
         "assetId": 239482,
         "cardName": "Galeno",
@@ -328,7 +691,7 @@
           75
         ],
         "hasDynamicImage": true,
-        "price": 15500,
+        "price": 13750,
         "resourceId": 50565399,
         "assetId": 233751,
         "cardName": "van de Donk",
@@ -404,7 +767,7 @@
           90
         ],
         "hasDynamicImage": true,
-        "price": 89000,
+        "price": 79500,
         "resourceId": 84125165,
         "assetId": 239085,
         "cardName": "Haaland",
@@ -471,7 +834,7 @@
           82
         ],
         "hasDynamicImage": true,
-        "price": 17000,
+        "price": 15000,
         "resourceId": 84122852,
         "assetId": 236772,
         "cardName": "Szoboszlai",
@@ -514,7 +877,7 @@
           83
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13250,
         "resourceId": 50596941,
         "assetId": 265293,
         "cardName": "Le Tissier",
@@ -571,7 +934,7 @@
           74
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13750,
         "resourceId": 50593381,
         "assetId": 261733,
         "cardName": "Baltimore",
@@ -625,7 +988,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 14500,
         "resourceId": 67349502,
         "assetId": 240638,
         "cardName": "Reijnders",
@@ -684,7 +1047,7 @@
           70
         ],
         "hasDynamicImage": true,
-        "price": 16250,
+        "price": 13750,
         "resourceId": 50611460,
         "assetId": 279812,
         "cardName": "Bethune",
@@ -757,7 +1120,7 @@
           89
         ],
         "hasDynamicImage": true,
-        "price": 41750,
+        "price": 39000,
         "resourceId": 50577867,
         "assetId": 246219,
         "cardName": "Shaw",
@@ -815,7 +1178,7 @@
           65
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 50588278,
         "assetId": 256630,
         "cardName": "Wirtz",
@@ -868,7 +1231,7 @@
           76
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 67370604,
         "assetId": 261740,
         "cardName": "Brand",
@@ -921,7 +1284,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 39250,
+        "price": 37500,
         "resourceId": 50568845,
         "assetId": 237197,
         "cardName": "Geyoro",
@@ -985,7 +1348,7 @@
           62
         ],
         "hasDynamicImage": true,
-        "price": 16500,
+        "price": 13250,
         "resourceId": 50595957,
         "assetId": 264309,
         "cardName": "Güler",
@@ -1040,7 +1403,7 @@
           65
         ],
         "hasDynamicImage": true,
-        "price": 17250,
+        "price": 14750,
         "resourceId": 50539069,
         "assetId": 207421,
         "cardName": "Trossard",
@@ -1129,7 +1492,7 @@
           84
         ],
         "hasDynamicImage": true,
-        "price": 16500,
+        "price": 14500,
         "resourceId": 50598576,
         "assetId": 266928,
         "cardName": "Rodman",
@@ -1182,7 +1545,7 @@
           75
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 50608827,
         "assetId": 277179,
         "cardName": "Fermín",
@@ -1237,7 +1600,7 @@
           79
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13750,
         "resourceId": 50598882,
         "assetId": 267234,
         "cardName": "Kerolin Nicoli",
@@ -1276,7 +1639,7 @@
           84
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13000,
         "resourceId": 50562517,
         "assetId": 230869,
         "cardName": "Unai Simón",
@@ -1333,7 +1696,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 17000,
+        "price": 29250,
         "resourceId": 84146327,
         "assetId": 260247,
         "cardName": "Rogers",
@@ -1382,7 +1745,7 @@
           75
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13750,
         "resourceId": 50540066,
         "assetId": 208418,
         "cardName": "Carrasco",
@@ -1462,7 +1825,7 @@
           78
         ],
         "hasDynamicImage": true,
-        "price": 3998000,
+        "price": 3789000,
         "resourceId": 84117827,
         "assetId": 231747,
         "cardName": "Mbappé",
@@ -1506,7 +1869,7 @@
           85
         ],
         "hasDynamicImage": true,
-        "price": 48500,
+        "price": 45500,
         "resourceId": 50564228,
         "assetId": 232580,
         "cardName": "Gabriel",
@@ -1555,7 +1918,7 @@
           76
         ],
         "hasDynamicImage": true,
-        "price": 20750,
+        "price": 19250,
         "resourceId": 50580470,
         "assetId": 248822,
         "cardName": "Bühl",
@@ -1605,7 +1968,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 36250,
+        "price": 29750,
         "resourceId": 50575052,
         "assetId": 243404,
         "cardName": "Stanway",
@@ -1647,7 +2010,7 @@
           87
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 50563941,
         "assetId": 232293,
         "cardName": "Osimhen",
@@ -1707,7 +2070,7 @@
           90
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 14750,
         "resourceId": 50555496,
         "assetId": 223848,
         "cardName": "Milinković-Savić",
@@ -1792,7 +2155,7 @@
           77
         ],
         "hasDynamicImage": true,
-        "price": 23250,
+        "price": 20500,
         "resourceId": 67349948,
         "assetId": 241084,
         "cardName": "Díaz",
@@ -1855,7 +2218,7 @@
           83
         ],
         "hasDynamicImage": true,
-        "price": 36000,
+        "price": 29250,
         "resourceId": 50596897,
         "assetId": 265249,
         "cardName": "James",
@@ -1910,7 +2273,7 @@
           72
         ],
         "hasDynamicImage": true,
-        "price": 205000,
+        "price": 189000,
         "resourceId": 67186876,
         "assetId": 78012,
         "cardName": "Diomande",
@@ -1950,7 +2313,7 @@
           78
         ],
         "hasDynamicImage": true,
-        "price": 16250,
+        "price": 13750,
         "resourceId": 50561790,
         "assetId": 230142,
         "cardName": "Oyarzabal",
@@ -2006,7 +2369,7 @@
           74
         ],
         "hasDynamicImage": true,
-        "price": 16750,
+        "price": 14750,
         "resourceId": 50526413,
         "assetId": 194765,
         "cardName": "Griezmann",
@@ -2056,7 +2419,7 @@
           74
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13750,
         "resourceId": 50556019,
         "assetId": 224371,
         "cardName": "Bowen",
@@ -2137,7 +2500,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 21000,
+        "price": 20250,
         "resourceId": 50590628,
         "assetId": 258980,
         "cardName": "Russo",
@@ -2188,7 +2551,7 @@
           89
         ],
         "hasDynamicImage": true,
-        "price": 258000,
+        "price": 239000,
         "resourceId": 50568937,
         "assetId": 237289,
         "cardName": "Patri Guijarro",
@@ -2238,7 +2601,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 16750,
+        "price": 18000,
         "resourceId": 67363107,
         "assetId": 254243,
         "cardName": "Anderson",
@@ -2278,7 +2641,7 @@
           78
         ],
         "hasDynamicImage": true,
-        "price": 16750,
+        "price": 15250,
         "resourceId": 67330561,
         "assetId": 221697,
         "cardName": "Watkins",
@@ -2338,7 +2701,7 @@
           78
         ],
         "hasDynamicImage": true,
-        "price": 37250,
+        "price": 34500,
         "resourceId": 50572365,
         "assetId": 240717,
         "cardName": "Beerensteyn",
@@ -2380,7 +2743,7 @@
           84
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 15500,
         "resourceId": 50564136,
         "assetId": 232488,
         "cardName": "Romero",
@@ -2467,7 +2830,7 @@
           77
         ],
         "hasDynamicImage": true,
-        "price": 722000,
+        "price": 658000,
         "resourceId": 50558851,
         "assetId": 227203,
         "cardName": "Alexia Putellas",
@@ -2538,7 +2901,7 @@
           86
         ],
         "hasDynamicImage": true,
-        "price": 347000,
+        "price": 344000,
         "resourceId": 50584019,
         "assetId": 252371,
         "cardName": "Bellingham",
@@ -2596,7 +2959,7 @@
           75
         ],
         "hasDynamicImage": true,
-        "price": 129000,
+        "price": 123000,
         "resourceId": 50573494,
         "assetId": 241846,
         "cardName": "Pajor",
@@ -2637,7 +3000,7 @@
           89
         ],
         "hasDynamicImage": true,
-        "price": 40250,
+        "price": 37250,
         "resourceId": 50562269,
         "assetId": 230621,
         "cardName": "Donnarumma",
@@ -2683,7 +3046,7 @@
           72
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 14000,
         "resourceId": 50588656,
         "assetId": 257008,
         "cardName": "Hemp",
@@ -2733,7 +3096,7 @@
           62
         ],
         "hasDynamicImage": true,
-        "price": 17000,
+        "price": 15750,
         "resourceId": 50558541,
         "assetId": 226893,
         "cardName": "Debinha",
@@ -2812,7 +3175,7 @@
           86
         ],
         "hasDynamicImage": true,
-        "price": 27750,
+        "price": 29500,
         "resourceId": 50611447,
         "assetId": 279799,
         "cardName": "Chawinga",
@@ -2855,7 +3218,7 @@
           88
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 50573299,
         "assetId": 241651,
         "cardName": "Gyökeres",
@@ -2904,7 +3267,7 @@
           68
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13750,
         "resourceId": 50554313,
         "assetId": 222665,
         "cardName": "Ødegaard",
@@ -2950,7 +3313,7 @@
           85
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13500,
         "resourceId": 50571678,
         "assetId": 240030,
         "cardName": "Carpenter",
@@ -3006,7 +3369,7 @@
           65
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13000,
         "resourceId": 50508651,
         "assetId": 177003,
         "cardName": "Modrić",
@@ -3064,7 +3427,7 @@
           70
         ],
         "hasDynamicImage": true,
-        "price": 16750,
+        "price": 13500,
         "resourceId": 50588927,
         "assetId": 257279,
         "cardName": "Álex Baena",
@@ -3149,7 +3512,7 @@
           71
         ],
         "hasDynamicImage": true,
-        "price": 152000,
+        "price": 151000,
         "resourceId": 50579475,
         "assetId": 247827,
         "cardName": "Olise",
@@ -3197,7 +3560,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 85500,
+        "price": 76000,
         "resourceId": 50595660,
         "assetId": 264012,
         "cardName": "Wilson",
@@ -3265,7 +3628,7 @@
           78
         ],
         "hasDynamicImage": true,
-        "price": 491000,
+        "price": 469000,
         "resourceId": 50565067,
         "assetId": 233419,
         "cardName": "Raphinha",
@@ -3323,7 +3686,7 @@
           74
         ],
         "hasDynamicImage": true,
-        "price": 17000,
+        "price": 14250,
         "resourceId": 50540979,
         "assetId": 209331,
         "cardName": "Salah",
@@ -3365,7 +3728,7 @@
           80
         ],
         "hasDynamicImage": true,
-        "price": 15000,
+        "price": 14750,
         "resourceId": 50539513,
         "assetId": 207865,
         "cardName": "Marquinhos",
@@ -3420,7 +3783,7 @@
           82
         ],
         "hasDynamicImage": true,
-        "price": 15750,
+        "price": 13250,
         "resourceId": 50572884,
         "assetId": 241236,
         "cardName": "Semenyo",
@@ -3500,7 +3863,7 @@
           63
         ],
         "hasDynamicImage": true,
-        "price": 326000,
+        "price": 320000,
         "resourceId": 67386507,
         "assetId": 277643,
         "cardName": "Lamine Yamal",
@@ -3559,7 +3922,7 @@
           75
         ],
         "hasDynamicImage": true,
-        "price": 911000,
+        "price": 880000,
         "resourceId": 67374762,
         "assetId": 265898,
         "cardName": "Dumornay",
@@ -3600,7 +3963,7 @@
           88
         ],
         "hasDynamicImage": true,
-        "price": 26000,
+        "price": 25500,
         "resourceId": 67329765,
         "assetId": 220901,
         "cardName": "David Raya",
@@ -3648,7 +4011,7 @@
           89
         ],
         "hasDynamicImage": true,
-        "price": 16500,
+        "price": 13750,
         "resourceId": 67355727,
         "assetId": 246863,
         "cardName": "Nmecha",
@@ -3690,7 +4053,7 @@
           83
         ],
         "hasDynamicImage": true,
-        "price": 16000,
+        "price": 13250,
         "resourceId": 67336957,
         "assetId": 228093,
         "cardName": "Thuram",
@@ -3745,7 +4108,7 @@
           88
         ],
         "hasDynamicImage": true,
-        "price": 15500,
+        "price": 13250,
         "resourceId": 67336110,
         "assetId": 227246,
         "cardName": "Bronze",

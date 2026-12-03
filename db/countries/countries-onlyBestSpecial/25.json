@@ -40,50 +40,9 @@
       88
     ],
     "hasDynamicImage": false,
-    "price": 351000,
+    "price": 259000,
     "resourceId": 240,
     "assetId": 240
-  },
-  "330": {
-    "name": "Robbie Keane",
-    "cardName": "Keane",
-    "originalVersionId": "72",
-    "clubId": 114605,
-    "leagueId": 13,
-    "countryId": 25,
-    "versionId": "72",
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      20,
-      6
-    ],
-    "playStylesPlus": [
-      1
-    ],
-    "rolesPlus": [
-      43,
-      141
-    ],
-    "attributes": [
-      87,
-      88,
-      76,
-      88,
-      45,
-      76
-    ],
-    "hasDynamicImage": false,
-    "price": 71000,
-    "resourceId": 330,
-    "assetId": 330
   },
   "50487533": {
     "name": "Aiden McGeady",
@@ -195,7 +154,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 16500,
     "resourceId": 50577550,
     "assetId": 245902
   },
@@ -257,7 +216,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 14500,
     "resourceId": 50593509,
     "assetId": 261861
   },
@@ -311,9 +270,54 @@
       65
     ],
     "hasDynamicImage": false,
-    "price": 16000,
+    "price": 15250,
     "resourceId": 67388405,
     "assetId": 279541
+  },
+  "83886410": {
+    "name": "Robbie Keane",
+    "cardName": "Keane",
+    "originalVersionId": "18",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 25,
+    "versionId": "18",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      20,
+      24,
+      6
+    ],
+    "playStylesPlus": [
+      22
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      88,
+      89,
+      78,
+      89,
+      46,
+      77
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 83886410,
+    "assetId": 330
   },
   "84131982": {
     "name": "Troy Parrott",

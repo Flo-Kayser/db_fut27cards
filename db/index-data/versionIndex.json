@@ -1,7 +1,7 @@
 {
   "versions": {
     "3": {
-      "count": 253,
+      "count": 276,
       "file": "db/versions/3.json",
       "details": {
         "name": "Team of the Week",
@@ -65,6 +65,19 @@
         "tertiaryColor": "#94792e"
       }
     },
+    "18": {
+      "count": 23,
+      "file": "db/versions/18.json",
+      "details": {
+        "name": "PL Barclaysmen Hero",
+        "hasStrip": true,
+        "createdAt": "2026-12-02T17:30:01.955Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_18_0.png",
+        "primaryColor": "#ffffff",
+        "secondaryColor": "#446adb",
+        "tertiaryColor": "#8ba0df"
+      }
+    },
     "19": {
       "count": 200,
       "file": "db/versions/19.json",
@@ -76,6 +89,19 @@
         "primaryColor": "#f7e39c",
         "secondaryColor": "#4e0e0e",
         "tertiaryColor": "#574e2c"
+      }
+    },
+    "21": {
+      "count": 8,
+      "file": "db/versions/21.json",
+      "details": {
+        "name": "PL Barclaysmen ICON",
+        "hasStrip": true,
+        "createdAt": "2026-12-02T17:30:01.954Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_21_0.png",
+        "primaryColor": "#54462b",
+        "secondaryColor": "#dbdbdb",
+        "tertiaryColor": "#94792e"
       }
     },
     "22": {
@@ -105,7 +131,7 @@
       }
     },
     "33": {
-      "count": 68,
+      "count": 69,
       "file": "db/versions/33.json",
       "details": {
         "name": "Thunderstruck",
@@ -183,7 +209,7 @@
       }
     },
     "57": {
-      "count": 7,
+      "count": 9,
       "file": "db/versions/57.json",
       "details": {
         "name": "Showdown Upgrade",
@@ -196,7 +222,7 @@
       }
     },
     "58": {
-      "count": 5,
+      "count": 3,
       "file": "db/versions/58.json",
       "details": {
         "name": "Showdown",
@@ -300,7 +326,7 @@
       }
     },
     "103": {
-      "count": 24,
+      "count": 31,
       "file": "db/versions/103.json",
       "details": {
         "name": "FC Heritage",
@@ -496,8 +522,8 @@
     }
   },
   "meta": {
-    "totalVersions": 38,
-    "totalVersionsWithoutBase": 35,
-    "updatedAt": "2026-12-02T15:02:32.566Z"
+    "totalVersions": 40,
+    "totalVersionsWithoutBase": 37,
+    "updatedAt": "2026-12-03T19:28:17.598Z"
   }
 }

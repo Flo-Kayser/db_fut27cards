@@ -137,7 +137,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 81424,
       "assetId": 81424
     },
@@ -323,7 +323,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 450,
       "resourceId": 221680,
       "assetId": 221680
     },
@@ -362,7 +362,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1200,
       "resourceId": 237254,
       "assetId": 237254
     },
@@ -399,7 +399,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 237255,
       "assetId": 237255
     },
@@ -433,7 +433,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 237399,
       "assetId": 237399
     },
@@ -467,7 +467,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 239438,
       "assetId": 239438
     },
@@ -547,7 +547,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 1500,
+      "price": 1200,
       "resourceId": 244788,
       "assetId": 244788
     },
@@ -586,7 +586,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 247356,
       "assetId": 247356
     },
@@ -624,7 +624,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 255177,
       "assetId": 255177
     },
@@ -664,7 +664,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 258620,
       "assetId": 258620
     },
@@ -702,43 +702,9 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 350,
       "resourceId": 258881,
       "assetId": 258881
-    },
-    "266382": {
-      "name": "Roman Celentano",
-      "cardName": "Celentano",
-      "originalVersionId": "0",
-      "clubId": 113149,
-      "leagueId": 39,
-      "countryId": 95,
-      "versionId": "2001",
-      "rating": 72,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        1
-      ],
-      "attributes": [
-        72,
-        71,
-        69,
-        72,
-        21,
-        74
-      ],
-      "hasDynamicImage": false,
-      "price": 450,
-      "resourceId": 266382,
-      "assetId": 266382
     },
     "271986": {
       "name": "Kristian Fletcher",
@@ -814,7 +780,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 300,
       "resourceId": 273969,
       "assetId": 273969
     },
@@ -849,7 +815,7 @@
         45
       ],
       "hasDynamicImage": false,
-      "price": 2000,
+      "price": 2900,
       "resourceId": 274542,
       "assetId": 274542
     },
@@ -892,7 +858,7 @@
         45
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 400,
       "resourceId": 275515,
       "assetId": 275515
     },
@@ -991,7 +957,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 13500,
       "resourceId": 50566153,
       "assetId": 234505
     },
@@ -1035,6 +1001,47 @@
       "resourceId": 50592830,
       "assetId": 261182
     },
+    "50598030": {
+      "name": "Roman Celentano",
+      "cardName": "Celentano",
+      "originalVersionId": "3",
+      "clubId": 113149,
+      "leagueId": 39,
+      "countryId": 95,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        10,
+        31,
+        32,
+        33
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        82,
+        81,
+        80,
+        84,
+        33,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50598030,
+      "assetId": 266382
+    },
     "50601157": {
       "name": "David Douděra",
       "cardName": "Douděra",
@@ -1072,7 +1079,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 50601157,
       "assetId": 269509
     },

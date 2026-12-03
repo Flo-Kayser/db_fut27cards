@@ -1,53 +1,4 @@
 {
-  "570": {
-    "name": "Jay-Jay Okocha",
-    "cardName": "Okocha",
-    "originalVersionId": "72",
-    "clubId": 114605,
-    "leagueId": 16,
-    "countryId": 133,
-    "versionId": "72",
-    "rating": 88,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 5,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      13,
-      20,
-      25,
-      3,
-      7
-    ],
-    "playStylesPlus": [
-      23
-    ],
-    "rolesPlus": [
-      34,
-      37,
-      43,
-      125,
-      131
-    ],
-    "attributes": [
-      87,
-      83,
-      83,
-      93,
-      40,
-      61
-    ],
-    "hasDynamicImage": false,
-    "price": 155000,
-    "resourceId": 570,
-    "assetId": 570
-  },
   "5679": {
     "name": "Nwankwo Kanu",
     "cardName": "Kanu",
@@ -85,7 +36,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 17500,
+    "price": 17250,
     "resourceId": 5679,
     "assetId": 5679
   },
@@ -147,7 +98,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 20250,
+    "price": 17500,
     "resourceId": 50531483,
     "assetId": 199835
   },
@@ -203,7 +154,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 49250,
+    "price": 41000,
     "resourceId": 50562547,
     "assetId": 230899
   },
@@ -246,7 +197,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 13250,
     "resourceId": 50563941,
     "assetId": 232293
   },
@@ -287,9 +238,115 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 18000,
     "resourceId": 67382428,
     "assetId": 273564
+  },
+  "83886650": {
+    "name": "Jay-Jay Okocha",
+    "cardName": "Okocha",
+    "originalVersionId": "18",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 133,
+    "versionId": "18",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      11,
+      13,
+      20,
+      23,
+      3,
+      7
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      88,
+      85,
+      84,
+      94,
+      41,
+      62
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 83886650,
+    "assetId": 570
+  },
+  "83891759": {
+    "name": "Nwankwo Kanu",
+    "cardName": "Kanu",
+    "originalVersionId": "18",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 133,
+    "versionId": "18",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      13,
+      20,
+      22,
+      24,
+      6,
+      8
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      85,
+      87,
+      81,
+      88,
+      40,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 83891759,
+    "assetId": 5679
   },
   "84118373": {
     "name": "Victor Osimhen",

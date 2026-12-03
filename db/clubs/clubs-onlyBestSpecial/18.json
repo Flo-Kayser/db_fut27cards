@@ -1,6 +1,57 @@
 {
   "clubName": "Spurs",
   "players": {
+    "50552345": {
+      "name": "James Maddison",
+      "cardName": "Maddison",
+      "originalVersionId": "3",
+      "clubId": 18,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM"
+      ],
+      "playStyles": [
+        0,
+        12,
+        13,
+        7,
+        8
+      ],
+      "playStylesPlus": [
+        3
+      ],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134
+      ],
+      "attributes": [
+        80,
+        85,
+        90,
+        88,
+        61,
+        60
+      ],
+      "hasDynamicImage": true,
+      "price": 15000,
+      "resourceId": 50552345,
+      "assetId": 220697
+    },
     "50590556": {
       "name": "Jan Paul van Hecke",
       "cardName": "van Hecke",
@@ -38,7 +89,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 16500,
+      "price": 15750,
       "resourceId": 50590556,
       "assetId": 258908
     },
@@ -99,7 +150,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 284000,
+      "price": 267000,
       "resourceId": 50596101,
       "assetId": 264453
     },
@@ -154,7 +205,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 20500,
+      "price": 23500,
       "resourceId": 50600069,
       "assetId": 268421
     },
@@ -261,7 +312,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 13000,
+      "price": 14000,
       "resourceId": 50602505,
       "assetId": 270857
     },
@@ -317,7 +368,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 19500,
+      "price": 19000,
       "resourceId": 67365539,
       "assetId": 256675
     },

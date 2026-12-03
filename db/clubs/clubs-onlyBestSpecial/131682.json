@@ -38,7 +38,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 12250,
+      "price": 11500,
       "resourceId": 50573384,
       "assetId": 241736
     },
@@ -104,7 +104,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 20250,
+      "price": 21000,
       "resourceId": 50574082,
       "assetId": 242434
     },
@@ -248,7 +248,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 30750,
+      "price": 23750,
       "resourceId": 50591213,
       "assetId": 259565
     },
@@ -289,7 +289,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 16750,
+      "price": 15000,
       "resourceId": 50608975,
       "assetId": 277327
     },
@@ -346,52 +346,9 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 18250,
+      "price": 12750,
       "resourceId": 67316992,
       "assetId": 208128
-    },
-    "67336957": {
-      "name": "Marcus Thuram",
-      "cardName": "Thuram",
-      "originalVersionId": "3",
-      "clubId": 131682,
-      "leagueId": 31,
-      "countryId": 18,
-      "versionId": "3",
-      "rating": 86,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        21,
-        25,
-        29,
-        4,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        87,
-        84,
-        77,
-        83,
-        51,
-        83
-      ],
-      "hasDynamicImage": true,
-      "price": 16000,
-      "resourceId": 67336957,
-      "assetId": 228093
     },
     "67346247": {
       "name": "Alessandro Bastoni",
@@ -435,9 +392,53 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 120000,
+      "price": 115000,
       "resourceId": 67346247,
       "assetId": 237383
+    },
+    "84114173": {
+      "name": "Marcus Thuram",
+      "cardName": "Thuram",
+      "originalVersionId": "3",
+      "clubId": 131682,
+      "leagueId": 31,
+      "countryId": 18,
+      "versionId": "3",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        25,
+        29,
+        4,
+        6
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        88,
+        87,
+        79,
+        85,
+        52,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 24750,
+      "resourceId": 84114173,
+      "assetId": 228093
     },
     "84163407": {
       "name": "Francesco Pio Esposito",

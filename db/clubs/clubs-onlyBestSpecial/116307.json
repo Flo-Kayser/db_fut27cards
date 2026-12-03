@@ -1,4 +1,62 @@
 {
   "clubName": "Orlando Pride",
-  "players": {}
+  "players": {
+    "50577707": {
+      "name": "Lizbeth Ovalle",
+      "cardName": "Ovalle",
+      "originalVersionId": "3",
+      "clubId": 116307,
+      "leagueId": 2221,
+      "countryId": 83,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        22,
+        25,
+        8
+      ],
+      "playStylesPlus": [
+        20
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        85,
+        87,
+        86,
+        87,
+        59,
+        70
+      ],
+      "hasDynamicImage": true,
+      "price": 13500,
+      "resourceId": 50577707,
+      "assetId": 246059
+    }
+  }
 }

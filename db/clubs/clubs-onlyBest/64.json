@@ -38,7 +38,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 800,
       "resourceId": 73348,
       "assetId": 73348
     },
@@ -78,7 +78,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 850,
       "resourceId": 74896,
       "assetId": 74896
     },
@@ -112,7 +112,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 700,
       "resourceId": 75319,
       "assetId": 75319
     },
@@ -147,7 +147,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 77056,
       "assetId": 77056
     },
@@ -183,7 +183,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 800,
       "resourceId": 77105,
       "assetId": 77105
     },
@@ -217,7 +217,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 77709,
       "assetId": 77709
     },
@@ -321,7 +321,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 700,
       "resourceId": 199721,
       "assetId": 199721
     },
@@ -442,7 +442,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 3200,
       "resourceId": 223597,
       "assetId": 223597
     },
@@ -485,7 +485,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 900,
       "resourceId": 227232,
       "assetId": 227232
     },
@@ -528,7 +528,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 229236,
       "assetId": 229236
     },
@@ -564,7 +564,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 233866,
       "assetId": 233866
     },
@@ -601,7 +601,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 900,
       "resourceId": 238463,
       "assetId": 238463
     },
@@ -645,7 +645,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 1000,
       "resourceId": 239744,
       "assetId": 239744
     },
@@ -686,7 +686,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 700,
       "resourceId": 251633,
       "assetId": 251633
     },
@@ -723,7 +723,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 750,
       "resourceId": 255838,
       "assetId": 255838
     },
@@ -763,48 +763,9 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 750,
       "resourceId": 259027,
       "assetId": 259027
-    },
-    "259816": {
-      "name": "Abdallah Sima",
-      "cardName": "Sima",
-      "originalVersionId": "0",
-      "clubId": 64,
-      "leagueId": 16,
-      "countryId": 136,
-      "versionId": "2001",
-      "rating": 73,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "LW",
-      "possiblePositions": [
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        21
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        30,
-        38,
-        39
-      ],
-      "attributes": [
-        87,
-        74,
-        66,
-        71,
-        41,
-        72
-      ],
-      "hasDynamicImage": false,
-      "price": 400,
-      "resourceId": 259816,
-      "assetId": 259816
     },
     "270997": {
       "name": "Samson Baidoo",
@@ -840,7 +801,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 270997,
       "assetId": 270997
     },
@@ -938,7 +899,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 16750,
+      "price": 13750,
       "resourceId": 50536618,
       "assetId": 204970
     },
@@ -976,7 +937,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 1000,
       "resourceId": 50577036,
       "assetId": 245388
     },
@@ -1034,7 +995,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 12250,
+      "price": 12000,
       "resourceId": 50578336,
       "assetId": 246688
     },
@@ -1076,9 +1037,60 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 5500,
+      "price": 4300,
       "resourceId": 50588731,
       "assetId": 257083
+    },
+    "50591464": {
+      "name": "Abdallah Sima",
+      "cardName": "Sima",
+      "originalVersionId": "3",
+      "clubId": 64,
+      "leagueId": 16,
+      "countryId": 136,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        21,
+        4,
+        5,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        88,
+        83,
+        76,
+        80,
+        51,
+        81
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 50591464,
+      "assetId": 259816
     },
     "50603566": {
       "name": "Robin Risser",
@@ -1116,7 +1128,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 15000,
       "resourceId": 50603566,
       "assetId": 271918
     },
@@ -1158,7 +1170,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 750,
       "resourceId": 67365947,
       "assetId": 257083
     },

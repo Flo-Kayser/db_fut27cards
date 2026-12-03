@@ -33,7 +33,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 400,
       "resourceId": 79270,
       "assetId": 79270
     },
@@ -70,7 +70,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 600,
       "resourceId": 80283,
       "assetId": 80283
     },
@@ -110,7 +110,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 202884,
       "assetId": 202884
     },
@@ -191,7 +191,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 216435,
       "assetId": 216435
     },
@@ -230,7 +230,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 217870,
       "assetId": 217870
     },
@@ -264,7 +264,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 400,
       "resourceId": 220532,
       "assetId": 220532
     },
@@ -380,49 +380,6 @@
       "resourceId": 236632,
       "assetId": 236632
     },
-    "239380": {
-      "name": "Noa Lang",
-      "cardName": "Lang",
-      "originalVersionId": "0",
-      "clubId": 48,
-      "leagueId": 31,
-      "countryId": 34,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 5,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        20,
-        22,
-        25,
-        7,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        29,
-        30,
-        39
-      ],
-      "attributes": [
-        80,
-        77,
-        73,
-        84,
-        50,
-        68
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 239380,
-      "assetId": 239380
-    },
     "240716": {
       "name": "Mathías Olivera",
       "cardName": "Olivera",
@@ -459,7 +416,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 850,
       "resourceId": 240716,
       "assetId": 240716
     },
@@ -493,7 +450,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 1800,
       "resourceId": 242578,
       "assetId": 242578
     },
@@ -568,7 +525,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 244263,
       "assetId": 244263
     },
@@ -606,7 +563,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 1000,
       "resourceId": 245992,
       "assetId": 245992
     },
@@ -644,7 +601,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 900,
       "resourceId": 262394,
       "assetId": 262394
     },
@@ -683,7 +640,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 2700,
+      "price": 3500,
       "resourceId": 268474,
       "assetId": 268474
     },
@@ -717,7 +674,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 1200,
       "resourceId": 277244,
       "assetId": 277244
     },
@@ -754,7 +711,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 400,
       "resourceId": 277870,
       "assetId": 277870
     },
@@ -788,7 +745,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 278319,
       "assetId": 278319
     },
@@ -838,7 +795,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 15500,
+      "price": 13500,
       "resourceId": 50524633,
       "assetId": 192985
     },
@@ -943,9 +900,57 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 83000,
+      "price": 66500,
       "resourceId": 50568886,
       "assetId": 237238
+    },
+    "50571028": {
+      "name": "Noa Lang",
+      "cardName": "Lang",
+      "originalVersionId": "33",
+      "clubId": 48,
+      "leagueId": 31,
+      "countryId": 34,
+      "versionId": "33",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 5,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        20,
+        22,
+        25,
+        7,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        88,
+        86,
+        85,
+        89,
+        57,
+        78
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 13600,
+      "price": 0,
+      "resourceId": 50571028,
+      "assetId": 239380
     },
     "50591047": {
       "name": "Rasmus Højlund",
@@ -984,7 +989,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 14500,
       "resourceId": 50591047,
       "assetId": 259399
     },
@@ -1031,7 +1036,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 7800,
+      "price": 5600,
       "resourceId": 50608354,
       "assetId": 276706
     },

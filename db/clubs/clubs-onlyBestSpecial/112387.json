@@ -1,6 +1,48 @@
 {
   "clubName": "Al Ahli",
   "players": {
+    "50543876": {
+      "name": "Ivan Toney",
+      "cardName": "Toney",
+      "originalVersionId": "3",
+      "clubId": 112387,
+      "leagueId": 350,
+      "countryId": 14,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        20,
+        29,
+        4,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        82,
+        86,
+        75,
+        82,
+        54,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 50543876,
+      "assetId": 212228
+    },
     "50571130": {
       "name": "Galeno",
       "cardName": "Galeno",
@@ -45,7 +87,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 15500,
+      "price": 13000,
       "resourceId": 50571130,
       "assetId": 239482
     },
@@ -108,7 +150,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 62500,
+      "price": 56500,
       "resourceId": 50578905,
       "assetId": 247257
     },

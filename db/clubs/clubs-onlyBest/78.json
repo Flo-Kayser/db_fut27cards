@@ -69,53 +69,9 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 79342,
       "assetId": 79342
-    },
-    "198784": {
-      "name": "Alex Oxlade-Chamberlain",
-      "cardName": "Oxlade-Chamberlain",
-      "originalVersionId": "0",
-      "clubId": 78,
-      "leagueId": 50,
-      "countryId": 14,
-      "versionId": "2001",
-      "rating": 73,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM",
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        21
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        17,
-        21,
-        27,
-        31,
-        38
-      ],
-      "attributes": [
-        71,
-        73,
-        73,
-        75,
-        67,
-        69
-      ],
-      "hasDynamicImage": false,
-      "price": 950,
-      "resourceId": 198784,
-      "assetId": 198784
     },
     "200630": {
       "name": "James Forrest",
@@ -150,7 +106,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 200630,
       "assetId": 200630
     },
@@ -234,7 +190,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 226491,
       "assetId": 226491
     },
@@ -273,7 +229,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 228174,
       "assetId": 228174
     },
@@ -312,7 +268,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 200,
       "resourceId": 234072,
       "assetId": 234072
     },
@@ -396,7 +352,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 500,
       "resourceId": 235755,
       "assetId": 235755
     },
@@ -432,7 +388,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 2300,
+      "price": 550,
       "resourceId": 243203,
       "assetId": 243203
     },
@@ -472,7 +428,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 650,
       "resourceId": 245870,
       "assetId": 245870
     },
@@ -551,7 +507,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 256107,
       "assetId": 256107
     },
@@ -588,7 +544,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 750,
       "resourceId": 256383,
       "assetId": 256383
     },
@@ -622,7 +578,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 257237,
       "assetId": 257237
     },
@@ -658,7 +614,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 258928,
       "assetId": 258928
     },
@@ -701,7 +657,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 260397,
       "assetId": 260397
     },
@@ -776,7 +732,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 263561,
       "assetId": 263561
     },
@@ -819,7 +775,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 266446,
       "assetId": 266446
     },
@@ -853,7 +809,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 500,
       "resourceId": 50409188,
       "assetId": 77540
     },
@@ -892,7 +848,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 450,
       "resourceId": 50412000,
       "assetId": 80352
     },
@@ -952,9 +908,75 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 51500,
+      "price": 50000,
       "resourceId": 50413372,
       "assetId": 81724
+    },
+    "50530432": {
+      "name": "Alex Oxlade-Chamberlain",
+      "cardName": "Oxlade-Chamberlain",
+      "originalVersionId": "103",
+      "clubId": 78,
+      "leagueId": 50,
+      "countryId": 14,
+      "versionId": "103",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        0,
+        11,
+        12,
+        20,
+        22
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        149
+      ],
+      "attributes": [
+        85,
+        85,
+        84,
+        87,
+        75,
+        80
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50530432,
+      "assetId": 198784
     },
     "50537723": {
       "name": "Sam Johnstone",
@@ -988,7 +1010,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 1900,
+      "price": 2100,
       "resourceId": 50537723,
       "assetId": 206075
     },
@@ -1027,7 +1049,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 450,
       "resourceId": 50566334,
       "assetId": 234686
     },
@@ -1094,7 +1116,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 17750,
+      "price": 14250,
       "resourceId": 50575294,
       "assetId": 243646
     },

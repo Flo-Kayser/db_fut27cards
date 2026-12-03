@@ -45,7 +45,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 20250,
+    "price": 19500,
     "resourceId": 7743,
     "assetId": 7743
   },
@@ -84,7 +84,7 @@
       84
     ],
     "hasDynamicImage": false,
-    "price": 26000,
+    "price": 29000,
     "resourceId": 16254,
     "assetId": 16254
   },
@@ -129,7 +129,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 28250,
+    "price": 30750,
     "resourceId": 39386,
     "assetId": 39386
   },
@@ -176,7 +176,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 110000,
+    "price": 128000,
     "resourceId": 71608,
     "assetId": 71608
   },
@@ -223,7 +223,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 16500,
+    "price": 16250,
     "resourceId": 155897,
     "assetId": 155897
   },
@@ -268,7 +268,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 1600000,
+    "price": 1520000,
     "resourceId": 226301,
     "assetId": 226301
   },
@@ -318,7 +318,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 462000,
+    "price": 458000,
     "resourceId": 226330,
     "assetId": 226330
   },
@@ -365,7 +365,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 5121000,
+    "price": 5273000,
     "resourceId": 275243,
     "assetId": 275243
   },
@@ -424,7 +424,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 15250,
     "resourceId": 50405513,
     "assetId": 73865
   },
@@ -705,7 +705,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 26250,
+    "price": 23500,
     "resourceId": 50559444,
     "assetId": 227796
   },
@@ -827,7 +827,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 16500,
+    "price": 16000,
     "resourceId": 50570392,
     "assetId": 238744
   },
@@ -875,7 +875,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 12750,
     "resourceId": 50573144,
     "assetId": 241496
   },
@@ -926,7 +926,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 15750,
+    "price": 14000,
     "resourceId": 50574555,
     "assetId": 242907
   },
@@ -980,7 +980,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 8100,
+    "price": 7100,
     "resourceId": 50578973,
     "assetId": 247325
   },
@@ -1030,7 +1030,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 16500,
+    "price": 14750,
     "resourceId": 50586853,
     "assetId": 255205
   },
@@ -1085,7 +1085,7 @@
       66
     ],
     "hasDynamicImage": true,
-    "price": 15750,
+    "price": 14500,
     "resourceId": 50586923,
     "assetId": 255275
   },
@@ -1160,7 +1160,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 20250,
+    "price": 16750,
     "resourceId": 50588501,
     "assetId": 256853
   },
@@ -1209,9 +1209,119 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 85500,
+    "price": 76000,
     "resourceId": 50595660,
     "assetId": 264012
+  },
+  "50597739": {
+    "name": "Ashley Sanchez",
+    "cardName": "Sanchez",
+    "originalVersionId": "3",
+    "clubId": 116303,
+    "leagueId": 2221,
+    "countryId": 95,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "RM",
+    "possiblePositions": [
+      "CDM",
+      "CM",
+      "LM",
+      "LW",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      10,
+      12,
+      17,
+      2,
+      20,
+      21
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      149
+    ],
+    "attributes": [
+      88,
+      84,
+      84,
+      86,
+      40,
+      65
+    ],
+    "hasDynamicImage": true,
+    "price": 13250,
+    "resourceId": 50597739,
+    "assetId": 266091
+  },
+  "50598030": {
+    "name": "Roman Celentano",
+    "cardName": "Celentano",
+    "originalVersionId": "3",
+    "clubId": 113149,
+    "leagueId": 39,
+    "countryId": 95,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      10,
+      31,
+      32,
+      33
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      82,
+      81,
+      80,
+      84,
+      33,
+      84
+    ],
+    "hasDynamicImage": true,
+    "price": 13000,
+    "resourceId": 50598030,
+    "assetId": 266382
   },
   "50598166": {
     "name": "Niko Tsakiris",
@@ -1322,7 +1432,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 16500,
+    "price": 14500,
     "resourceId": 50598576,
     "assetId": 266928
   },
@@ -1370,7 +1480,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 13500,
     "resourceId": 50598916,
     "assetId": 267268
   },
@@ -1430,7 +1540,7 @@
       92
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 11500,
     "resourceId": 50599032,
     "assetId": 267384
   },
@@ -1630,7 +1740,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 19000,
+    "price": 18750,
     "resourceId": 50606461,
     "assetId": 274813
   },
@@ -1738,7 +1848,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 11750,
     "resourceId": 50609599,
     "assetId": 277951
   },
@@ -1789,7 +1899,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 12250,
     "resourceId": 50609822,
     "assetId": 278174
   },
@@ -1902,7 +2012,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 13750,
     "resourceId": 50611460,
     "assetId": 279812
   },
@@ -1961,7 +2071,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 579000,
+    "price": 580000,
     "resourceId": 67335194,
     "assetId": 226330
   },
@@ -2079,6 +2189,65 @@
     "price": 0,
     "resourceId": 83959945,
     "assetId": 73865
+  },
+  "84041977": {
+    "name": "Clint Dempsey",
+    "cardName": "Dempsey",
+    "originalVersionId": "18",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 95,
+    "versionId": "18",
+    "rating": 85,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      13,
+      5,
+      6,
+      8
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      85,
+      87,
+      83,
+      85,
+      47,
+      80
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 84041977,
+    "assetId": 155897
   },
   "84128987": {
     "name": "Bryan Reynolds",
@@ -2394,7 +2563,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 7899000,
+    "price": 7490000,
     "resourceId": 84161323,
     "assetId": 275243
   },

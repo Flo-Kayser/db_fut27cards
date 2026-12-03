@@ -38,7 +38,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 54000,
+      "price": 53500,
       "resourceId": 50402614,
       "assetId": 70966
     },
@@ -79,7 +79,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 16500,
+      "price": 13500,
       "resourceId": 50593126,
       "assetId": 261478
     },
@@ -159,6 +159,7 @@
       "playStyles": [
         0,
         20,
+        25,
         26,
         6,
         8
@@ -188,7 +189,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 11750,
       "resourceId": 50609494,
       "assetId": 277846
     },
@@ -229,7 +230,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 15750,
+      "price": 13250,
       "resourceId": 83957046,
       "assetId": 70966
     },
@@ -318,7 +319,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 590000,
+      "price": 561000,
       "resourceId": 84163926,
       "assetId": 277846
     },
@@ -401,9 +402,57 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 47750,
+      "price": 45750,
       "resourceId": 117701990,
       "assetId": 261478
+    },
+    "117718358": {
+      "name": "Nico Paz",
+      "cardName": "Nico Paz",
+      "originalVersionId": "3",
+      "clubId": 1745,
+      "leagueId": 31,
+      "countryId": 52,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        3,
+        6,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        85,
+        82,
+        83,
+        88,
+        56,
+        70
+      ],
+      "hasDynamicImage": true,
+      "price": 13500,
+      "resourceId": 117718358,
+      "assetId": 277846
     }
   }
 }

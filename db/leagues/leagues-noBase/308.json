@@ -38,7 +38,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 165000,
+    "price": 138000,
     "resourceId": 3622,
     "assetId": 3622
   },
@@ -87,7 +87,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 99500,
+    "price": 87500,
     "resourceId": 20775,
     "assetId": 20775
   },
@@ -348,7 +348,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 15500,
     "resourceId": 50418776,
     "assetId": 87128
   },
@@ -408,7 +408,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 618000,
+    "price": 582000,
     "resourceId": 50521010,
     "assetId": 189362
   },
@@ -462,7 +462,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 13750,
     "resourceId": 50557344,
     "assetId": 225696
   },
@@ -515,7 +515,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 22000,
+    "price": 22250,
     "resourceId": 50566782,
     "assetId": 235134
   },
@@ -568,7 +568,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 11750,
     "resourceId": 50578820,
     "assetId": 247172
   },
@@ -668,7 +668,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 13250,
     "resourceId": 50584577,
     "assetId": 252929
   },
@@ -724,7 +724,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 11750,
     "resourceId": 50586465,
     "assetId": 254817
   },
@@ -773,7 +773,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 12500,
     "resourceId": 50590377,
     "assetId": 258729
   },
@@ -822,7 +822,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 13000,
     "resourceId": 50597341,
     "assetId": 265693
   },
@@ -883,7 +883,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 31650,
+    "sbcPrice": 27000,
     "price": 0,
     "resourceId": 50597893,
     "assetId": 266245
@@ -946,7 +946,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 16250,
+    "price": 16000,
     "resourceId": 50602780,
     "assetId": 271132
   },
@@ -1047,7 +1047,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 20500,
+    "price": 16750,
     "resourceId": 50608900,
     "assetId": 277252
   },
@@ -1164,7 +1164,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 14750,
     "resourceId": 50611417,
     "assetId": 279769
   },
@@ -1211,9 +1211,60 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 7700,
+    "price": 5600,
     "resourceId": 67192245,
     "assetId": 83381
+  },
+  "67325184": {
+    "name": "Seko Fofana",
+    "cardName": "Fofana",
+    "originalVersionId": "103",
+    "clubId": 236,
+    "leagueId": 308,
+    "countryId": 108,
+    "versionId": "103",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      16,
+      2,
+      26,
+      8,
+      9
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      80,
+      85,
+      83,
+      86,
+      81,
+      88
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 17700,
+    "price": 0,
+    "resourceId": 67325184,
+    "assetId": 216320
   },
   "67356819": {
     "name": "Ianis Stoica",
@@ -1266,7 +1317,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 19250,
+    "price": 17750,
     "resourceId": 67356819,
     "assetId": 247955
   },
@@ -1329,7 +1380,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 257000,
+    "price": 250000,
     "resourceId": 83906855,
     "assetId": 20775
   },
@@ -1485,6 +1536,55 @@
     "price": 0,
     "resourceId": 84139009,
     "assetId": 252929
+  },
+  "84144809": {
+    "name": "Gabri Veiga",
+    "cardName": "Gabri Veiga",
+    "originalVersionId": "3",
+    "clubId": 236,
+    "leagueId": 308,
+    "countryId": 45,
+    "versionId": "3",
+    "rating": 83,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      22,
+      6,
+      7,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134
+    ],
+    "attributes": [
+      81,
+      80,
+      83,
+      84,
+      65,
+      78
+    ],
+    "hasDynamicImage": true,
+    "price": 13250,
+    "resourceId": 84144809,
+    "assetId": 258729
   },
   "84163332": {
     "name": "Samuel Dahl",

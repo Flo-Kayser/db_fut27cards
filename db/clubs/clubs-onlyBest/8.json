@@ -33,7 +33,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 73353,
       "assetId": 73353
     },
@@ -69,7 +69,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 500,
       "resourceId": 85700,
       "assetId": 85700
     },
@@ -105,7 +105,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 500,
       "resourceId": 85912,
       "assetId": 85912
     },
@@ -139,7 +139,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 450,
       "resourceId": 88606,
       "assetId": 88606
     },
@@ -179,7 +179,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 450,
       "resourceId": 88609,
       "assetId": 88609
     },
@@ -215,7 +215,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 203215,
       "assetId": 203215
     },
@@ -292,7 +292,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 221479,
       "assetId": 221479
     },
@@ -328,7 +328,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 650,
       "resourceId": 229266,
       "assetId": 229266
     },
@@ -363,7 +363,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 230084,
       "assetId": 230084
     },
@@ -404,7 +404,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 1100,
       "resourceId": 231554,
       "assetId": 231554
     },
@@ -445,7 +445,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 232104,
       "assetId": 232104
     },
@@ -481,7 +481,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1000,
       "resourceId": 236764,
       "assetId": 236764
     },
@@ -525,42 +525,6 @@
       "resourceId": 236822,
       "assetId": 236822
     },
-    "237161": {
-      "name": "Sean Longstaff",
-      "cardName": "Longstaff",
-      "originalVersionId": "0",
-      "clubId": 8,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 76,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 2,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        14,
-        18
-      ],
-      "attributes": [
-        55,
-        69,
-        77,
-        73,
-        72,
-        67
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 237161,
-      "assetId": 237161
-    },
     "244238": {
       "name": "Jaka Bijol",
       "cardName": "Bijol",
@@ -595,7 +559,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 900,
       "resourceId": 244238,
       "assetId": 244238
     },
@@ -676,7 +640,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 900,
       "resourceId": 247361,
       "assetId": 247361
     },
@@ -792,7 +756,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 4100,
+      "price": 3800,
       "resourceId": 262027,
       "assetId": 262027
     },
@@ -828,7 +792,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 263063,
       "assetId": 263063
     },
@@ -868,7 +832,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1500,
+      "price": 4100,
       "resourceId": 270206,
       "assetId": 270206
     },
@@ -910,7 +874,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 14000,
       "resourceId": 50553139,
       "assetId": 221491
     },
@@ -947,9 +911,63 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 50559018,
       "assetId": 227370
+    },
+    "50568809": {
+      "name": "Sean Longstaff",
+      "cardName": "Longstaff",
+      "originalVersionId": "3",
+      "clubId": 8,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        0,
+        11,
+        16,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        149
+      ],
+      "attributes": [
+        78,
+        76,
+        83,
+        80,
+        78,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 50568809,
+      "assetId": 237161
     },
     "50574178": {
       "name": "Noah Okafor",
@@ -1002,7 +1020,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 15750,
+      "price": 14750,
       "resourceId": 50574178,
       "assetId": 242530
     },
@@ -1120,7 +1138,9 @@
         "CAM",
         "CM",
         "LM",
-        "LW"
+        "LW",
+        "RW",
+        "ST"
       ],
       "playStyles": [
         13,
@@ -1144,9 +1164,16 @@
         132,
         133,
         134,
+        135,
+        136,
+        137,
         138,
         139,
-        140
+        140,
+        141,
+        142,
+        143,
+        144
       ],
       "attributes": [
         96,
