@@ -76,7 +76,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 75111,
       "assetId": 75111
     },
@@ -111,7 +111,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 78049,
       "assetId": 78049
     },
@@ -154,7 +154,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 81383,
       "assetId": 81383
     },
@@ -260,7 +260,7 @@
         50
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 83956,
       "assetId": 83956
     },
@@ -298,7 +298,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 550,
       "resourceId": 87127,
       "assetId": 87127
     },
@@ -374,7 +374,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 850,
       "resourceId": 234642,
       "assetId": 234642
     },
@@ -418,51 +418,6 @@
       "resourceId": 238160,
       "assetId": 238160
     },
-    "238545": {
-      "name": "Feras Al Brikan",
-      "cardName": "Al Brikan",
-      "originalVersionId": "0",
-      "clubId": 112387,
-      "leagueId": 350,
-      "countryId": 183,
-      "versionId": "2001",
-      "rating": 73,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "CM",
-        "LM",
-        "LW",
-        "ST"
-      ],
-      "playStyles": [
-        19,
-        5
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        27,
-        31,
-        38,
-        42,
-        43
-      ],
-      "attributes": [
-        81,
-        69,
-        61,
-        69,
-        47,
-        76
-      ],
-      "hasDynamicImage": false,
-      "price": 300,
-      "resourceId": 238545,
-      "assetId": 238545
-    },
     "242506": {
       "name": "Ali Majrashi",
       "cardName": "Majrashi",
@@ -499,7 +454,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 750,
       "resourceId": 242506,
       "assetId": 242506
     },
@@ -585,7 +540,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 255074,
       "assetId": 255074
     },
@@ -621,7 +576,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 260010,
       "assetId": 260010
     },
@@ -706,7 +661,7 @@
         48
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 262272,
       "assetId": 262272
     },
@@ -777,7 +732,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 263867,
       "assetId": 263867
     },
@@ -859,7 +814,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 270331,
       "assetId": 270331
     },
@@ -1044,7 +999,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 50411476,
       "assetId": 79828
     },
@@ -1090,6 +1045,69 @@
       "resourceId": 50543876,
       "assetId": 212228
     },
+    "50570193": {
+      "name": "Feras Al Brikan",
+      "cardName": "Al Brikan",
+      "originalVersionId": "58",
+      "clubId": 112387,
+      "leagueId": 350,
+      "countryId": 183,
+      "versionId": "58",
+      "rating": 84,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        19,
+        20,
+        5
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        85,
+        73,
+        81,
+        56,
+        86
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 8200,
+      "price": 0,
+      "resourceId": 50570193,
+      "assetId": 238545
+    },
     "50571130": {
       "name": "Galeno",
       "cardName": "Galeno",
@@ -1134,7 +1152,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 14250,
       "resourceId": 50571130,
       "assetId": 239482
     },
@@ -1197,7 +1215,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 56500,
+      "price": 65500,
       "resourceId": 50578905,
       "assetId": 247257
     },
@@ -1235,7 +1253,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 50604529,
       "assetId": 272881
     },
