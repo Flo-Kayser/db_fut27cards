@@ -99,7 +99,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 11250,
+      "price": 13000,
       "resourceId": 50417754,
       "assetId": 86106
     },
@@ -158,7 +158,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 30250,
+      "price": 31000,
       "resourceId": 50542162,
       "assetId": 210514
     },
@@ -225,7 +225,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 329000,
+      "price": 342000,
       "resourceId": 50560350,
       "assetId": 228702
     },
@@ -349,7 +349,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 2399000,
+      "price": 2126000,
       "resourceId": 50583502,
       "assetId": 251854
     },
@@ -403,7 +403,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 12250,
       "resourceId": 50608827,
       "assetId": 277179
     },
@@ -513,7 +513,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 156000,
+      "price": 170000,
       "resourceId": 84129044,
       "assetId": 242964
     },
@@ -571,7 +571,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 391000,
+      "price": 417000,
       "resourceId": 84137934,
       "assetId": 251854
     },
@@ -694,7 +694,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 4001000,
+      "price": 4211000,
       "resourceId": 100896715,
       "assetId": 233419
     },
@@ -764,7 +764,7 @@
       "leagueId": 53,
       "countryId": 45,
       "versionId": "33",
-      "rating": 92,
+      "rating": 93,
       "preferredFoot": "Left",
       "weakFoot": 4,
       "skillMoves": 5,
@@ -782,6 +782,7 @@
         20,
         21,
         23,
+        7,
         8
       ],
       "playStylesPlus": [
@@ -808,15 +809,15 @@
         144
       ],
       "attributes": [
-        90,
-        87,
-        90,
-        95,
-        43,
-        72
+        91,
+        88,
+        91,
+        96,
+        44,
+        73
       ],
       "hasDynamicImage": true,
-      "price": 3599000,
+      "price": 3926000,
       "resourceId": 117718155,
       "assetId": 277643
     },
@@ -885,8 +886,77 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 1095000,
+      "price": 1110000,
       "resourceId": 134451147,
+      "assetId": 233419
+    },
+    "168005579": {
+      "name": "Raphinha",
+      "cardName": "Raphinha",
+      "originalVersionId": "19",
+      "clubId": 241,
+      "leagueId": 53,
+      "countryId": 54,
+      "versionId": "19",
+      "rating": 90,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        2,
+        21,
+        23,
+        26,
+        6
+      ],
+      "playStylesPlus": [
+        25
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        93,
+        88,
+        89,
+        89,
+        57,
+        80
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 168005579,
       "assetId": 233419
     }
   }

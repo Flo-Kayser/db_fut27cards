@@ -32,7 +32,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 300,
       "resourceId": 74606,
       "assetId": 74606
     },
@@ -66,7 +66,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 74624,
       "assetId": 74624
     },
@@ -103,7 +103,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 74881,
       "assetId": 74881
     },
@@ -137,7 +137,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 500,
       "resourceId": 75378,
       "assetId": 75378
     },
@@ -171,7 +171,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 80005,
       "assetId": 80005
     },
@@ -205,7 +205,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 81732,
       "assetId": 81732
     },
@@ -322,7 +322,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 400,
       "resourceId": 243155,
       "assetId": 243155
     },
@@ -412,7 +412,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 246044,
       "assetId": 246044
     },
@@ -447,7 +447,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 400,
       "resourceId": 246455,
       "assetId": 246455
     },
@@ -600,7 +600,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 300,
       "resourceId": 269197,
       "assetId": 269197
     },
@@ -636,7 +636,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 200,
       "resourceId": 269639,
       "assetId": 269639
     },
@@ -670,50 +670,9 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 277597,
       "assetId": 277597
-    },
-    "50406346": {
-      "name": "Yassir Zabiri",
-      "cardName": "Zabiri",
-      "originalVersionId": "3",
-      "clubId": 456,
-      "leagueId": 53,
-      "countryId": 129,
-      "versionId": "3",
-      "rating": 80,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        20,
-        21,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        86,
-        81,
-        74,
-        83,
-        40,
-        70
-      ],
-      "hasDynamicImage": true,
-      "price": 14000,
-      "resourceId": 50406346,
-      "assetId": 74698
     },
     "50408387": {
       "name": "Pablo García",
@@ -752,7 +711,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 50408387,
       "assetId": 76739
     },
@@ -788,7 +747,7 @@
         50
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 50414585,
       "assetId": 82937
     },
@@ -873,7 +832,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 50567943,
       "assetId": 236295
     },
@@ -917,7 +876,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 50579377,
       "assetId": 247729
     },
@@ -958,7 +917,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 300,
       "resourceId": 50600270,
       "assetId": 268622
     },
@@ -997,19 +956,19 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 300,
       "resourceId": 50604373,
       "assetId": 272725
     },
-    "83960778": {
+    "117515210": {
       "name": "Yassir Zabiri",
       "cardName": "Zabiri",
-      "originalVersionId": "19",
+      "originalVersionId": "86",
       "clubId": 456,
       "leagueId": 53,
       "countryId": 129,
-      "versionId": "19",
-      "rating": 80,
+      "versionId": "86",
+      "rating": 86,
       "preferredFoot": "Left",
       "weakFoot": 3,
       "skillMoves": 3,
@@ -1018,8 +977,10 @@
         "ST"
       ],
       "playStyles": [
+        0,
         20,
         21,
+        25,
         6
       ],
       "playStylesPlus": [],
@@ -1030,16 +991,17 @@
         144
       ],
       "attributes": [
-        86,
-        81,
-        74,
-        83,
-        40,
-        70
+        90,
+        87,
+        78,
+        87,
+        43,
+        77
       ],
       "hasDynamicImage": true,
+      "sbcPrice": 16500,
       "price": 0,
-      "resourceId": 83960778,
+      "resourceId": 117515210,
       "assetId": 74698
     }
   }

@@ -65,8 +65,21 @@
         "tertiaryColor": "#94792e"
       }
     },
+    "17": {
+      "count": 6,
+      "file": "db/versions/17.json",
+      "details": {
+        "name": "Premier League Barclaysmen",
+        "hasStrip": true,
+        "createdAt": "2026-12-02T18:45:01.615Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_17_0.png",
+        "primaryColor": "#ffffff",
+        "secondaryColor": "#0e2a7d",
+        "tertiaryColor": "#566caf"
+      }
+    },
     "18": {
-      "count": 23,
+      "count": 31,
       "file": "db/versions/18.json",
       "details": {
         "name": "PL Barclaysmen Hero",
@@ -79,7 +92,7 @@
       }
     },
     "19": {
-      "count": 200,
+      "count": 223,
       "file": "db/versions/19.json",
       "details": {
         "name": "FUT Champions",
@@ -92,7 +105,7 @@
       }
     },
     "21": {
-      "count": 8,
+      "count": 21,
       "file": "db/versions/21.json",
       "details": {
         "name": "PL Barclaysmen ICON",
@@ -300,7 +313,7 @@
       }
     },
     "86": {
-      "count": 2,
+      "count": 3,
       "file": "db/versions/86.json",
       "details": {
         "name": "POTM LALIGA EA SPORTS",
@@ -522,8 +535,8 @@
     }
   },
   "meta": {
-    "totalVersions": 40,
-    "totalVersionsWithoutBase": 37,
-    "updatedAt": "2026-12-03T19:28:17.598Z"
+    "totalVersions": 41,
+    "totalVersionsWithoutBase": 38,
+    "updatedAt": "2026-12-05T00:52:02.304Z"
   }
 }

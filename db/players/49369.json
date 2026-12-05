@@ -36,7 +36,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 326000,
+    "price": 271000,
     "resourceId": 49369,
     "assetId": 49369,
     "originalVersionId": 12
@@ -80,10 +80,54 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 305000,
+    "price": 255000,
     "resourceId": 67158233,
     "assetId": 49369,
     "originalVersionId": 161
+  },
+  "117489881": {
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 45,
+    "versionId": "21",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      21,
+      4,
+      6,
+      7
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      91,
+      89,
+      77,
+      88,
+      46,
+      81
+    ],
+    "hasDynamicImage": true,
+    "price": 488000,
+    "resourceId": 117489881,
+    "assetId": 49369,
+    "originalVersionId": 21
   },
   "cardName": "Fernando Torres",
   "name": "Fernando Torres"

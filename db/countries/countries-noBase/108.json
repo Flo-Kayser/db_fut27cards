@@ -44,7 +44,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 553000,
+    "price": 440000,
     "resourceId": 20289,
     "assetId": 20289
   },
@@ -87,7 +87,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 338000,
+    "price": 240000,
     "resourceId": 31432,
     "assetId": 31432
   },
@@ -276,7 +276,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 110000,
+    "price": 104000,
     "resourceId": 50414884,
     "assetId": 83236
   },
@@ -333,7 +333,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 106000,
+    "price": 103000,
     "resourceId": 50502381,
     "assetId": 170733
   },
@@ -377,7 +377,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 151000,
+    "price": 130000,
     "resourceId": 50520076,
     "assetId": 188428
   },
@@ -485,7 +485,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 13750,
     "resourceId": 50562620,
     "assetId": 230972
   },
@@ -528,7 +528,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 23750,
+    "price": 22750,
     "resourceId": 50591213,
     "assetId": 259565
   },
@@ -619,7 +619,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 13250,
     "resourceId": 50608167,
     "assetId": 276519
   },
@@ -665,7 +665,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 14250,
     "resourceId": 50611505,
     "assetId": 279857
   },
@@ -723,7 +723,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 578000,
+    "price": 446000,
     "resourceId": 67129153,
     "assetId": 20289
   },
@@ -779,9 +779,54 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 189000,
+    "price": 190000,
     "resourceId": 67186876,
     "assetId": 78012
+  },
+  "67228016": {
+    "name": "Kolo Touré",
+    "cardName": "Touré",
+    "originalVersionId": "18",
+    "clubId": 114605,
+    "leagueId": 13,
+    "countryId": 108,
+    "versionId": "18",
+    "rating": 88,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB"
+    ],
+    "playStyles": [
+      17,
+      18,
+      25,
+      28
+    ],
+    "playStylesPlus": [
+      16
+    ],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      148
+    ],
+    "attributes": [
+      84,
+      58,
+      63,
+      67,
+      89,
+      87
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 148350,
+    "price": 0,
+    "resourceId": 67228016,
+    "assetId": 119152
   },
   "67325184": {
     "name": "Seko Fofana",
@@ -829,7 +874,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 17700,
+    "sbcPrice": 11850,
     "price": 0,
     "resourceId": 67325184,
     "assetId": 216320
@@ -874,6 +919,52 @@
     "price": 13500,
     "resourceId": 67386042,
     "assetId": 277178
+  },
+  "83917512": {
+    "name": "Didier Drogba",
+    "cardName": "Drogba",
+    "originalVersionId": "21",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 108,
+    "versionId": "21",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      2,
+      22,
+      24,
+      29,
+      4,
+      7
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      88,
+      91,
+      80,
+      83,
+      45,
+      91
+    ],
+    "hasDynamicImage": true,
+    "price": 340000,
+    "resourceId": 83917512,
+    "assetId": 31432
   },
   "84117052": {
     "name": "Adriel Ba Loua",
@@ -1116,5 +1207,63 @@
     "price": 0,
     "resourceId": 100940474,
     "assetId": 277178
+  },
+  "117460801": {
+    "name": "Yaya Touré",
+    "cardName": "Touré",
+    "originalVersionId": "21",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 108,
+    "versionId": "21",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      17,
+      2,
+      24,
+      28,
+      29,
+      8
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      149
+    ],
+    "attributes": [
+      82,
+      88,
+      91,
+      85,
+      83,
+      92
+    ],
+    "hasDynamicImage": true,
+    "price": 651000,
+    "resourceId": 117460801,
+    "assetId": 20289
   }
 }

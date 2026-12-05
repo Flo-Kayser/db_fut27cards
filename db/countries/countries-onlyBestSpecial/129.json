@@ -49,50 +49,9 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 18000,
     "resourceId": 50401665,
     "assetId": 70017
-  },
-  "50406346": {
-    "name": "Yassir Zabiri",
-    "cardName": "Zabiri",
-    "originalVersionId": "3",
-    "clubId": 456,
-    "leagueId": 53,
-    "countryId": 129,
-    "versionId": "3",
-    "rating": 80,
-    "preferredFoot": "Left",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      20,
-      21,
-      6
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      86,
-      81,
-      74,
-      83,
-      40,
-      70
-    ],
-    "hasDynamicImage": true,
-    "price": 14000,
-    "resourceId": 50406346,
-    "assetId": 74698
   },
   "50576397": {
     "name": "Nayef Aguerd",
@@ -134,7 +93,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 11500,
     "resourceId": 50576397,
     "assetId": 244749
   },
@@ -201,7 +160,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 12000,
+    "price": 11750,
     "resourceId": 50607066,
     "assetId": 275418
   },
@@ -364,15 +323,59 @@
     "resourceId": 83956097,
     "assetId": 70017
   },
-  "83960778": {
+  "84130829": {
+    "name": "Nayef Aguerd",
+    "cardName": "Aguerd",
+    "originalVersionId": "19",
+    "clubId": 219,
+    "leagueId": 16,
+    "countryId": 129,
+    "versionId": "19",
+    "rating": 85,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB"
+    ],
+    "playStyles": [
+      19,
+      28,
+      4,
+      9
+    ],
+    "playStylesPlus": [
+      17
+    ],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      148
+    ],
+    "attributes": [
+      80,
+      55,
+      72,
+      73,
+      86,
+      86
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 84130829,
+    "assetId": 244749
+  },
+  "117515210": {
     "name": "Yassir Zabiri",
     "cardName": "Zabiri",
-    "originalVersionId": "19",
+    "originalVersionId": "86",
     "clubId": 456,
     "leagueId": 53,
     "countryId": 129,
-    "versionId": "19",
-    "rating": 80,
+    "versionId": "86",
+    "rating": 86,
     "preferredFoot": "Left",
     "weakFoot": 3,
     "skillMoves": 3,
@@ -381,8 +384,10 @@
       "ST"
     ],
     "playStyles": [
+      0,
       20,
       21,
+      25,
       6
     ],
     "playStylesPlus": [],
@@ -393,16 +398,17 @@
       144
     ],
     "attributes": [
-      86,
-      81,
-      74,
-      83,
-      40,
-      70
+      90,
+      87,
+      78,
+      87,
+      43,
+      77
     ],
     "hasDynamicImage": true,
+    "sbcPrice": 16500,
     "price": 0,
-    "resourceId": 83960778,
+    "resourceId": 117515210,
     "assetId": 74698
   }
 }

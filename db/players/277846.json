@@ -35,7 +35,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 1200,
+    "price": 1000,
     "resourceId": 277846,
     "assetId": 277846,
     "originalVersionId": 0
@@ -88,7 +88,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 12500,
     "resourceId": 50609494,
     "assetId": 277846,
     "originalVersionId": 22
@@ -134,7 +134,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 561000,
+    "price": 596000,
     "resourceId": 84163926,
     "assetId": 277846,
     "originalVersionId": 8
@@ -180,10 +180,56 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 11750,
     "resourceId": 117718358,
     "assetId": 277846,
     "originalVersionId": 3
+  },
+  "168050006": {
+    "clubId": 1745,
+    "leagueId": 31,
+    "countryId": 52,
+    "versionId": "19",
+    "rating": 86,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      20,
+      3,
+      6,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      85,
+      82,
+      83,
+      88,
+      56,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 168050006,
+    "assetId": 277846,
+    "originalVersionId": 19
   },
   "cardName": "Nico Paz",
   "name": "Nico Paz"
