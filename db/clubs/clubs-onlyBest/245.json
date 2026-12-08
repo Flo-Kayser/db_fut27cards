@@ -36,7 +36,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 400,
       "resourceId": 71351,
       "assetId": 71351
     },
@@ -147,7 +147,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 75822,
       "assetId": 75822
     },
@@ -181,7 +181,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 76116,
       "assetId": 76116
     },
@@ -223,7 +223,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 76944,
       "assetId": 76944
     },
@@ -257,7 +257,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 80146,
       "assetId": 80146
     },
@@ -291,7 +291,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 1000,
       "resourceId": 80663,
       "assetId": 80663
     },
@@ -329,7 +329,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 81845,
       "assetId": 81845
     },
@@ -367,54 +367,9 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 82736,
       "assetId": 82736
-    },
-    "82789": {
-      "name": "Abdellah Ouazane",
-      "cardName": "Ouazane",
-      "originalVersionId": "0",
-      "clubId": 245,
-      "leagueId": 10,
-      "countryId": 129,
-      "versionId": "2001",
-      "rating": 66,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "CM",
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        11,
-        13,
-        22
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        21,
-        31,
-        32,
-        33,
-        40
-      ],
-      "attributes": [
-        76,
-        61,
-        64,
-        71,
-        42,
-        63
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 82789,
-      "assetId": 82789
     },
     "190815": {
       "name": "Daley Blind",
@@ -455,7 +410,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 190815,
       "assetId": 190815
     },
@@ -541,7 +496,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 200260,
       "assetId": 200260
     },
@@ -699,7 +654,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 236571,
       "assetId": 236571
     },
@@ -735,7 +690,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 350,
       "resourceId": 236572,
       "assetId": 236572
     },
@@ -778,7 +733,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 253399,
       "assetId": 253399
     },
@@ -817,7 +772,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 3800,
+      "price": 3600,
       "resourceId": 258911,
       "assetId": 258911
     },
@@ -859,7 +814,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 264220,
       "assetId": 264220
     },
@@ -899,7 +854,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 269153,
       "assetId": 269153
     },
@@ -945,7 +900,7 @@
         49
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 274288,
       "assetId": 274288
     },
@@ -988,6 +943,63 @@
       "price": 700,
       "resourceId": 277797,
       "assetId": 277797
+    },
+    "50414437": {
+      "name": "Abdellah Ouazane",
+      "cardName": "Ouazane",
+      "originalVersionId": "62",
+      "clubId": 245,
+      "leagueId": 10,
+      "countryId": 129,
+      "versionId": "62",
+      "rating": 72,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        11,
+        13,
+        20,
+        22
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        83,
+        70,
+        73,
+        74,
+        44,
+        68
+      ],
+      "hasDynamicImage": true,
+      "price": 12250,
+      "resourceId": 50414437,
+      "assetId": 82789
     },
     "50417215": {
       "name": "Ryan van de Pavert",
@@ -1112,7 +1124,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 50555806,
       "assetId": 224158
     },
@@ -1153,7 +1165,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 50576017,
       "assetId": 244369
     },

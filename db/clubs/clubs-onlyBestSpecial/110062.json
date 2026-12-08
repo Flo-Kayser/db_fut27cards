@@ -1,6 +1,54 @@
 {
   "clubName": "Girona FC",
   "players": {
+    "50415165": {
+      "name": "Izan González",
+      "cardName": "Izan González",
+      "originalVersionId": "62",
+      "clubId": 110062,
+      "leagueId": 54,
+      "countryId": 45,
+      "versionId": "62",
+      "rating": 73,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        10,
+        15,
+        16
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        75,
+        65,
+        71,
+        74,
+        67,
+        71
+      ],
+      "hasDynamicImage": true,
+      "price": 5600,
+      "resourceId": 50415165,
+      "assetId": 83517
+    },
     "50603189": {
       "name": "Vladyslav Vanat",
       "cardName": "Vanat",
@@ -38,7 +86,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 12250,
       "resourceId": 50603189,
       "assetId": 271541
     },
