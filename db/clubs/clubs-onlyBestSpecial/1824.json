@@ -1,6 +1,53 @@
 {
   "clubName": "Frankfurt",
   "players": {
+    "50407930": {
+      "name": "Younes Ebnoutalib",
+      "cardName": "Ebnoutalib",
+      "originalVersionId": "8",
+      "clubId": 1824,
+      "leagueId": 19,
+      "countryId": 21,
+      "versionId": "8",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "LM",
+        "ST"
+      ],
+      "playStyles": [
+        2,
+        21,
+        22,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        89,
+        88,
+        66,
+        86,
+        41,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 114000,
+      "resourceId": 50407930,
+      "assetId": 76282
+    },
     "50523966": {
       "name": "Mario Götze",
       "cardName": "Götze",
@@ -65,7 +112,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 11750,
       "resourceId": 50523966,
       "assetId": 192318
     },
@@ -146,7 +193,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 15000,
       "resourceId": 67371523,
       "assetId": 262659
     },
