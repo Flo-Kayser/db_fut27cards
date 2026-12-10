@@ -1,6 +1,63 @@
 {
   "clubName": "CF Cruz Azul",
   "players": {
+    "50589432": {
+      "name": "Erik Lira",
+      "cardName": "Lira",
+      "originalVersionId": "58",
+      "clubId": 1878,
+      "leagueId": 341,
+      "countryId": 83,
+      "versionId": "58",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CB",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        17,
+        18,
+        28,
+        8
+      ],
+      "playStylesPlus": [
+        26
+      ],
+      "rolesPlus": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        148,
+        149
+      ],
+      "attributes": [
+        83,
+        70,
+        75,
+        78,
+        86,
+        84
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 17300,
+      "price": 0,
+      "resourceId": 50589432,
+      "assetId": 257784
+    },
     "67354218": {
       "name": "José Paradela",
       "cardName": "Paradela",
@@ -53,7 +110,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 17750,
+      "price": 25250,
       "resourceId": 67354218,
       "assetId": 245354
     }

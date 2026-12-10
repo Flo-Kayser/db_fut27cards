@@ -109,7 +109,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 79246,
       "assetId": 79246
     },
@@ -254,7 +254,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 600,
       "resourceId": 85397,
       "assetId": 85397
     },
@@ -659,7 +659,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 10000,
+      "price": 0,
       "resourceId": 236441,
       "assetId": 236441
     },
@@ -699,7 +699,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 550,
       "resourceId": 242249,
       "assetId": 242249
     },
@@ -736,7 +736,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 500,
       "resourceId": 242287,
       "assetId": 242287
     },
@@ -935,7 +935,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 350,
       "resourceId": 247802,
       "assetId": 247802
     },
@@ -1130,7 +1130,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 279168,
       "assetId": 279168
     },
@@ -1174,6 +1174,62 @@
       "price": 0,
       "resourceId": 50524014,
       "assetId": 192366
+    },
+    "50546645": {
+      "name": "Ángel Correa",
+      "cardName": "Correa",
+      "originalVersionId": "3",
+      "clubId": 1876,
+      "leagueId": 353,
+      "countryId": 52,
+      "versionId": "3",
+      "rating": 83,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        20,
+        6,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        85,
+        80,
+        87,
+        55,
+        78
+      ],
+      "hasDynamicImage": true,
+      "price": 39500,
+      "resourceId": 50546645,
+      "assetId": 214997
     }
   }
 }

@@ -38,7 +38,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 42250,
+    "price": 48250,
     "resourceId": 227261,
     "assetId": 227261
   },
@@ -82,7 +82,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 21000,
+    "price": 19000,
     "resourceId": 227271,
     "assetId": 227271
   },
@@ -210,7 +210,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 668000,
+    "price": 723000,
     "resourceId": 50558851,
     "assetId": 227203
   },
@@ -328,7 +328,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 14750,
     "resourceId": 50565399,
     "assetId": 233751
   },
@@ -382,7 +382,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 52000,
+    "price": 56500,
     "resourceId": 50568845,
     "assetId": 237197
   },
@@ -435,7 +435,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 132000,
+    "price": 128000,
     "resourceId": 50568936,
     "assetId": 237288
   },
@@ -533,7 +533,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 33750,
+    "price": 33000,
     "resourceId": 50575052,
     "assetId": 243404
   },
@@ -581,7 +581,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 15000,
     "resourceId": 50575712,
     "assetId": 244064
   },
@@ -687,7 +687,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 52000,
+    "price": 49500,
     "resourceId": 50577478,
     "assetId": 245830
   },
@@ -730,7 +730,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 39000,
+    "price": 39750,
     "resourceId": 50577867,
     "assetId": 246219
   },
@@ -837,7 +837,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 14750,
     "resourceId": 50588656,
     "assetId": 257008
   },
@@ -1011,7 +1011,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 33000,
+    "price": 32000,
     "resourceId": 50596584,
     "assetId": 264936
   },
@@ -1023,7 +1023,7 @@
     "leagueId": 2216,
     "countryId": 21,
     "versionId": "150",
-    "rating": 85,
+    "rating": 86,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
@@ -1060,12 +1060,12 @@
       144
     ],
     "attributes": [
-      91,
-      83,
-      75,
-      85,
-      56,
-      84
+      92,
+      84,
+      76,
+      86,
+      57,
+      85
     ],
     "hasDynamicImage": true,
     "price": 0,
@@ -1117,6 +1117,55 @@
     "price": 0,
     "resourceId": 50596673,
     "assetId": 265025
+  },
+  "50596894": {
+    "name": "Drew Spence",
+    "cardName": "Spence",
+    "originalVersionId": "3",
+    "clubId": 116011,
+    "leagueId": 2216,
+    "countryId": 82,
+    "versionId": "3",
+    "rating": 83,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CDM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      17,
+      2,
+      20,
+      4
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      80,
+      78,
+      81,
+      80,
+      82,
+      86
+    ],
+    "hasDynamicImage": false,
+    "price": 10500,
+    "resourceId": 50596894,
+    "assetId": 265246
   },
   "50596897": {
     "name": "Lauren James",
@@ -1178,7 +1227,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 32250,
+    "price": 35750,
     "resourceId": 50596897,
     "assetId": 265249
   },
@@ -1222,7 +1271,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 13000,
     "resourceId": 50596941,
     "assetId": 265293
   },
@@ -1271,7 +1320,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 12000,
+    "price": 11500,
     "resourceId": 50596965,
     "assetId": 265317
   },
@@ -1321,7 +1370,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 14250,
     "resourceId": 50604747,
     "assetId": 273099
   },
@@ -1377,7 +1426,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 14250,
     "resourceId": 50604825,
     "assetId": 273177
   },
@@ -1607,6 +1656,63 @@
     "price": 11750,
     "resourceId": 67336110,
     "assetId": 227246
+  },
+  "67373811": {
+    "name": "Nicole Anyomi",
+    "cardName": "Anyomi",
+    "originalVersionId": "3",
+    "clubId": 132176,
+    "leagueId": 2216,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      14,
+      20,
+      23,
+      25,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      84,
+      77,
+      86,
+      58,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 20750,
+    "resourceId": 67373811,
+    "assetId": 264947
   },
   "84113283": {
     "name": "Alexia Putellas",

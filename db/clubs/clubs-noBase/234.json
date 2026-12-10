@@ -1,6 +1,50 @@
 {
   "clubName": "SL Benfica",
   "players": {
+    "50560836": {
+      "name": "Vangelis Pavlidis",
+      "cardName": "Pavlidis",
+      "originalVersionId": "3",
+      "clubId": 234,
+      "leagueId": 308,
+      "countryId": 22,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        26,
+        4,
+        5,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        83,
+        86,
+        75,
+        84,
+        52,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 10750,
+      "resourceId": 50560836,
+      "assetId": 229188
+    },
     "50578820": {
       "name": "Jhon Durán",
       "cardName": "Durán",
@@ -50,7 +94,7 @@
         91
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 17250,
       "resourceId": 50578820,
       "assetId": 247172
     },
@@ -97,7 +141,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 21000,
+      "price": 22750,
       "resourceId": 50608900,
       "assetId": 277252
     },

@@ -150,7 +150,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 200,
       "resourceId": 85572,
       "assetId": 85572
     },
@@ -260,7 +260,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 234426,
       "assetId": 234426
     },
@@ -346,51 +346,9 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 450,
       "resourceId": 238126,
       "assetId": 238126
-    },
-    "238581": {
-      "name": "Rubén Vargas",
-      "cardName": "Vargas",
-      "originalVersionId": "0",
-      "clubId": 481,
-      "leagueId": 53,
-      "countryId": 47,
-      "versionId": "2002",
-      "rating": 78,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LW",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW",
-        "RW"
-      ],
-      "playStyles": [
-        20,
-        25
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        27,
-        38,
-        39
-      ],
-      "attributes": [
-        87,
-        72,
-        73,
-        80,
-        56,
-        67
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 238581,
-      "assetId": 238581
     },
     "243034": {
       "name": "Alfon",
@@ -470,7 +428,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1600,
       "resourceId": 246683,
       "assetId": 246683
     },
@@ -506,7 +464,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 300,
       "resourceId": 257853,
       "assetId": 257853
     },
@@ -594,7 +552,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 550,
       "resourceId": 260813,
       "assetId": 260813
     },
@@ -633,7 +591,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 550,
       "resourceId": 262237,
       "assetId": 262237
     },
@@ -709,7 +667,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 700,
       "resourceId": 267960,
       "assetId": 267960
     },
@@ -751,7 +709,7 @@
         51
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 600,
       "resourceId": 270301,
       "assetId": 270301
     },
@@ -791,7 +749,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1600,
       "resourceId": 271755,
       "assetId": 271755
     },
@@ -861,7 +819,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 650,
       "resourceId": 278394,
       "assetId": 278394
     },
@@ -895,7 +853,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 200,
       "resourceId": 279507,
       "assetId": 279507
     },
@@ -949,6 +907,66 @@
       "price": 0,
       "resourceId": 50561297,
       "assetId": 229649
+    },
+    "50570229": {
+      "name": "Rubén Vargas",
+      "cardName": "Vargas",
+      "originalVersionId": "3",
+      "clubId": 481,
+      "leagueId": 53,
+      "countryId": 47,
+      "versionId": "3",
+      "rating": 83,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        13,
+        20,
+        25,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        90,
+        80,
+        79,
+        85,
+        62,
+        73
+      ],
+      "hasDynamicImage": true,
+      "price": 13750,
+      "resourceId": 50570229,
+      "assetId": 238581
     },
     "50577278": {
       "name": "Youssouf Fofana",
@@ -1069,7 +1087,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 50594305,
       "assetId": 262657
     }

@@ -1,6 +1,48 @@
 {
   "clubName": "Stade Rennais FC",
   "players": {
+    "50402063": {
+      "name": "Estéban Lepaul",
+      "cardName": "Lepaul",
+      "originalVersionId": "3",
+      "clubId": 74,
+      "leagueId": 16,
+      "countryId": 18,
+      "versionId": "3",
+      "rating": 84,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        26,
+        4,
+        6,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        84,
+        86,
+        65,
+        82,
+        43,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50402063,
+      "assetId": 70415
+    },
     "50567621": {
       "name": "Sebastian Szymański",
       "cardName": "Szymański",
@@ -60,7 +102,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 13750,
+      "price": 14250,
       "resourceId": 50567621,
       "assetId": 235973
     },
@@ -111,7 +153,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 14000,
       "resourceId": 50574555,
       "assetId": 242907
     },
@@ -153,7 +195,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 12000,
+      "price": 12500,
       "resourceId": 50585769,
       "assetId": 254121
     },

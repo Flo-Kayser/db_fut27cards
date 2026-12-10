@@ -258,7 +258,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 2000,
       "resourceId": 81585,
       "assetId": 81585
     },
@@ -435,7 +435,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 800,
       "resourceId": 208987,
       "assetId": 208987
     },
@@ -724,7 +724,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 600,
       "resourceId": 253039,
       "assetId": 253039
     },
@@ -766,7 +766,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 550,
       "resourceId": 255487,
       "assetId": 255487
     },
@@ -959,7 +959,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 2000,
+      "price": 1500,
       "resourceId": 276609,
       "assetId": 276609
     },
@@ -1110,7 +1110,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 550,
       "resourceId": 50541050,
       "assetId": 209402
     },
@@ -1146,9 +1146,56 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 500,
       "resourceId": 50553557,
       "assetId": 221909
+    },
+    "50570915": {
+      "name": "Afimico Pululu",
+      "cardName": "Pululu",
+      "originalVersionId": "3",
+      "clubId": 113222,
+      "leagueId": 350,
+      "countryId": 110,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        21,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        89,
+        82,
+        67,
+        84,
+        35,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50570915,
+      "assetId": 239267
     }
   }
 }

@@ -75,7 +75,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 71297,
       "assetId": 71297
     },
@@ -262,7 +262,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 3200,
       "resourceId": 80308,
       "assetId": 80308
     },
@@ -578,42 +578,6 @@
       "price": 350,
       "resourceId": 236474,
       "assetId": 236474
-    },
-    "238503": {
-      "name": "Leo Weinkauf",
-      "cardName": "Weinkauf",
-      "originalVersionId": "0",
-      "clubId": 485,
-      "leagueId": 20,
-      "countryId": 21,
-      "versionId": "2001",
-      "rating": 66,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [
-        32
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        1
-      ],
-      "attributes": [
-        65,
-        67,
-        53,
-        71,
-        35,
-        69
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 238503,
-      "assetId": 238503
     },
     "245582": {
       "name": "Benjamin Källman",
@@ -1176,6 +1140,47 @@
       "price": 250,
       "resourceId": 50414510,
       "assetId": 82862
+    },
+    "50570151": {
+      "name": "Leo Weinkauf",
+      "cardName": "Weinkauf",
+      "originalVersionId": "3",
+      "clubId": 485,
+      "leagueId": 20,
+      "countryId": 21,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        31,
+        32,
+        34,
+        35
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        82,
+        83,
+        70,
+        87,
+        50,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50570151,
+      "assetId": 238503
     },
     "50594704": {
       "name": "Emir Sahiti",

@@ -74,7 +74,7 @@
         49
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 81844,
       "assetId": 81844
     },
@@ -110,7 +110,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 400,
       "resourceId": 204092,
       "assetId": 204092
     },
@@ -302,46 +302,6 @@
       "price": 650,
       "resourceId": 212242,
       "assetId": 212242
-    },
-    "234236": {
-      "name": "Patrik Schick",
-      "cardName": "Schick",
-      "originalVersionId": "0",
-      "clubId": 32,
-      "leagueId": 19,
-      "countryId": 12,
-      "versionId": "2002",
-      "rating": 83,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        1,
-        6
-      ],
-      "playStylesPlus": [
-        4
-      ],
-      "rolesPlus": [
-        42,
-        144
-      ],
-      "attributes": [
-        70,
-        83,
-        71,
-        81,
-        38,
-        78
-      ],
-      "hasDynamicImage": false,
-      "price": 700,
-      "resourceId": 234236,
-      "assetId": 234236
     },
     "236786": {
       "name": "Martin Terrier",
@@ -630,7 +590,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 262151,
       "assetId": 262151
     },
@@ -669,7 +629,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 270033,
       "assetId": 270033
     },
@@ -712,7 +672,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 272781,
       "assetId": 272781
     },
@@ -927,7 +887,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 20750,
+      "price": 19500,
       "resourceId": 50588501,
       "assetId": 256853
     },
@@ -1114,9 +1074,53 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 13500,
+      "price": 12000,
       "resourceId": 50608549,
       "assetId": 276901
+    },
+    "67343100": {
+      "name": "Patrik Schick",
+      "cardName": "Schick",
+      "originalVersionId": "3",
+      "clubId": 32,
+      "leagueId": 19,
+      "countryId": 12,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        2,
+        29,
+        6
+      ],
+      "playStylesPlus": [
+        4
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        82,
+        86,
+        74,
+        84,
+        40,
+        81
+      ],
+      "hasDynamicImage": true,
+      "price": 10750,
+      "resourceId": 67343100,
+      "assetId": 234236
     },
     "67350716": {
       "name": "Moussa Diaby",
@@ -1140,6 +1144,7 @@
         "ST"
       ],
       "playStyles": [
+        12,
         13,
         20,
         21,

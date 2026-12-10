@@ -38,7 +38,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 120000,
+    "price": 111000,
     "resourceId": 77676,
     "assetId": 77676
   },
@@ -129,7 +129,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 19000,
+    "price": 19750,
     "resourceId": 150418,
     "assetId": 150418
   },
@@ -173,7 +173,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 91500,
+    "price": 99500,
     "resourceId": 166676,
     "assetId": 166676
   },
@@ -221,7 +221,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 1175000,
+    "price": 1274000,
     "resourceId": 168473,
     "assetId": 168473
   },
@@ -269,7 +269,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 224000,
+    "price": 231000,
     "resourceId": 182521,
     "assetId": 182521
   },
@@ -313,7 +313,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 388000,
+    "price": 380000,
     "resourceId": 190048,
     "assetId": 190048
   },
@@ -355,7 +355,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 18250,
+    "price": 19750,
     "resourceId": 215732,
     "assetId": 215732
   },
@@ -393,7 +393,7 @@
       92
     ],
     "hasDynamicImage": false,
-    "price": 142000,
+    "price": 157000,
     "resourceId": 226293,
     "assetId": 226293
   },
@@ -435,7 +435,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 24500,
+    "price": 25000,
     "resourceId": 226306,
     "assetId": 226306
   },
@@ -479,7 +479,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 27250,
+    "price": 27000,
     "resourceId": 226373,
     "assetId": 226373
   },
@@ -528,7 +528,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 2294000,
+    "price": 2195000,
     "resourceId": 238435,
     "assetId": 238435
   },
@@ -570,7 +570,7 @@
       79
     ],
     "hasDynamicImage": false,
-    "price": 75000,
+    "price": 80000,
     "resourceId": 242510,
     "assetId": 242510
   },
@@ -618,7 +618,7 @@
       78
     ],
     "hasDynamicImage": false,
-    "price": 730000,
+    "price": 751000,
     "resourceId": 243075,
     "assetId": 243075
   },
@@ -661,7 +661,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 73500,
+    "price": 76000,
     "resourceId": 261593,
     "assetId": 261593
   },
@@ -705,7 +705,7 @@
       88
     ],
     "hasDynamicImage": false,
-    "price": 117000,
+    "price": 116000,
     "resourceId": 275276,
     "assetId": 275276
   },
@@ -752,7 +752,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 114000,
+    "price": 128000,
     "resourceId": 50407930,
     "assetId": 76282
   },
@@ -851,7 +851,7 @@
       50
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 14250,
     "resourceId": 50412102,
     "assetId": 80454
   },
@@ -875,6 +875,7 @@
       10,
       30,
       31,
+      33,
       9
     ],
     "playStylesPlus": [
@@ -948,7 +949,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 17750,
+    "price": 21250,
     "resourceId": 50519998,
     "assetId": 188350
   },
@@ -1060,7 +1061,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 13000,
     "resourceId": 50523966,
     "assetId": 192318
   },
@@ -1156,7 +1157,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 14250,
     "resourceId": 50539510,
     "assetId": 207862
   },
@@ -1309,7 +1310,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 21500,
+    "price": 22250,
     "resourceId": 50555289,
     "assetId": 223641
   },
@@ -1451,6 +1452,47 @@
     "resourceId": 50568180,
     "assetId": 236532
   },
+  "50570151": {
+    "name": "Leo Weinkauf",
+    "cardName": "Weinkauf",
+    "originalVersionId": "3",
+    "clubId": 485,
+    "leagueId": 20,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      31,
+      32,
+      34,
+      35
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      82,
+      83,
+      70,
+      87,
+      50,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 10500,
+    "resourceId": 50570151,
+    "assetId": 238503
+  },
   "50573384": {
     "name": "Yann Aurel Bisseck",
     "cardName": "Bisseck",
@@ -1488,7 +1530,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 13750,
     "resourceId": 50573384,
     "assetId": 241736
   },
@@ -1530,8 +1572,8 @@
     ],
     "attributes": [
       75,
-      88,
-      79,
+      89,
+      80,
       85,
       36,
       84
@@ -1687,7 +1729,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 101000,
+    "price": 118000,
     "resourceId": 50579467,
     "assetId": 247819
   },
@@ -1740,7 +1782,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 20500,
+    "price": 20750,
     "resourceId": 50580365,
     "assetId": 248717
   },
@@ -1790,7 +1832,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 18000,
+    "price": 17500,
     "resourceId": 50580470,
     "assetId": 248822
   },
@@ -1915,9 +1957,137 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 18250,
     "resourceId": 50588278,
     "assetId": 256630
+  },
+  "50589188": {
+    "name": "Ansgar Knauff",
+    "cardName": "Knauff",
+    "originalVersionId": "3",
+    "clubId": 1824,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "RB",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "LM",
+      "LW",
+      "RB",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      14,
+      21,
+      25,
+      26
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      146
+    ],
+    "attributes": [
+      92,
+      78,
+      76,
+      82,
+      65,
+      72
+    ],
+    "hasDynamicImage": true,
+    "price": 10500,
+    "resourceId": 50589188,
+    "assetId": 257540
+  },
+  "50589564": {
+    "name": "Mika Schroers",
+    "cardName": "Schroers",
+    "originalVersionId": "3",
+    "clubId": 1826,
+    "leagueId": 2076,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      2,
+      20,
+      21,
+      22
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      83,
+      84,
+      78,
+      84,
+      55,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 10500,
+    "resourceId": 50589564,
+    "assetId": 257916
   },
   "50589605": {
     "name": "Marco Rente",
@@ -1969,7 +2139,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 17750,
+    "price": 16750,
     "resourceId": 50589605,
     "assetId": 257957
   },
@@ -1981,7 +2151,7 @@
     "leagueId": 13,
     "countryId": 21,
     "versionId": "33",
-    "rating": 86,
+    "rating": 87,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
@@ -2024,12 +2194,12 @@
       144
     ],
     "attributes": [
-      94,
-      82,
-      80,
-      85,
-      40,
-      80
+      95,
+      83,
+      81,
+      86,
+      41,
+      81
     ],
     "hasDynamicImage": true,
     "price": 0,
@@ -2093,7 +2263,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 12500,
     "resourceId": 50595413,
     "assetId": 263765
   },
@@ -2105,7 +2275,7 @@
     "leagueId": 2216,
     "countryId": 21,
     "versionId": "150",
-    "rating": 85,
+    "rating": 86,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
@@ -2142,12 +2312,12 @@
       144
     ],
     "attributes": [
-      91,
-      83,
-      75,
-      85,
-      56,
-      84
+      92,
+      84,
+      76,
+      86,
+      57,
+      85
     ],
     "hasDynamicImage": true,
     "price": 0,
@@ -2474,7 +2644,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 130000,
+    "price": 157000,
     "resourceId": 50601349,
     "assetId": 269701
   },
@@ -2529,7 +2699,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 16750,
     "resourceId": 50601353,
     "assetId": 269705
   },
@@ -2693,7 +2863,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 13000,
     "resourceId": 50603924,
     "assetId": 272276
   },
@@ -2811,7 +2981,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14500,
     "resourceId": 50605215,
     "assetId": 273567
   },
@@ -2860,9 +3030,60 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 44000,
+    "price": 41750,
     "resourceId": 50605774,
     "assetId": 274126
+  },
+  "50606946": {
+    "name": "Aleksandar Pavlović",
+    "cardName": "Pavlović",
+    "originalVersionId": "8",
+    "clubId": 21,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "8",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      16,
+      20,
+      24,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      81,
+      75,
+      86,
+      86,
+      83,
+      82
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 34100,
+    "price": 0,
+    "resourceId": 50606946,
+    "assetId": 275298
   },
   "50610428": {
     "name": "Finn Jeltsch",
@@ -2902,7 +3123,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 13500,
     "resourceId": 50610428,
     "assetId": 278780
   },
@@ -3020,7 +3241,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 258000,
+    "price": 236000,
     "resourceId": 67230808,
     "assetId": 121944
   },
@@ -3063,7 +3284,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 9900,
+    "sbcPrice": 10300,
     "price": 0,
     "resourceId": 67314295,
     "assetId": 205431
@@ -3163,7 +3384,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 511000,
+    "price": 516000,
     "resourceId": 67351939,
     "assetId": 243075
   },
@@ -3212,7 +3433,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 14250,
     "resourceId": 67355727,
     "assetId": 246863
   },
@@ -3315,7 +3536,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 18250,
+    "price": 19000,
     "resourceId": 67370604,
     "assetId": 261740
   },
@@ -3355,7 +3576,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 12000,
     "resourceId": 67371523,
     "assetId": 262659
   },
@@ -3403,9 +3624,66 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 18750,
+    "price": 19750,
     "resourceId": 67371770,
     "assetId": 262906
+  },
+  "67373811": {
+    "name": "Nicole Anyomi",
+    "cardName": "Anyomi",
+    "originalVersionId": "3",
+    "clubId": 132176,
+    "leagueId": 2216,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      14,
+      20,
+      23,
+      25,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      84,
+      77,
+      86,
+      58,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 20750,
+    "resourceId": 67373811,
+    "assetId": 264947
   },
   "83886568": {
     "name": "Oliver Kahn",
@@ -3446,7 +3724,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 609000,
+    "price": 606000,
     "resourceId": 83886568,
     "assetId": 488
   },
@@ -3603,7 +3881,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 281300,
+    "sbcPrice": 292500,
     "price": 0,
     "resourceId": 84008019,
     "assetId": 121939
@@ -4269,7 +4547,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 128000,
+    "price": 120000,
     "resourceId": 100904129,
     "assetId": 240833
   },

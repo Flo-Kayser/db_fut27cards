@@ -39,7 +39,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 1000,
+    "price": 1100,
     "resourceId": 264947,
     "assetId": 264947,
     "originalVersionId": 0
@@ -49,7 +49,7 @@
     "leagueId": 2216,
     "countryId": 21,
     "versionId": "150",
-    "rating": 85,
+    "rating": 86,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
@@ -86,18 +86,73 @@
       144
     ],
     "attributes": [
-      91,
-      83,
-      75,
-      85,
-      56,
-      84
+      92,
+      84,
+      76,
+      86,
+      57,
+      85
     ],
     "hasDynamicImage": true,
     "price": 0,
     "resourceId": 50596595,
     "assetId": 264947,
     "originalVersionId": 150
+  },
+  "67373811": {
+    "clubId": 132176,
+    "leagueId": 2216,
+    "countryId": 21,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      14,
+      20,
+      23,
+      25,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      84,
+      77,
+      86,
+      58,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 20750,
+    "resourceId": 67373811,
+    "assetId": 264947,
+    "originalVersionId": 3
   },
   "cardName": "Anyomi",
   "name": "Nicole Anyomi"

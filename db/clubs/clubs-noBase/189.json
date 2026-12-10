@@ -1,6 +1,47 @@
 {
   "clubName": "Bologna FC",
   "players": {
+    "50521556": {
+      "name": "Łukasz Skorupski",
+      "cardName": "Skorupski",
+      "originalVersionId": "3",
+      "clubId": 189,
+      "leagueId": 31,
+      "countryId": 37,
+      "versionId": "3",
+      "rating": 83,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        30,
+        32,
+        34,
+        35
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        84,
+        83,
+        78,
+        85,
+        60,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50521556,
+      "assetId": 189908
+    },
     "50600351": {
       "name": "Nicolò Cambiaghi",
       "cardName": "Cambiaghi",
@@ -47,7 +88,7 @@
         67
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 14500,
       "resourceId": 50600351,
       "assetId": 268703
     },
@@ -92,7 +133,7 @@
         63
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 13500,
       "resourceId": 67183430,
       "assetId": 74566
     },

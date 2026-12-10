@@ -33,7 +33,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 0,
+      "price": 10000,
       "resourceId": 71651,
       "assetId": 71651
     },
@@ -67,7 +67,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 1900,
+      "price": 1100,
       "resourceId": 248158,
       "assetId": 248158
     },
@@ -106,7 +106,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 248695,
       "assetId": 248695
     },
@@ -148,52 +148,9 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 252042,
       "assetId": 252042
-    },
-    "256079": {
-      "name": "Moisés Caicedo",
-      "cardName": "Caicedo",
-      "originalVersionId": "0",
-      "clubId": 5,
-      "leagueId": 13,
-      "countryId": 57,
-      "versionId": "2002",
-      "rating": 86,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "CDM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        10,
-        17,
-        24,
-        9
-      ],
-      "playStylesPlus": [
-        16
-      ],
-      "rolesPlus": [
-        19,
-        114
-      ],
-      "attributes": [
-        69,
-        68,
-        77,
-        81,
-        84,
-        82
-      ],
-      "hasDynamicImage": false,
-      "price": 4400,
-      "resourceId": 256079,
-      "assetId": 256079
     },
     "257126": {
       "name": "Teddy Sharman-Lowe",
@@ -225,7 +182,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 550,
       "resourceId": 257126,
       "assetId": 257126
     },
@@ -265,7 +222,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 850,
       "resourceId": 258371,
       "assetId": 258371
     },
@@ -303,7 +260,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 1000,
       "resourceId": 258437,
       "assetId": 258437
     },
@@ -342,7 +299,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 259307,
       "assetId": 259307
     },
@@ -380,7 +337,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 900,
       "resourceId": 262859,
       "assetId": 262859
     },
@@ -420,7 +377,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 850,
       "resourceId": 263370,
       "assetId": 263370
     },
@@ -498,7 +455,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 850,
       "resourceId": 266032,
       "assetId": 266032
     },
@@ -532,7 +489,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 1900,
       "resourceId": 270821,
       "assetId": 270821
     },
@@ -570,7 +527,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 278339,
       "assetId": 278339
     },
@@ -652,7 +609,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 950,
       "resourceId": 279044,
       "assetId": 279044
     },
@@ -715,7 +672,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 577000,
+      "price": 611000,
       "resourceId": 50408335,
       "assetId": 76687
     },
@@ -763,7 +720,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 26250,
+      "price": 24500,
       "resourceId": 50515359,
       "assetId": 183711
     },
@@ -855,7 +812,7 @@
         85
       ],
       "hasDynamicImage": false,
-      "price": 3300,
+      "price": 2800,
       "resourceId": 50534459,
       "assetId": 202811
     },
@@ -976,7 +933,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 132000,
+      "price": 143000,
       "resourceId": 50570264,
       "assetId": 238616
     },
@@ -1021,6 +978,58 @@
       "price": 0,
       "resourceId": 50575715,
       "assetId": 244067
+    },
+    "50587727": {
+      "name": "Moisés Caicedo",
+      "cardName": "Caicedo",
+      "originalVersionId": "3",
+      "clubId": 5,
+      "leagueId": 13,
+      "countryId": 57,
+      "versionId": "3",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        10,
+        17,
+        19,
+        24,
+        9
+      ],
+      "playStylesPlus": [
+        16
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        78,
+        70,
+        78,
+        82,
+        87,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 80000,
+      "resourceId": 50587727,
+      "assetId": 256079
     },
     "50589182": {
       "name": "Cole Palmer",
@@ -1078,7 +1087,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 179000,
+      "price": 193000,
       "resourceId": 50589182,
       "assetId": 257534
     },
@@ -1136,7 +1145,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 95500,
+      "price": 103000,
       "resourceId": 50591895,
       "assetId": 260247
     },
@@ -1189,7 +1198,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 40250,
+      "price": 37750,
       "resourceId": 50604626,
       "assetId": 272978
     },
@@ -1234,7 +1243,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 4200,
+      "price": 6800,
       "resourceId": 50606207,
       "assetId": 274559
     },

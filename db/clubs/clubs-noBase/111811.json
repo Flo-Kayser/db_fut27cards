@@ -1,4 +1,47 @@
 {
   "clubName": "AC Monza",
-  "players": {}
+  "players": {
+    "50403985": {
+      "name": "Gustavo Varela",
+      "cardName": "Gustavo Varela",
+      "originalVersionId": "3",
+      "clubId": 111811,
+      "leagueId": 31,
+      "countryId": 38,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        24,
+        29,
+        5,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        82,
+        83,
+        66,
+        82,
+        35,
+        77
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50403985,
+      "assetId": 72337
+    }
+  }
 }

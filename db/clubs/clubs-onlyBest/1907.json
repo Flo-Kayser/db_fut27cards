@@ -34,7 +34,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 71356,
       "assetId": 71356
     },
@@ -858,45 +858,6 @@
       "resourceId": 269467,
       "assetId": 269467
     },
-    "271498": {
-      "name": "Mats Lemmens",
-      "cardName": "Lemmens",
-      "originalVersionId": "0",
-      "clubId": 1907,
-      "leagueId": 10,
-      "countryId": 7,
-      "versionId": "2001",
-      "rating": 65,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "CB",
-      "possiblePositions": [
-        "CB",
-        "RB"
-      ],
-      "playStyles": [
-        14,
-        18
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        3,
-        13
-      ],
-      "attributes": [
-        71,
-        47,
-        56,
-        55,
-        64,
-        71
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 271498,
-      "assetId": 271498
-    },
     "50409002": {
       "name": "Chido Obi",
       "cardName": "Obi",
@@ -1078,9 +1039,57 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 50599754,
       "assetId": 268106
+    },
+    "50603146": {
+      "name": "Mats Lemmens",
+      "cardName": "Lemmens",
+      "originalVersionId": "3",
+      "clubId": 1907,
+      "leagueId": 10,
+      "countryId": 7,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB",
+        "RB"
+      ],
+      "playStyles": [
+        14,
+        16,
+        18,
+        19
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        111,
+        112,
+        113,
+        146,
+        148
+      ],
+      "attributes": [
+        80,
+        65,
+        73,
+        72,
+        82,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 10500,
+      "resourceId": 50603146,
+      "assetId": 271498
     }
   }
 }

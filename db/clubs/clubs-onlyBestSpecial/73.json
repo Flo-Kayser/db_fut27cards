@@ -106,7 +106,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 13750,
+      "price": 13250,
       "resourceId": 50412322,
       "assetId": 80674
     },
@@ -145,7 +145,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 18500,
       "resourceId": 50418505,
       "assetId": 86857
     },
@@ -188,7 +188,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 18500,
+      "price": 18000,
       "resourceId": 50539513,
       "assetId": 207865
     },
@@ -242,7 +242,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 241000,
+      "price": 227000,
       "resourceId": 50557919,
       "assetId": 226271
     },
@@ -302,7 +302,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 3301000,
+      "price": 3295000,
       "resourceId": 50563091,
       "assetId": 231443
     },
@@ -416,61 +416,9 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 679000,
+      "price": 690000,
       "resourceId": 50579283,
       "assetId": 247635
-    },
-    "50583793": {
-      "name": "Nuno Mendes",
-      "cardName": "Nuno Mendes",
-      "originalVersionId": "22",
-      "clubId": 73,
-      "leagueId": 16,
-      "countryId": 38,
-      "versionId": "22",
-      "rating": 89,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LB",
-      "possiblePositions": [
-        "LB",
-        "LM"
-      ],
-      "playStyles": [
-        12,
-        14,
-        21,
-        25,
-        27,
-        9
-      ],
-      "playStylesPlus": [
-        17
-      ],
-      "rolesPlus": [
-        107,
-        108,
-        109,
-        110,
-        127,
-        128,
-        129,
-        130,
-        147
-      ],
-      "attributes": [
-        94,
-        78,
-        81,
-        86,
-        84,
-        82
-      ],
-      "hasDynamicImage": true,
-      "price": 924000,
-      "resourceId": 50583793,
-      "assetId": 252145
     },
     "50586901": {
       "name": "Vitinha",
@@ -531,7 +479,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 1233000,
+      "price": 1215000,
       "resourceId": 50586901,
       "assetId": 255253
     },
@@ -579,7 +527,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 83500,
+      "price": 91500,
       "resourceId": 50590026,
       "assetId": 258378
     },
@@ -664,6 +612,7 @@
       ],
       "playStyles": [
         11,
+        16,
         22,
         24,
         25,
@@ -712,7 +661,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 280000,
+      "price": 342000,
       "resourceId": 50602321,
       "assetId": 270673
     },
@@ -775,7 +724,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 1385000,
+      "price": 1369000,
       "resourceId": 50603069,
       "assetId": 271421
     },
@@ -818,6 +767,58 @@
       "price": 18000,
       "resourceId": 67349089,
       "assetId": 240225
+    },
+    "84138225": {
+      "name": "Nuno Mendes",
+      "cardName": "Nuno Mendes",
+      "originalVersionId": "3",
+      "clubId": 73,
+      "leagueId": 16,
+      "countryId": 38,
+      "versionId": "3",
+      "rating": 90,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "LB",
+        "LM"
+      ],
+      "playStyles": [
+        12,
+        14,
+        17,
+        21,
+        27,
+        9
+      ],
+      "playStylesPlus": [
+        25
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        127,
+        128,
+        129,
+        130,
+        147
+      ],
+      "attributes": [
+        95,
+        79,
+        82,
+        87,
+        85,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 1390000,
+      "resourceId": 84138225,
+      "assetId": 252145
     }
   }
 }
