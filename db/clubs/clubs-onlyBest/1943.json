@@ -32,7 +32,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 600,
       "resourceId": 70903,
       "assetId": 70903
     },
@@ -100,7 +100,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 500,
       "resourceId": 81319,
       "assetId": 81319
     },
@@ -134,7 +134,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 172203,
       "assetId": 172203
     },
@@ -170,7 +170,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 750,
       "resourceId": 190885,
       "assetId": 190885
     },
@@ -322,46 +322,6 @@
       "resourceId": 232999,
       "assetId": 232999
     },
-    "236920": {
-      "name": "Justin Kluivert",
-      "cardName": "Kluivert",
-      "originalVersionId": "0",
-      "clubId": 1943,
-      "leagueId": 13,
-      "countryId": 34,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        21
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        30,
-        31,
-        39
-      ],
-      "attributes": [
-        86,
-        78,
-        77,
-        81,
-        42,
-        60
-      ],
-      "hasDynamicImage": false,
-      "price": 700,
-      "resourceId": 236920,
-      "assetId": 236920
-    },
     "237477": {
       "name": "Marcus Tavernier",
       "cardName": "Tavernier",
@@ -440,7 +400,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 550,
       "resourceId": 240060,
       "assetId": 240060
     },
@@ -516,7 +476,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 650,
       "resourceId": 247678,
       "assetId": 247678
     },
@@ -667,7 +627,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 262227,
       "assetId": 262227
     },
@@ -745,7 +705,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 500,
       "resourceId": 266815,
       "assetId": 266815
     },
@@ -817,7 +777,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 269796,
       "assetId": 269796
     },
@@ -992,7 +952,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 800000,
+      "price": 685000,
       "resourceId": 50415142,
       "assetId": 83494
     },
@@ -1032,6 +992,59 @@
       "price": 700,
       "resourceId": 50567488,
       "assetId": 235840
+    },
+    "50568568": {
+      "name": "Justin Kluivert",
+      "cardName": "Kluivert",
+      "originalVersionId": "90",
+      "clubId": 1943,
+      "leagueId": 13,
+      "countryId": 34,
+      "versionId": "90",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        11,
+        22,
+        6,
+        8
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        91,
+        86,
+        85,
+        88,
+        50,
+        68
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50568568,
+      "assetId": 236920
     },
     "50580140": {
       "name": "James Hill",
@@ -1076,7 +1089,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 16500,
+      "price": 18750,
       "resourceId": 50580140,
       "assetId": 248492
     },
@@ -1130,7 +1143,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 42750,
+      "price": 39000,
       "resourceId": 50592947,
       "assetId": 261299
     },

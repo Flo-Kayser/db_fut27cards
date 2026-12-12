@@ -862,7 +862,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 300,
     "resourceId": 220198,
     "assetId": 220198
   },
@@ -902,7 +902,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 300,
     "resourceId": 220620,
     "assetId": 220620
   },
@@ -1028,7 +1028,7 @@
       60
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 350,
     "resourceId": 221919,
     "assetId": 221919
   },
@@ -1146,7 +1146,7 @@
       67
     ],
     "hasDynamicImage": false,
-    "price": 1600,
+    "price": 1300,
     "resourceId": 228349,
     "assetId": 228349
   },
@@ -1190,7 +1190,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 450,
     "resourceId": 229167,
     "assetId": 229167
   },
@@ -1273,7 +1273,7 @@
       44
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 350,
     "resourceId": 239696,
     "assetId": 239696
   },
@@ -1548,7 +1548,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 250,
     "resourceId": 247077,
     "assetId": 247077
   },
@@ -1709,7 +1709,7 @@
       79
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 750,
     "resourceId": 259074,
     "assetId": 259074
   },
@@ -1941,7 +1941,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 350,
     "resourceId": 270328,
     "assetId": 270328
   },
@@ -2235,6 +2235,40 @@
     "resourceId": 277565,
     "assetId": 277565
   },
+  "50403377": {
+    "name": "Bleon Kurtulus",
+    "cardName": "Kurtulus",
+    "originalVersionId": "0",
+    "clubId": 320,
+    "leagueId": 56,
+    "countryId": 219,
+    "versionId": "2001",
+    "rating": 65,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB"
+    ],
+    "playStyles": [],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      11
+    ],
+    "attributes": [
+      64,
+      30,
+      46,
+      59,
+      64,
+      72
+    ],
+    "hasDynamicImage": false,
+    "price": 300,
+    "resourceId": 50403377,
+    "assetId": 71729
+  },
   "50405054": {
     "name": "Meriton Korenica",
     "cardName": "Korenica",
@@ -2272,7 +2306,7 @@
       63
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 350,
     "resourceId": 50405054,
     "assetId": 73406
   },
@@ -2311,7 +2345,7 @@
       67
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 400,
     "resourceId": 50405643,
     "assetId": 73995
   },
@@ -2350,7 +2384,7 @@
       65
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 350,
     "resourceId": 50409962,
     "assetId": 78314
   },
@@ -2427,9 +2461,52 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 17500,
     "resourceId": 50555358,
     "assetId": 223710
+  },
+  "50574673": {
+    "name": "Lindrit Kamberi",
+    "cardName": "Kamberi",
+    "originalVersionId": "0",
+    "clubId": 894,
+    "leagueId": 189,
+    "countryId": 219,
+    "versionId": "2001",
+    "rating": 69,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "RB",
+    "possiblePositions": [
+      "CB",
+      "CDM",
+      "RB",
+      "RM"
+    ],
+    "playStyles": [
+      14,
+      19,
+      4
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      4,
+      13,
+      17
+    ],
+    "attributes": [
+      71,
+      37,
+      58,
+      65,
+      68,
+      74
+    ],
+    "hasDynamicImage": false,
+    "price": 300,
+    "resourceId": 50574673,
+    "assetId": 243025
   },
   "50594704": {
     "name": "Emir Sahiti",
@@ -2464,7 +2541,7 @@
       63
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 350,
     "resourceId": 50594704,
     "assetId": 263056
   },
@@ -2605,7 +2682,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 15750,
+    "price": 14500,
     "resourceId": 67373922,
     "assetId": 265058
   }

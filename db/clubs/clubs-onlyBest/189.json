@@ -35,7 +35,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 73502,
       "assetId": 73502
     },
@@ -228,7 +228,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 9000,
+      "price": 10000,
       "resourceId": 231836,
       "assetId": 231836
     },
@@ -304,7 +304,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 900,
       "resourceId": 234671,
       "assetId": 234671
     },
@@ -339,7 +339,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 239770,
       "assetId": 239770
     },
@@ -416,46 +416,9 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 242280,
       "assetId": 242280
-    },
-    "242458": {
-      "name": "Artem Dovbyk",
-      "cardName": "Dovbyk",
-      "originalVersionId": "0",
-      "clubId": 189,
-      "leagueId": 31,
-      "countryId": 49,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        29
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42,
-        44
-      ],
-      "attributes": [
-        80,
-        79,
-        67,
-        75,
-        33,
-        79
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 242458,
-      "assetId": 242458
     },
     "244270": {
       "name": "Nikola Moro",
@@ -491,7 +454,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 244270,
       "assetId": 244270
     },
@@ -570,7 +533,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1700,
       "resourceId": 248342,
       "assetId": 248342
     },
@@ -609,7 +572,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 248385,
       "assetId": 248385
     },
@@ -755,7 +718,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 269745,
       "assetId": 269745
     },
@@ -830,9 +793,53 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 11250,
+      "price": 12500,
       "resourceId": 50521556,
       "assetId": 189908
+    },
+    "50574106": {
+      "name": "Artem Dovbyk",
+      "cardName": "Dovbyk",
+      "originalVersionId": "90",
+      "clubId": 189,
+      "leagueId": 31,
+      "countryId": 49,
+      "versionId": "90",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        11,
+        2,
+        24,
+        6
+      ],
+      "playStylesPlus": [
+        29
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        86,
+        75,
+        84,
+        40,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50574106,
+      "assetId": 242458
     },
     "50588926": {
       "name": "Arthur Theate",
@@ -919,7 +926,7 @@
         67
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 15000,
       "resourceId": 50600351,
       "assetId": 268703
     },
@@ -964,9 +971,50 @@
         63
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 14750,
       "resourceId": 67183430,
       "assetId": 74566
+    },
+    "84075988": {
+      "name": "Łukasz Skorupski",
+      "cardName": "Skorupski",
+      "originalVersionId": "19",
+      "clubId": 189,
+      "leagueId": 31,
+      "countryId": 37,
+      "versionId": "19",
+      "rating": 83,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        30,
+        32,
+        34,
+        35
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        84,
+        83,
+        78,
+        85,
+        60,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 84075988,
+      "assetId": 189908
     },
     "84154783": {
       "name": "Nicolò Cambiaghi",

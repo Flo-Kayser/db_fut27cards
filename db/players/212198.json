@@ -37,7 +37,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 17750,
+    "price": 20000,
     "resourceId": 212198,
     "assetId": 212198,
     "originalVersionId": 0
@@ -88,7 +88,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 410000,
+    "price": 396000,
     "resourceId": 50543846,
     "assetId": 212198,
     "originalVersionId": 33
@@ -138,10 +138,60 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 123000,
+    "price": 152000,
     "resourceId": 84098278,
     "assetId": 212198,
     "originalVersionId": 3
+  },
+  "117652710": {
+    "clubId": 11,
+    "leagueId": 13,
+    "countryId": 38,
+    "versionId": "19",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      13,
+      26,
+      3,
+      7,
+      8
+    ],
+    "playStylesPlus": [
+      10
+    ],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134
+    ],
+    "attributes": [
+      81,
+      86,
+      93,
+      86,
+      70,
+      76
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 117652710,
+    "assetId": 212198,
+    "originalVersionId": 19
   },
   "cardName": "Bruno Fernandes",
   "name": "Bruno Fernandes"

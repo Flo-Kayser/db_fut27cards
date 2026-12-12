@@ -144,7 +144,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 78758,
       "assetId": 78758
     },
@@ -288,7 +288,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 450,
       "resourceId": 85393,
       "assetId": 85393
     },
@@ -800,7 +800,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 271050,
       "assetId": 271050
     },
@@ -872,6 +872,83 @@
       "resourceId": 50410309,
       "assetId": 78661
     },
+    "50418553": {
+      "name": "Joël Matondo",
+      "cardName": "Matondo",
+      "originalVersionId": "0",
+      "clubId": 62,
+      "leagueId": 17,
+      "countryId": 18,
+      "versionId": "2000",
+      "rating": 60,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        18,
+        49
+      ],
+      "attributes": [
+        64,
+        55,
+        55,
+        60,
+        54,
+        57
+      ],
+      "hasDynamicImage": false,
+      "price": 200,
+      "resourceId": 50418553,
+      "assetId": 86905
+    },
+    "50557333": {
+      "name": "Erwin Koffi",
+      "cardName": "Koffi",
+      "originalVersionId": "0",
+      "clubId": 62,
+      "leagueId": 17,
+      "countryId": 18,
+      "versionId": "2001",
+      "rating": 67,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "RB",
+      "possiblePositions": [
+        "RB",
+        "RM"
+      ],
+      "playStyles": [
+        12,
+        26
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        5,
+        6,
+        23
+      ],
+      "attributes": [
+        85,
+        55,
+        62,
+        62,
+        60,
+        73
+      ],
+      "hasDynamicImage": false,
+      "price": 350,
+      "resourceId": 50557333,
+      "assetId": 225685
+    },
     "50604247": {
       "name": "Tuomas Ollila",
       "cardName": "Ollila",
@@ -905,7 +982,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 50604247,
       "assetId": 272599
     }

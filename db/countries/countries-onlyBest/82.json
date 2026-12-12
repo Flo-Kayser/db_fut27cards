@@ -33,7 +33,7 @@
       59
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 350,
     "resourceId": 70675,
     "assetId": 70675
   },
@@ -184,7 +184,7 @@
       54
     ],
     "hasDynamicImage": false,
-    "price": 3900,
+    "price": 600,
     "resourceId": 77491,
     "assetId": 77491
   },
@@ -607,7 +607,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 450,
     "resourceId": 207804,
     "assetId": 207804
   },
@@ -723,7 +723,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 250,
     "resourceId": 216346,
     "assetId": 216346
   },
@@ -759,7 +759,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 450,
+    "price": 300,
     "resourceId": 216939,
     "assetId": 216939
   },
@@ -801,7 +801,7 @@
       58
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 400,
     "resourceId": 220633,
     "assetId": 220633
   },
@@ -837,7 +837,7 @@
       62
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 1000,
     "resourceId": 224494,
     "assetId": 224494
   },
@@ -953,7 +953,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 450,
     "resourceId": 233047,
     "assetId": 233047
   },
@@ -1227,7 +1227,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 650,
     "resourceId": 246207,
     "assetId": 246207
   },
@@ -1300,7 +1300,7 @@
       66
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 300,
     "resourceId": 252330,
     "assetId": 252330
   },
@@ -1445,7 +1445,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 550,
+    "price": 650,
     "resourceId": 260732,
     "assetId": 260732
   },
@@ -1518,7 +1518,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 650,
+    "price": 850,
     "resourceId": 265254,
     "assetId": 265254
   },
@@ -1640,7 +1640,7 @@
       59
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 300,
     "resourceId": 271816,
     "assetId": 271816
   },
@@ -1857,7 +1857,7 @@
       65
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 300,
     "resourceId": 277607,
     "assetId": 277607
   },
@@ -1934,7 +1934,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 350,
     "resourceId": 50405553,
     "assetId": 73905
   },
@@ -2167,7 +2167,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 1600,
+    "price": 1000,
     "resourceId": 50570365,
     "assetId": 238717
   },
@@ -2210,9 +2210,87 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 38000,
+    "price": 42000,
     "resourceId": 50577867,
     "assetId": 246219
+  },
+  "50583478": {
+    "name": "Denzel Hall",
+    "cardName": "Hall",
+    "originalVersionId": "0",
+    "clubId": 1797,
+    "leagueId": 61,
+    "countryId": 82,
+    "versionId": "2001",
+    "rating": 65,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "RB",
+    "possiblePositions": [
+      "RB",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      5,
+      23,
+      35
+    ],
+    "attributes": [
+      80,
+      50,
+      55,
+      63,
+      60,
+      68
+    ],
+    "hasDynamicImage": false,
+    "price": 350,
+    "resourceId": 50583478,
+    "assetId": 251830
+  },
+  "50586130": {
+    "name": "Ricky-Jade Jones",
+    "cardName": "Jones",
+    "originalVersionId": "0",
+    "clubId": 110329,
+    "leagueId": 20,
+    "countryId": 82,
+    "versionId": "2001",
+    "rating": 68,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      21
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      27,
+      39,
+      42
+    ],
+    "attributes": [
+      93,
+      64,
+      54,
+      66,
+      29,
+      66
+    ],
+    "hasDynamicImage": false,
+    "price": 350,
+    "resourceId": 50586130,
+    "assetId": 254482
   },
   "50596894": {
     "name": "Drew Spence",
@@ -2259,7 +2337,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 11250,
+    "price": 12500,
     "resourceId": 50596894,
     "assetId": 265246
   },
@@ -2348,5 +2426,54 @@
     "price": 0,
     "resourceId": 84132299,
     "assetId": 246219
+  },
+  "84151326": {
+    "name": "Drew Spence",
+    "cardName": "Spence",
+    "originalVersionId": "19",
+    "clubId": 116011,
+    "leagueId": 2216,
+    "countryId": 82,
+    "versionId": "19",
+    "rating": 83,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CDM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      17,
+      2,
+      20,
+      4
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      80,
+      78,
+      81,
+      80,
+      82,
+      86
+    ],
+    "hasDynamicImage": false,
+    "price": 0,
+    "resourceId": 84151326,
+    "assetId": 265246
   }
 }

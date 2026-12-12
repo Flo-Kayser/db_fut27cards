@@ -254,7 +254,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 85397,
       "assetId": 85397
     },
@@ -655,7 +655,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 242249,
       "assetId": 242249
     },
@@ -692,7 +692,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 450,
       "resourceId": 242287,
       "assetId": 242287
     },
@@ -813,7 +813,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 246236,
       "assetId": 246236
     },
@@ -1086,7 +1086,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 279168,
       "assetId": 279168
     },
@@ -1183,8 +1183,64 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 11250,
+      "price": 23000,
       "resourceId": 50546645,
+      "assetId": 214997
+    },
+    "84101077": {
+      "name": "Ángel Correa",
+      "cardName": "Correa",
+      "originalVersionId": "19",
+      "clubId": 1876,
+      "leagueId": 353,
+      "countryId": 52,
+      "versionId": "19",
+      "rating": 83,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        20,
+        6,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        85,
+        80,
+        87,
+        55,
+        78
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 84101077,
       "assetId": 214997
     }
   }

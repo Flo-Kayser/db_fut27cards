@@ -75,7 +75,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 71297,
       "assetId": 71297
     },
@@ -262,7 +262,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 500,
       "resourceId": 80308,
       "assetId": 80308
     },
@@ -655,7 +655,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 248105,
       "assetId": 248105
     },
@@ -859,7 +859,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 262119,
       "assetId": 262119
     },
@@ -895,7 +895,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 262551,
       "assetId": 262551
     },
@@ -933,7 +933,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 262862,
       "assetId": 262862
     },
@@ -1141,6 +1141,44 @@
       "resourceId": 50414510,
       "assetId": 82862
     },
+    "50418607": {
+      "name": "Yunus Ünal",
+      "cardName": "Ünal",
+      "originalVersionId": "0",
+      "clubId": 485,
+      "leagueId": 20,
+      "countryId": 48,
+      "versionId": "2000",
+      "rating": 58,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "LB",
+        "LM",
+        "LW",
+        "RW"
+      ],
+      "playStyles": [],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        27,
+        38
+      ],
+      "attributes": [
+        63,
+        54,
+        53,
+        62,
+        40,
+        46
+      ],
+      "hasDynamicImage": false,
+      "price": 200,
+      "resourceId": 50418607,
+      "assetId": 86959
+    },
     "50570151": {
       "name": "Leo Weinkauf",
       "cardName": "Weinkauf",
@@ -1178,7 +1216,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 11250,
+      "price": 12500,
       "resourceId": 50570151,
       "assetId": 238503
     },
@@ -1215,9 +1253,50 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 350,
       "resourceId": 50594704,
       "assetId": 263056
+    },
+    "84124583": {
+      "name": "Leo Weinkauf",
+      "cardName": "Weinkauf",
+      "originalVersionId": "19",
+      "clubId": 485,
+      "leagueId": 20,
+      "countryId": 21,
+      "versionId": "19",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        31,
+        32,
+        34,
+        35
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        82,
+        83,
+        70,
+        87,
+        50,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 84124583,
+      "assetId": 238503
     }
   }
 }

@@ -476,7 +476,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 0,
+      "price": 500,
       "resourceId": 87063,
       "assetId": 87063
     },
@@ -946,8 +946,53 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 11500,
+      "price": 12750,
       "resourceId": 50579181,
+      "assetId": 247533
+    },
+    "84133613": {
+      "name": "Julien Boyer",
+      "cardName": "Boyer",
+      "originalVersionId": "19",
+      "clubId": 132680,
+      "leagueId": 17,
+      "countryId": 18,
+      "versionId": "19",
+      "rating": 85,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "LB"
+      ],
+      "playStyles": [
+        12,
+        15,
+        2,
+        21
+      ],
+      "playStylesPlus": [
+        14
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        147
+      ],
+      "attributes": [
+        88,
+        73,
+        78,
+        79,
+        83,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 84133613,
       "assetId": 247533
     }
   }

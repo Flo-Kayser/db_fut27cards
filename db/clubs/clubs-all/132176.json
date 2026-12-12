@@ -152,7 +152,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 9500,
+      "price": 9000,
       "resourceId": 226997,
       "assetId": 226997
     },
@@ -229,7 +229,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 227109,
       "assetId": 227109
     },
@@ -276,7 +276,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 163000,
+      "price": 182000,
       "resourceId": 227203,
       "assetId": 227203
     },
@@ -320,7 +320,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 5100,
+      "price": 6900,
       "resourceId": 227361,
       "assetId": 227361
     },
@@ -363,7 +363,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 1700,
+      "price": 2500,
       "resourceId": 232202,
       "assetId": 232202
     },
@@ -491,7 +491,7 @@
         86
       ],
       "hasDynamicImage": false,
-      "price": 9200,
+      "price": 11750,
       "resourceId": 236479,
       "assetId": 236479
     },
@@ -534,7 +534,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 1600,
       "resourceId": 237197,
       "assetId": 237197
     },
@@ -617,7 +617,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 1500,
       "resourceId": 264947,
       "assetId": 264947
     },
@@ -655,7 +655,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 550,
       "resourceId": 265336,
       "assetId": 265336
     },
@@ -689,7 +689,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 600,
       "resourceId": 266504,
       "assetId": 266504
     },
@@ -732,7 +732,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 850,
       "resourceId": 268941,
       "assetId": 268941
     },
@@ -878,7 +878,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 272213,
       "assetId": 272213
     },
@@ -916,7 +916,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 273171,
       "assetId": 273171
     },
@@ -986,7 +986,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 276297,
       "assetId": 276297
     },
@@ -1064,7 +1064,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 278194,
       "assetId": 278194
     },
@@ -1155,7 +1155,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 729000,
+      "price": 689000,
       "resourceId": 50558851,
       "assetId": 227203
     },
@@ -1204,7 +1204,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 190000,
+      "price": 204000,
       "resourceId": 50559009,
       "assetId": 227361
     },
@@ -1273,7 +1273,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 14250,
       "resourceId": 50565399,
       "assetId": 233751
     },
@@ -1327,7 +1327,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 54500,
+      "price": 58000,
       "resourceId": 50568845,
       "assetId": 237197
     },
@@ -1441,7 +1441,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 15250,
+      "price": 16000,
       "resourceId": 67373811,
       "assetId": 264947
     },
@@ -1624,6 +1624,63 @@
       "price": 0,
       "resourceId": 84123277,
       "assetId": 237197
+    },
+    "100928243": {
+      "name": "Nicole Anyomi",
+      "cardName": "Anyomi",
+      "originalVersionId": "19",
+      "clubId": 132176,
+      "leagueId": 2216,
+      "countryId": 21,
+      "versionId": "19",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        14,
+        20,
+        23,
+        25,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        92,
+        84,
+        77,
+        86,
+        58,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 100928243,
+      "assetId": 264947
     }
   }
 }

@@ -53,7 +53,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 17750,
     "resourceId": 50561288,
     "assetId": 229640
   },
@@ -110,7 +110,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 11250,
+    "price": 12750,
     "resourceId": 50566359,
     "assetId": 234711
   },
@@ -151,7 +151,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 11250,
+    "price": 12500,
     "resourceId": 50570151,
     "assetId": 238503
   },
@@ -212,7 +212,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 19000,
+    "price": 21000,
     "resourceId": 50597658,
     "assetId": 266010
   },
@@ -330,5 +330,46 @@
     "price": 0,
     "resourceId": 84120791,
     "assetId": 234711
+  },
+  "84124583": {
+    "name": "Leo Weinkauf",
+    "cardName": "Weinkauf",
+    "originalVersionId": "19",
+    "clubId": 485,
+    "leagueId": 20,
+    "countryId": 21,
+    "versionId": "19",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      31,
+      32,
+      34,
+      35
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      82,
+      83,
+      70,
+      87,
+      50,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 84124583,
+    "assetId": 238503
   }
 }

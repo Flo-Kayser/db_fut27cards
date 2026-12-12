@@ -92,7 +92,7 @@
       }
     },
     "19": {
-      "count": 223,
+      "count": 246,
       "file": "db/versions/19.json",
       "details": {
         "name": "FUT Champions",
@@ -170,7 +170,7 @@
       }
     },
     "43": {
-      "count": 2,
+      "count": 3,
       "file": "db/versions/43.json",
       "details": {
         "name": "POTM Premier League",
@@ -219,6 +219,19 @@
         "primaryColor": "#fcfcf7",
         "secondaryColor": "#2d187f",
         "tertiaryColor": "#ff4be0"
+      }
+    },
+    "54": {
+      "count": 2,
+      "file": "db/versions/54.json",
+      "details": {
+        "name": "Festive Showdown",
+        "hasStrip": true,
+        "createdAt": "2026-12-09T17:45:01.849Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_54_0.png",
+        "primaryColor": "#d3f7ff",
+        "secondaryColor": "#860f19",
+        "tertiaryColor": "#d3f7ff"
       }
     },
     "57": {
@@ -326,7 +339,7 @@
       }
     },
     "87": {
-      "count": 31,
+      "count": 32,
       "file": "db/versions/87.json",
       "details": {
         "name": "Squad Foundations",
@@ -336,6 +349,19 @@
         "primaryColor": "#fff6dd",
         "secondaryColor": "#05433e",
         "tertiaryColor": "#3feae8"
+      }
+    },
+    "90": {
+      "count": 4,
+      "file": "db/versions/90.json",
+      "details": {
+        "name": "Moments",
+        "hasStrip": true,
+        "createdAt": "2026-09-16T16:58:30.722Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_90_0.png",
+        "primaryColor": "#fcfcf7",
+        "secondaryColor": "#303636",
+        "tertiaryColor": "#31ebda"
       }
     },
     "103": {
@@ -495,7 +521,7 @@
       }
     },
     "2000": {
-      "count": 7239,
+      "count": 7250,
       "file": "db/versions/2000.json",
       "details": {
         "name": "Bronze Common",
@@ -508,7 +534,7 @@
       }
     },
     "2001": {
-      "count": 9928,
+      "count": 9946,
       "file": "db/versions/2001.json",
       "details": {
         "name": "Silver Common",
@@ -521,7 +547,7 @@
       }
     },
     "2002": {
-      "count": 2567,
+      "count": 2570,
       "file": "db/versions/2002.json",
       "details": {
         "name": "Gold Common",
@@ -535,8 +561,8 @@
     }
   },
   "meta": {
-    "totalVersions": 41,
-    "totalVersionsWithoutBase": 38,
-    "updatedAt": "2026-12-11T09:07:06.775Z"
+    "totalVersions": 43,
+    "totalVersionsWithoutBase": 40,
+    "updatedAt": "2026-12-12T09:24:47.859Z"
   }
 }

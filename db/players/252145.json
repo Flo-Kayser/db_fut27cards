@@ -37,7 +37,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 132000,
+    "price": 130000,
     "resourceId": 252145,
     "assetId": 252145,
     "originalVersionId": 0
@@ -87,7 +87,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 741000,
+    "price": 679000,
     "resourceId": 50583793,
     "assetId": 252145,
     "originalVersionId": 22
@@ -137,10 +137,60 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 849000,
+    "price": 820000,
     "resourceId": 84138225,
     "assetId": 252145,
     "originalVersionId": 3
+  },
+  "117692657": {
+    "clubId": 73,
+    "leagueId": 16,
+    "countryId": 38,
+    "versionId": "19",
+    "rating": 90,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "LB",
+    "possiblePositions": [
+      "LB",
+      "LM"
+    ],
+    "playStyles": [
+      12,
+      14,
+      17,
+      21,
+      27,
+      9
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      107,
+      108,
+      109,
+      110,
+      127,
+      128,
+      129,
+      130,
+      147
+    ],
+    "attributes": [
+      95,
+      79,
+      82,
+      87,
+      85,
+      82
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 117692657,
+    "assetId": 252145,
+    "originalVersionId": 19
   },
   "cardName": "Nuno Mendes",
   "name": "Nuno Mendes"

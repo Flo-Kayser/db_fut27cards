@@ -50,7 +50,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 410000,
+      "price": 396000,
       "resourceId": 50543846,
       "assetId": 212198
     },
@@ -217,7 +217,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 56000,
+      "price": 51000,
       "resourceId": 50571891,
       "assetId": 240243
     },
@@ -271,9 +271,65 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 237000,
+      "price": 252000,
       "resourceId": 50574662,
       "assetId": 243014
+    },
+    "50585736": {
+      "name": "Amad",
+      "cardName": "Amad",
+      "originalVersionId": "54",
+      "clubId": 11,
+      "leagueId": 13,
+      "countryId": 108,
+      "versionId": "54",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "RB",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        12,
+        20,
+        22,
+        6,
+        9
+      ],
+      "playStylesPlus": [
+        25
+      ],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        123,
+        124,
+        125,
+        126,
+        135,
+        136,
+        137,
+        146
+      ],
+      "attributes": [
+        89,
+        82,
+        81,
+        89,
+        65,
+        63
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 77100,
+      "price": 0,
+      "resourceId": 50585736,
+      "assetId": 254088
     },
     "50586451": {
       "name": "Senne Lammens",
@@ -312,7 +368,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 87500,
+      "price": 85500,
       "resourceId": 50586451,
       "assetId": 254803
     },
@@ -368,7 +424,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 310000,
+      "price": 298000,
       "resourceId": 50600784,
       "assetId": 269136
     },
@@ -467,8 +523,60 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 123000,
+      "price": 152000,
       "resourceId": 84098278,
+      "assetId": 212198
+    },
+    "117652710": {
+      "name": "Bruno Fernandes",
+      "cardName": "Bruno Fernandes",
+      "originalVersionId": "19",
+      "clubId": 11,
+      "leagueId": 13,
+      "countryId": 38,
+      "versionId": "19",
+      "rating": 90,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM"
+      ],
+      "playStyles": [
+        11,
+        13,
+        26,
+        3,
+        7,
+        8
+      ],
+      "playStylesPlus": [
+        10
+      ],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134
+      ],
+      "attributes": [
+        81,
+        86,
+        93,
+        86,
+        70,
+        76
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 117652710,
       "assetId": 212198
     }
   }

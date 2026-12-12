@@ -1,6 +1,59 @@
 {
   "clubName": "Leeds United",
   "players": {
+    "50552358": {
+      "name": "Harry Wilson",
+      "cardName": "Wilson",
+      "originalVersionId": "90",
+      "clubId": 8,
+      "leagueId": 13,
+      "countryId": 50,
+      "versionId": "90",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "RW",
+      "possiblePositions": [
+        "CAM",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        11,
+        20,
+        8
+      ],
+      "playStylesPlus": [
+        7
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "attributes": [
+        84,
+        88,
+        87,
+        87,
+        50,
+        64
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50552358,
+      "assetId": 220710
+    },
     "50553139": {
       "name": "Nico Elvedi",
       "cardName": "Elvedi",
@@ -93,7 +146,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 11500,
+      "price": 12500,
       "resourceId": 50568809,
       "assetId": 237161
     },
@@ -148,7 +201,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 54000,
+      "price": 34750,
       "resourceId": 50574178,
       "assetId": 242530
     },
