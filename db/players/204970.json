@@ -39,7 +39,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 850,
     "resourceId": 204970,
     "assetId": 204970,
     "originalVersionId": 0
@@ -94,7 +94,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 14000,
     "resourceId": 50536618,
     "assetId": 204970,
     "originalVersionId": 3
@@ -153,6 +153,61 @@
     "resourceId": 84091050,
     "assetId": 204970,
     "originalVersionId": 19
+  },
+  "117645482": {
+    "clubId": 64,
+    "leagueId": 16,
+    "countryId": 18,
+    "versionId": "8",
+    "rating": 88,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "RW",
+    "possiblePositions": [
+      "CAM",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      11,
+      12,
+      13,
+      20
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      85,
+      88,
+      90,
+      89,
+      54,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 752000,
+    "resourceId": 117645482,
+    "assetId": 204970,
+    "originalVersionId": 8
   },
   "cardName": "Thauvin",
   "name": "Florian Thauvin"

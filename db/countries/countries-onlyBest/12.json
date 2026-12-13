@@ -34,7 +34,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 211000,
+    "price": 198000,
     "resourceId": 48940,
     "assetId": 48940
   },
@@ -69,7 +69,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 350,
     "resourceId": 69983,
     "assetId": 69983
   },
@@ -349,7 +349,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 1500,
+    "price": 3200,
     "resourceId": 73580,
     "assetId": 73580
   },
@@ -1409,7 +1409,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 250,
     "resourceId": 199323,
     "assetId": 199323
   },
@@ -1487,7 +1487,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 400,
     "resourceId": 203605,
     "assetId": 203605
   },
@@ -1603,7 +1603,7 @@
       65
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 1000,
     "resourceId": 216860,
     "assetId": 216860
   },
@@ -1712,7 +1712,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 300,
     "resourceId": 236583,
     "assetId": 236583
   },
@@ -1942,7 +1942,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 1000,
+    "price": 850,
     "resourceId": 244788,
     "assetId": 244788
   },
@@ -2140,7 +2140,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 400,
     "resourceId": 247028,
     "assetId": 247028
   },
@@ -2252,7 +2252,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 300,
     "resourceId": 248169,
     "assetId": 248169
   },
@@ -2362,7 +2362,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 350,
     "resourceId": 252179,
     "assetId": 252179
   },
@@ -2396,7 +2396,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 800,
+    "price": 850,
     "resourceId": 253428,
     "assetId": 253428
   },
@@ -2697,7 +2697,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 750,
+    "price": 1200,
     "resourceId": 259748,
     "assetId": 259748
   },
@@ -2890,50 +2890,6 @@
     "price": 400,
     "resourceId": 267593,
     "assetId": 267593
-  },
-  "267594": {
-    "name": "David Jurásek",
-    "cardName": "Jurásek",
-    "originalVersionId": "0",
-    "clubId": 266,
-    "leagueId": 319,
-    "countryId": 12,
-    "versionId": "2001",
-    "rating": 74,
-    "preferredFoot": "Left",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "LB",
-    "possiblePositions": [
-      "LB",
-      "LM",
-      "LW"
-    ],
-    "playStyles": [
-      10,
-      12,
-      24,
-      9
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      9,
-      10,
-      29,
-      40
-    ],
-    "attributes": [
-      83,
-      61,
-      73,
-      71,
-      69,
-      75
-    ],
-    "hasDynamicImage": false,
-    "price": 350,
-    "resourceId": 267594,
-    "assetId": 267594
   },
   "267720": {
     "name": "Martin Suchomel",
@@ -3356,7 +3312,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 400,
     "resourceId": 275808,
     "assetId": 275808
   },
@@ -3393,7 +3349,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 2400,
+    "price": 2500,
     "resourceId": 275811,
     "assetId": 275811
   },
@@ -3998,9 +3954,61 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 500,
     "resourceId": 50596438,
     "assetId": 264790
+  },
+  "50599242": {
+    "name": "David Jurásek",
+    "cardName": "Jurásek",
+    "originalVersionId": "8",
+    "clubId": 266,
+    "leagueId": 319,
+    "countryId": 12,
+    "versionId": "8",
+    "rating": 86,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "LM",
+    "possiblePositions": [
+      "LB",
+      "LM",
+      "LW"
+    ],
+    "playStyles": [
+      10,
+      12,
+      6,
+      9
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      107,
+      108,
+      109,
+      110,
+      127,
+      128,
+      129,
+      130,
+      138,
+      139,
+      140,
+      147
+    ],
+    "attributes": [
+      89,
+      83,
+      86,
+      82,
+      81,
+      87
+    ],
+    "hasDynamicImage": true,
+    "price": 72500,
+    "resourceId": 50599242,
+    "assetId": 267594
   },
   "50601157": {
     "name": "David Douděra",
@@ -4131,7 +4139,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 86500,
+    "price": 88500,
     "resourceId": 83892315,
     "assetId": 6235
   },
@@ -4191,7 +4199,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 46500,
+    "sbcPrice": 51950,
     "price": 0,
     "resourceId": 83894553,
     "assetId": 8473

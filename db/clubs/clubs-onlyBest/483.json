@@ -70,7 +70,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 550,
       "resourceId": 82665,
       "assetId": 82665
     },
@@ -106,7 +106,7 @@
         85
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 185122,
       "assetId": 185122
     },
@@ -350,7 +350,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1200,
       "resourceId": 243923,
       "assetId": 243923
     },
@@ -391,49 +391,9 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 246800,
       "assetId": 246800
-    },
-    "254551": {
-      "name": "Georges Mikautadze",
-      "cardName": "Mikautadze",
-      "originalVersionId": "0",
-      "clubId": 483,
-      "leagueId": 53,
-      "countryId": 20,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        0,
-        1,
-        20,
-        22,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42
-      ],
-      "attributes": [
-        83,
-        80,
-        74,
-        82,
-        41,
-        74
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 254551,
-      "assetId": 254551
     },
     "258885": {
       "name": "Luiz Júnior",
@@ -583,7 +543,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 267920,
       "assetId": 267920
     },
@@ -693,7 +653,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 271757,
       "assetId": 271757
     },
@@ -833,6 +793,49 @@
       "resourceId": 50557758,
       "assetId": 226110
     },
+    "50586199": {
+      "name": "Georges Mikautadze",
+      "cardName": "Mikautadze",
+      "originalVersionId": "8",
+      "clubId": 483,
+      "leagueId": 53,
+      "countryId": 20,
+      "versionId": "8",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        22,
+        3,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        88,
+        86,
+        83,
+        88,
+        50,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50586199,
+      "assetId": 254551
+    },
     "50592046": {
       "name": "Nathan-Dylan Saliba",
       "cardName": "Saliba",
@@ -864,7 +867,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 50592046,
       "assetId": 260398
     },

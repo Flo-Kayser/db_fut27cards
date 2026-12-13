@@ -42,63 +42,6 @@
       "resourceId": 50406968,
       "assetId": 75320
     },
-    "50536618": {
-      "name": "Florian Thauvin",
-      "cardName": "Thauvin",
-      "originalVersionId": "3",
-      "clubId": 64,
-      "leagueId": 16,
-      "countryId": 18,
-      "versionId": "3",
-      "rating": 84,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "CAM",
-        "RM",
-        "RW",
-        "ST"
-      ],
-      "playStyles": [
-        0,
-        12,
-        13,
-        20,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        80,
-        84,
-        86,
-        85,
-        50,
-        70
-      ],
-      "hasDynamicImage": true,
-      "price": 17000,
-      "resourceId": 50536618,
-      "assetId": 204970
-    },
     "50578336": {
       "name": "Saud Abdulhamid",
       "cardName": "Abdulhamid",
@@ -153,7 +96,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 17750,
+      "price": 19750,
       "resourceId": 50578336,
       "assetId": 246688
     },
@@ -204,7 +147,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 12500,
+      "price": 12750,
       "resourceId": 50591464,
       "assetId": 259816
     },
@@ -244,66 +187,9 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 16750,
       "resourceId": 50603566,
       "assetId": 271918
-    },
-    "84091050": {
-      "name": "Florian Thauvin",
-      "cardName": "Thauvin",
-      "originalVersionId": "19",
-      "clubId": 64,
-      "leagueId": 16,
-      "countryId": 18,
-      "versionId": "19",
-      "rating": 84,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "CAM",
-        "RM",
-        "RW",
-        "ST"
-      ],
-      "playStyles": [
-        0,
-        12,
-        13,
-        20,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        80,
-        84,
-        86,
-        85,
-        50,
-        70
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84091050,
-      "assetId": 204970
     },
     "84145896": {
       "name": "Abdallah Sima",
@@ -355,6 +241,63 @@
       "price": 0,
       "resourceId": 84145896,
       "assetId": 259816
+    },
+    "117645482": {
+      "name": "Florian Thauvin",
+      "cardName": "Thauvin",
+      "originalVersionId": "8",
+      "clubId": 64,
+      "leagueId": 16,
+      "countryId": 18,
+      "versionId": "8",
+      "rating": 88,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "RW",
+      "possiblePositions": [
+        "CAM",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        11,
+        12,
+        13,
+        20
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        85,
+        88,
+        90,
+        89,
+        54,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 752000,
+      "resourceId": 117645482,
+      "assetId": 204970
     }
   }
 }
