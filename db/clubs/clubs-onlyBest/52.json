@@ -31,52 +31,9 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 1700,
       "resourceId": 79095,
       "assetId": 79095
-    },
-    "80170": {
-      "name": "Wesley",
-      "cardName": "Wesley",
-      "originalVersionId": "0",
-      "clubId": 52,
-      "leagueId": 31,
-      "countryId": 54,
-      "versionId": "2002",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "LB",
-      "possiblePositions": [
-        "LB",
-        "LM",
-        "RB",
-        "RM"
-      ],
-      "playStyles": [
-        25
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        6,
-        9,
-        10,
-        23,
-        27
-      ],
-      "attributes": [
-        90,
-        63,
-        75,
-        81,
-        75,
-        77
-      ],
-      "hasDynamicImage": false,
-      "price": 2300,
-      "resourceId": 80170,
-      "assetId": 80170
     },
     "208268": {
       "name": "Bryan Cristante",
@@ -114,7 +71,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 2000,
       "resourceId": 208268,
       "assetId": 208268
     },
@@ -148,7 +105,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 2700,
+      "price": 2500,
       "resourceId": 211515,
       "assetId": 211515
     },
@@ -186,7 +143,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 2600,
+      "price": 2500,
       "resourceId": 228251,
       "assetId": 228251
     },
@@ -227,7 +184,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 2100,
+      "price": 2000,
       "resourceId": 229582,
       "assetId": 229582
     },
@@ -263,7 +220,7 @@
         85
       ],
       "hasDynamicImage": false,
-      "price": 3000,
+      "price": 3100,
       "resourceId": 230872,
       "assetId": 230872
     },
@@ -301,7 +258,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 13250,
+      "price": 9400,
       "resourceId": 233084,
       "assetId": 233084
     },
@@ -337,7 +294,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 2000,
       "resourceId": 233189,
       "assetId": 233189
     },
@@ -376,7 +333,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 1800,
       "resourceId": 236403,
       "assetId": 236403
     },
@@ -415,7 +372,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 1900,
       "resourceId": 250723,
       "assetId": 250723
     },
@@ -459,7 +416,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 3000,
+      "price": 2200,
       "resourceId": 258826,
       "assetId": 258826
     },
@@ -495,7 +452,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 2400,
       "resourceId": 267861,
       "assetId": 267861
     },
@@ -574,7 +531,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 3500,
+      "price": 2900,
       "resourceId": 270077,
       "assetId": 270077
     },
@@ -613,7 +570,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 2200,
       "resourceId": 275291,
       "assetId": 275291
     },
@@ -650,7 +607,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 2600,
+      "price": 2000,
       "resourceId": 277695,
       "assetId": 277695
     },
@@ -724,6 +681,68 @@
       "resourceId": 50404645,
       "assetId": 72997
     },
+    "50411818": {
+      "name": "Wesley",
+      "cardName": "Wesley",
+      "originalVersionId": "54",
+      "clubId": 52,
+      "leagueId": 31,
+      "countryId": 54,
+      "versionId": "54",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "LB",
+        "LM",
+        "RB",
+        "RM"
+      ],
+      "playStyles": [
+        12,
+        22,
+        25,
+        28
+      ],
+      "playStylesPlus": [
+        14
+      ],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        146,
+        147
+      ],
+      "attributes": [
+        91,
+        68,
+        80,
+        85,
+        82,
+        82
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 66650,
+      "price": 0,
+      "resourceId": 50411818,
+      "assetId": 80170
+    },
     "50540109": {
       "name": "Marten de Roon",
       "cardName": "de Roon",
@@ -761,7 +780,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 2500,
+      "price": 2000,
       "resourceId": 50540109,
       "assetId": 208461
     },
@@ -853,7 +872,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 30000,
+      "price": 35500,
       "resourceId": 50561316,
       "assetId": 229668
     },
@@ -952,7 +971,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 21000,
+      "price": 21250,
       "resourceId": 67351699,
       "assetId": 242835
     },
@@ -1078,7 +1097,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 54150,
+      "sbcPrice": 57000,
       "price": 0,
       "resourceId": 134449175,
       "assetId": 231447
