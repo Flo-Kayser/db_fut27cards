@@ -207,7 +207,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 5900,
+      "price": 0,
       "resourceId": 83022,
       "assetId": 83022
     },
@@ -311,7 +311,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 264011,
       "assetId": 264011
     },
@@ -351,7 +351,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 267226,
       "assetId": 267226
     },
@@ -389,7 +389,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 550,
       "resourceId": 267254,
       "assetId": 267254
     },
@@ -462,7 +462,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 650,
       "resourceId": 267329,
       "assetId": 267329
     },
@@ -615,7 +615,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 2600,
+      "price": 3100,
       "resourceId": 273136,
       "assetId": 273136
     },
@@ -692,7 +692,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 300,
       "resourceId": 273476,
       "assetId": 273476
     },
@@ -779,7 +779,7 @@
         62
       ],
       "hasDynamicImage": true,
-      "price": 19500,
+      "price": 18000,
       "resourceId": 50558541,
       "assetId": 226893
     },
@@ -827,7 +827,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 13250,
       "resourceId": 50598916,
       "assetId": 267268
     },
@@ -924,7 +924,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 33000,
+      "price": 28250,
       "resourceId": 50611447,
       "assetId": 279799
     },
@@ -984,216 +984,8 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 13750,
       "resourceId": 50611460,
-      "assetId": 279812
-    },
-    "84112973": {
-      "name": "Debinha",
-      "cardName": "Debinha",
-      "originalVersionId": "19",
-      "clubId": 116309,
-      "leagueId": 2221,
-      "countryId": 54,
-      "versionId": "19",
-      "rating": 88,
-      "preferredFoot": "Right",
-      "weakFoot": 5,
-      "skillMoves": 5,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        13,
-        20,
-        22,
-        25,
-        5,
-        7
-      ],
-      "playStylesPlus": [
-        23
-      ],
-      "rolesPlus": [
-        131,
-        132,
-        133,
-        134,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        86,
-        81,
-        86,
-        90,
-        48,
-        62
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84112973,
-      "assetId": 226893
-    },
-    "84153348": {
-      "name": "Vanessa DiBernardo",
-      "cardName": "DiBernardo",
-      "originalVersionId": "19",
-      "clubId": 116309,
-      "leagueId": 2221,
-      "countryId": 95,
-      "versionId": "19",
-      "rating": 82,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "CDM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        3,
-        8,
-        9
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        149
-      ],
-      "attributes": [
-        80,
-        80,
-        83,
-        85,
-        70,
-        72
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84153348,
-      "assetId": 267268
-    },
-    "84165879": {
-      "name": "Temwa Chawinga",
-      "cardName": "Chawinga",
-      "originalVersionId": "19",
-      "clubId": 116309,
-      "leagueId": 2221,
-      "countryId": 125,
-      "versionId": "19",
-      "rating": 90,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        1,
-        22,
-        25,
-        6,
-        7
-      ],
-      "playStylesPlus": [
-        21
-      ],
-      "rolesPlus": [
-        127,
-        128,
-        129,
-        130,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        92,
-        84,
-        83,
-        87,
-        48,
-        86
-      ],
-      "hasDynamicImage": false,
-      "price": 0,
-      "resourceId": 84165879,
-      "assetId": 279799
-    },
-    "84165892": {
-      "name": "Croix Bethune",
-      "cardName": "Bethune",
-      "originalVersionId": "19",
-      "clubId": 116309,
-      "leagueId": 2221,
-      "countryId": 95,
-      "versionId": "19",
-      "rating": 85,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM",
-        "ST"
-      ],
-      "playStyles": [
-        1,
-        20,
-        3,
-        5,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        131,
-        132,
-        133,
-        134,
-        141,
-        142,
-        143,
-        144,
-        149
-      ],
-      "attributes": [
-        83,
-        80,
-        83,
-        87,
-        58,
-        70
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84165892,
       "assetId": 279812
     }
   }

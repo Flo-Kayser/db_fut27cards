@@ -68,7 +68,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 73192,
       "assetId": 73192
     },
@@ -102,7 +102,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 550,
       "resourceId": 79690,
       "assetId": 79690
     },
@@ -139,7 +139,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 204883,
       "assetId": 204883
     },
@@ -222,7 +222,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 950,
       "resourceId": 212138,
       "assetId": 212138
     },
@@ -298,7 +298,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 400,
       "resourceId": 228255,
       "assetId": 228255
     },
@@ -346,7 +346,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 231102,
       "assetId": 231102
     },
@@ -386,7 +386,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 236518,
       "assetId": 236518
     },
@@ -548,7 +548,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 4100,
+      "price": 5100,
       "resourceId": 257946,
       "assetId": 257946
     },
@@ -632,7 +632,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 650,
       "resourceId": 261616,
       "assetId": 261616
     },
@@ -670,7 +670,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 350,
       "resourceId": 271248,
       "assetId": 271248
     },
@@ -748,7 +748,7 @@
         56
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 279557,
       "assetId": 279557
     },
@@ -790,7 +790,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 13000,
+      "price": 13500,
       "resourceId": 50402063,
       "assetId": 70415
     },
@@ -853,7 +853,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 18750,
+      "price": 16500,
       "resourceId": 50567621,
       "assetId": 235973
     },
@@ -904,7 +904,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 15000,
+      "price": 17000,
       "resourceId": 50574555,
       "assetId": 242907
     },
@@ -989,162 +989,6 @@
       "price": 12750,
       "resourceId": 50585769,
       "assetId": 254121
-    },
-    "83956495": {
-      "name": "Estéban Lepaul",
-      "cardName": "Lepaul",
-      "originalVersionId": "19",
-      "clubId": 74,
-      "leagueId": 16,
-      "countryId": 18,
-      "versionId": "19",
-      "rating": 84,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        26,
-        4,
-        6,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        84,
-        86,
-        65,
-        82,
-        43,
-        75
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 83956495,
-      "assetId": 70415
-    },
-    "84122053": {
-      "name": "Sebastian Szymański",
-      "cardName": "Szymański",
-      "originalVersionId": "19",
-      "clubId": 74,
-      "leagueId": 16,
-      "countryId": 37,
-      "versionId": "19",
-      "rating": 80,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        0,
-        2,
-        20,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        123,
-        124,
-        125,
-        126,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
-        149
-      ],
-      "attributes": [
-        80,
-        79,
-        82,
-        80,
-        64,
-        70
-      ],
-      "hasDynamicImage": false,
-      "price": 0,
-      "resourceId": 84122053,
-      "assetId": 235973
-    },
-    "84128987": {
-      "name": "Bryan Reynolds",
-      "cardName": "Reynolds",
-      "originalVersionId": "19",
-      "clubId": 74,
-      "leagueId": 16,
-      "countryId": 95,
-      "versionId": "19",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "RB",
-      "possiblePositions": [
-        "RB",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        12,
-        26,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        103,
-        104,
-        105,
-        106,
-        123,
-        124,
-        125,
-        126,
-        135,
-        136,
-        137,
-        146
-      ],
-      "attributes": [
-        80,
-        55,
-        77,
-        80,
-        78,
-        82
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84128987,
-      "assetId": 242907
     }
   }
 }

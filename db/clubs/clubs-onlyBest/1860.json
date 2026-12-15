@@ -255,7 +255,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 2500,
+      "price": 900,
       "resourceId": 82440,
       "assetId": 82440
     },
@@ -298,7 +298,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 350,
       "resourceId": 189860,
       "assetId": 189860
     },
@@ -376,7 +376,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 214026,
       "assetId": 214026
     },
@@ -416,7 +416,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 217940,
       "assetId": 217940
     },
@@ -492,42 +492,6 @@
       "price": 650,
       "resourceId": 223952,
       "assetId": 223952
-    },
-    "228635": {
-      "name": "Borja Mayoral",
-      "cardName": "Borja Mayoral",
-      "originalVersionId": "0",
-      "clubId": 1860,
-      "leagueId": 53,
-      "countryId": 45,
-      "versionId": "2002",
-      "rating": 76,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        4
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42
-      ],
-      "attributes": [
-        62,
-        77,
-        70,
-        75,
-        39,
-        64
-      ],
-      "hasDynamicImage": false,
-      "price": 850,
-      "resourceId": 228635,
-      "assetId": 228635
     },
     "234078": {
       "name": "Orel Mangala",
@@ -642,7 +606,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 300,
       "resourceId": 256341,
       "assetId": 256341
     },
@@ -681,7 +645,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 450,
       "resourceId": 259521,
       "assetId": 259521
     },
@@ -720,7 +684,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 264325,
       "assetId": 264325
     },
@@ -838,7 +802,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 275468,
       "assetId": 275468
     },
@@ -872,7 +836,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 500,
       "resourceId": 277825,
       "assetId": 277825
     },
@@ -909,6 +873,51 @@
       "price": 450,
       "resourceId": 278013,
       "assetId": 278013
+    },
+    "50560283": {
+      "name": "Borja Mayoral",
+      "cardName": "Borja Mayoral",
+      "originalVersionId": "54",
+      "clubId": 1860,
+      "leagueId": 53,
+      "countryId": 45,
+      "versionId": "54",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        4,
+        6
+      ],
+      "playStylesPlus": [
+        2
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        84,
+        87,
+        81,
+        86,
+        48,
+        73
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 26900,
+      "price": 0,
+      "resourceId": 50560283,
+      "assetId": 228635
     },
     "50591071": {
       "name": "Iván Azón",
@@ -993,7 +1002,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 24000,
+      "price": 21000,
       "resourceId": 50592052,
       "assetId": 260404
     }

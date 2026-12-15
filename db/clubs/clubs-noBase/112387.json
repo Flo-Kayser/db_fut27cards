@@ -46,11 +46,11 @@
     "50570193": {
       "name": "Feras Al Brikan",
       "cardName": "Al Brikan",
-      "originalVersionId": "58",
+      "originalVersionId": "57",
       "clubId": 112387,
       "leagueId": 350,
       "countryId": 183,
-      "versionId": "58",
+      "versionId": "57",
       "rating": 84,
       "preferredFoot": "Left",
       "weakFoot": 4,
@@ -67,7 +67,8 @@
         0,
         19,
         20,
-        5
+        5,
+        6
       ],
       "playStylesPlus": [],
       "rolesPlus": [
@@ -150,7 +151,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 15500,
+      "price": 15750,
       "resourceId": 50571130,
       "assetId": 239482
     },
@@ -214,99 +215,9 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 86500,
+      "price": 74000,
       "resourceId": 50578905,
       "assetId": 247257
-    },
-    "84098308": {
-      "name": "Ivan Toney",
-      "cardName": "Toney",
-      "originalVersionId": "19",
-      "clubId": 112387,
-      "leagueId": 350,
-      "countryId": 14,
-      "versionId": "19",
-      "rating": 85,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        20,
-        29,
-        4,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        82,
-        86,
-        75,
-        82,
-        54,
-        86
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84098308,
-      "assetId": 212228
-    },
-    "84125562": {
-      "name": "Galeno",
-      "cardName": "Galeno",
-      "originalVersionId": "19",
-      "clubId": 112387,
-      "leagueId": 350,
-      "countryId": 54,
-      "versionId": "19",
-      "rating": 83,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW"
-      ],
-      "playStyles": [
-        21,
-        22,
-        25,
-        26,
-        27,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        127,
-        128,
-        129,
-        130,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        92,
-        80,
-        80,
-        84,
-        48,
-        73
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84125562,
-      "assetId": 239482
     }
   }
 }

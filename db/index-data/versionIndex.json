@@ -91,19 +91,6 @@
         "tertiaryColor": "#8ba0df"
       }
     },
-    "19": {
-      "count": 246,
-      "file": "db/versions/19.json",
-      "details": {
-        "name": "FUT Champions",
-        "hasStrip": true,
-        "createdAt": "2026-09-16T16:58:30.722Z",
-        "url": "https://assets.easysbc.io/fc27/cards/e_19_0.png",
-        "primaryColor": "#f7e39c",
-        "secondaryColor": "#4e0e0e",
-        "tertiaryColor": "#574e2c"
-      }
-    },
     "21": {
       "count": 21,
       "file": "db/versions/21.json",
@@ -222,7 +209,7 @@
       }
     },
     "54": {
-      "count": 6,
+      "count": 8,
       "file": "db/versions/54.json",
       "details": {
         "name": "Festive Showdown",
@@ -235,7 +222,7 @@
       }
     },
     "57": {
-      "count": 9,
+      "count": 12,
       "file": "db/versions/57.json",
       "details": {
         "name": "Showdown Upgrade",
@@ -248,7 +235,7 @@
       }
     },
     "58": {
-      "count": 7,
+      "count": 4,
       "file": "db/versions/58.json",
       "details": {
         "name": "Showdown",
@@ -561,8 +548,8 @@
     }
   },
   "meta": {
-    "totalVersions": 43,
-    "totalVersionsWithoutBase": 40,
-    "updatedAt": "2026-12-14T07:42:22.455Z"
+    "totalVersions": 42,
+    "totalVersionsWithoutBase": 39,
+    "updatedAt": "2026-12-15T13:51:00.043Z"
   }
 }

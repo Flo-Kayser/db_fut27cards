@@ -36,7 +36,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 650,
       "resourceId": 71351,
       "assetId": 71351
     },
@@ -73,7 +73,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 74140,
       "assetId": 74140
     },
@@ -449,7 +449,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 192448,
       "assetId": 192448
     },
@@ -496,7 +496,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 200260,
       "assetId": 200260
     },
@@ -540,7 +540,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 212194,
       "assetId": 212194
     },
@@ -654,7 +654,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 236571,
       "assetId": 236571
     },
@@ -690,7 +690,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 350,
       "resourceId": 236572,
       "assetId": 236572
     },
@@ -772,7 +772,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 1700,
       "resourceId": 258911,
       "assetId": 258911
     },
@@ -854,7 +854,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 400,
       "resourceId": 269153,
       "assetId": 269153
     },
@@ -903,46 +903,6 @@
       "price": 650,
       "resourceId": 274288,
       "assetId": 274288
-    },
-    "277797": {
-      "name": "Marcos Leonardo",
-      "cardName": "Marcos Leonardo",
-      "originalVersionId": "0",
-      "clubId": 245,
-      "leagueId": 10,
-      "countryId": 54,
-      "versionId": "2002",
-      "rating": 78,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        1,
-        4,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        32,
-        41
-      ],
-      "attributes": [
-        77,
-        77,
-        60,
-        73,
-        27,
-        66
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 277797,
-      "assetId": 277797
     },
     "50414437": {
       "name": "Abdellah Ouazane",
@@ -997,7 +957,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 13500,
+      "price": 14750,
       "resourceId": 50414437,
       "assetId": 82789
     },
@@ -1084,7 +1044,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 18000,
       "resourceId": 50535131,
       "assetId": 203483
     },
@@ -1264,6 +1224,56 @@
       "resourceId": 50604005,
       "assetId": 272357
     },
+    "50609445": {
+      "name": "Marcos Leonardo",
+      "cardName": "Marcos Leonardo",
+      "originalVersionId": "54",
+      "clubId": 245,
+      "leagueId": 10,
+      "countryId": 54,
+      "versionId": "54",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        11,
+        4,
+        6,
+        8
+      ],
+      "playStylesPlus": [
+        7
+      ],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        86,
+        75,
+        84,
+        33,
+        75
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 26900,
+      "price": 0,
+      "resourceId": 50609445,
+      "assetId": 277797
+    },
     "67335093": {
       "name": "Thilo Kehrer",
       "cardName": "Kehrer",
@@ -1307,54 +1317,6 @@
       "price": 0,
       "resourceId": 67335093,
       "assetId": 226229
-    },
-    "84089563": {
-      "name": "Davy Klaassen",
-      "cardName": "Klaassen",
-      "originalVersionId": "19",
-      "clubId": 245,
-      "leagueId": 10,
-      "countryId": 34,
-      "versionId": "19",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        11,
-        22,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        149
-      ],
-      "attributes": [
-        75,
-        81,
-        78,
-        78,
-        79,
-        80
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 84089563,
-      "assetId": 203483
     }
   }
 }
