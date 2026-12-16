@@ -35,7 +35,7 @@
       66
     ],
     "hasDynamicImage": false,
-    "price": 19000,
+    "price": 19500,
     "resourceId": 1845,
     "assetId": 1845
   },
@@ -84,7 +84,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 59000,
+    "price": 48250,
     "resourceId": 46857,
     "assetId": 46857
   },
@@ -133,7 +133,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 109000,
+    "price": 112000,
     "resourceId": 84415,
     "assetId": 84415
   },
@@ -178,7 +178,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 51500,
+    "price": 50000,
     "resourceId": 274967,
     "assetId": 274967
   },
@@ -228,7 +228,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 18250,
+    "price": 17750,
     "resourceId": 50554313,
     "assetId": 222665
   },
@@ -240,7 +240,7 @@
     "leagueId": 2222,
     "countryId": 36,
     "versionId": "33",
-    "rating": 90,
+    "rating": 91,
     "preferredFoot": "Right",
     "weakFoot": 5,
     "skillMoves": 5,
@@ -257,7 +257,8 @@
       20,
       22,
       23,
-      25
+      25,
+      6
     ],
     "playStylesPlus": [
       0
@@ -283,17 +284,67 @@
       144
     ],
     "attributes": [
+      90,
       89,
-      88,
-      89,
-      91,
-      50,
-      77
+      90,
+      92,
+      51,
+      78
     ],
     "hasDynamicImage": true,
-    "price": 619000,
+    "price": 559000,
     "resourceId": 50558750,
     "assetId": 227102
+  },
+  "50558958": {
+    "name": "Ada Hegerberg",
+    "cardName": "Hegerberg",
+    "originalVersionId": "3",
+    "clubId": 116033,
+    "leagueId": 2218,
+    "countryId": 36,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      20,
+      22,
+      29,
+      4,
+      5
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      80,
+      86,
+      78,
+      86,
+      40,
+      82
+    ],
+    "hasDynamicImage": true,
+    "price": 13250,
+    "resourceId": 50558958,
+    "assetId": 227310
   },
   "50559017": {
     "name": "Synne Jensen",
@@ -465,7 +516,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 16000,
     "resourceId": 50569584,
     "assetId": 237936
   },
@@ -513,7 +564,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 521000,
+    "price": 541000,
     "resourceId": 50570733,
     "assetId": 239085
   },
@@ -633,7 +684,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 54000,
+    "price": 53000,
     "resourceId": 67155721,
     "assetId": 46857
   },
@@ -679,7 +730,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 14500,
     "resourceId": 67192374,
     "assetId": 83510
   },
@@ -737,7 +788,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 161000,
+    "price": 159000,
     "resourceId": 67193279,
     "assetId": 84415
   },
@@ -794,7 +845,7 @@
       67
     ],
     "hasDynamicImage": true,
-    "price": 22500,
+    "price": 26250,
     "resourceId": 67371727,
     "assetId": 262863
   },
@@ -956,6 +1007,57 @@
     "resourceId": 84161047,
     "assetId": 274967
   },
+  "117663177": {
+    "name": "Martin Ødegaard",
+    "cardName": "Ødegaard",
+    "originalVersionId": "3",
+    "clubId": 1,
+    "leagueId": 13,
+    "countryId": 36,
+    "versionId": "3",
+    "rating": 88,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 5,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "CM"
+    ],
+    "playStyles": [
+      13,
+      20,
+      22,
+      8,
+      9
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134
+    ],
+    "attributes": [
+      82,
+      82,
+      90,
+      89,
+      68,
+      71
+    ],
+    "hasDynamicImage": true,
+    "price": 155000,
+    "resourceId": 117663177,
+    "assetId": 222665
+  },
   "134480591": {
     "name": "Antonio Nusa",
     "cardName": "Nusa",
@@ -1010,7 +1112,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 383000,
+    "price": 369000,
     "resourceId": 134480591,
     "assetId": 262863
   }

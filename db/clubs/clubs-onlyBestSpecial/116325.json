@@ -9,7 +9,7 @@
       "leagueId": 2222,
       "countryId": 36,
       "versionId": "33",
-      "rating": 90,
+      "rating": 91,
       "preferredFoot": "Right",
       "weakFoot": 5,
       "skillMoves": 5,
@@ -26,7 +26,8 @@
         20,
         22,
         23,
-        25
+        25,
+        6
       ],
       "playStylesPlus": [
         0
@@ -52,15 +53,15 @@
         144
       ],
       "attributes": [
+        90,
         89,
-        88,
-        89,
-        91,
-        50,
-        77
+        90,
+        92,
+        51,
+        78
       ],
       "hasDynamicImage": true,
-      "price": 619000,
+      "price": 559000,
       "resourceId": 50558750,
       "assetId": 227102
     },
@@ -112,7 +113,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 201000,
+      "price": 209000,
       "resourceId": 50568937,
       "assetId": 237289
     },
@@ -169,7 +170,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 379000,
+      "price": 359000,
       "resourceId": 50573315,
       "assetId": 241667
     },
@@ -283,7 +284,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 28250,
+      "price": 28750,
       "resourceId": 50593503,
       "assetId": 261855
     },
@@ -351,7 +352,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 836000,
+      "price": 742000,
       "resourceId": 50603094,
       "assetId": 271446
     },
@@ -435,8 +436,10 @@
       "skillMoves": 4,
       "preferredPosition": "LW",
       "possiblePositions": [
+        "CAM",
         "LM",
         "LW",
+        "RW",
         "ST"
       ],
       "playStyles": [
@@ -455,6 +458,13 @@
         128,
         129,
         130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
         138,
         139,
         140,
@@ -472,7 +482,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 2479000,
+      "price": 2729000,
       "resourceId": 67371395,
       "assetId": 262531
     },
@@ -539,7 +549,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 32500,
+      "price": 33250,
       "resourceId": 67376394,
       "assetId": 267530
     },
@@ -558,6 +568,8 @@
       "preferredPosition": "CAM",
       "possiblePositions": [
         "CAM",
+        "LM",
+        "LW",
         "RM",
         "RW",
         "ST"
@@ -575,6 +587,10 @@
         124,
         125,
         126,
+        127,
+        128,
+        129,
+        130,
         131,
         132,
         133,
@@ -582,6 +598,9 @@
         135,
         136,
         137,
+        138,
+        139,
+        140,
         141,
         142,
         143,

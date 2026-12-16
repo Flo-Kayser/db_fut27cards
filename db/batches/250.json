@@ -87,7 +87,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 916000,
+    "price": 924000,
     "resourceId": 84133633,
     "assetId": 247553,
     "cardName": "Garrincha",
@@ -138,7 +138,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 679000,
+    "price": 710000,
     "resourceId": 84113086,
     "assetId": 227006,
     "cardName": "Sawa",
@@ -189,7 +189,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 750000,
+    "price": 758000,
     "resourceId": 84053215,
     "assetId": 167135,
     "cardName": "Carlos Alberto",
@@ -234,7 +234,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 2254000,
+    "price": 1979000,
     "resourceId": 83927316,
     "assetId": 41236,
     "cardName": "Ibrahimović",
@@ -284,7 +284,7 @@
       67
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 362250,
+    "sbcPrice": 362100,
     "price": 0,
     "resourceId": 83887194,
     "assetId": 1114,
@@ -327,7 +327,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 489000,
+    "price": 431000,
     "resourceId": 83886568,
     "assetId": 488,
     "cardName": "Kahn",
@@ -352,6 +352,7 @@
     "playStyles": [
       0,
       11,
+      13,
       16,
       20,
       24,
@@ -389,7 +390,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 781000,
+    "price": 730000,
     "resourceId": 50586901,
     "assetId": 255253,
     "cardName": "Vitinha",
@@ -438,7 +439,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 1425000,
+    "price": 1376000,
     "resourceId": 84077775,
     "assetId": 191695,
     "cardName": "Emilio Butragueño",
@@ -492,7 +493,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 517000,
+    "price": 503000,
     "resourceId": 84077270,
     "assetId": 191190,
     "cardName": "Rivellino",
@@ -509,8 +510,10 @@
     "skillMoves": 4,
     "preferredPosition": "LW",
     "possiblePositions": [
+      "CAM",
       "LM",
       "LW",
+      "RW",
       "ST"
     ],
     "playStyles": [
@@ -529,6 +532,13 @@
       128,
       129,
       130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
       138,
       139,
       140,
@@ -546,11 +556,66 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 2479000,
+    "price": 2729000,
     "resourceId": 67371395,
     "assetId": 262531,
     "cardName": "Claudia Pina",
     "name": "Claudia Pina"
+  },
+  {
+    "clubId": 243,
+    "leagueId": 53,
+    "countryId": 54,
+    "versionId": 33,
+    "rating": 91,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      13,
+      20,
+      22,
+      25,
+      6,
+      7
+    ],
+    "playStylesPlus": [
+      21
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      95,
+      88,
+      82,
+      94,
+      33,
+      73
+    ],
+    "hasDynamicImage": true,
+    "price": 1628000,
+    "resourceId": 50570442,
+    "assetId": 238794,
+    "cardName": "Vini Jr.",
+    "name": "Vini Jr."
   },
   {
     "clubId": 241,
@@ -613,7 +678,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 369000,
+    "price": 387000,
     "resourceId": 50560350,
     "assetId": 228702,
     "cardName": "de Jong",
@@ -670,7 +735,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 225000,
+    "price": 205000,
     "resourceId": 117673092,
     "assetId": 232580,
     "cardName": "Gabriel",
@@ -731,7 +796,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 189000,
+    "price": 180000,
     "resourceId": 84124523,
     "assetId": 238443,
     "cardName": "Blanc",
@@ -781,7 +846,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 224000,
+    "price": 219000,
     "resourceId": 84053278,
     "assetId": 167198,
     "cardName": "Cantona",
@@ -826,7 +891,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 292000,
+    "price": 270000,
     "resourceId": 84025036,
     "assetId": 138956,
     "cardName": "Chiellini",
@@ -880,7 +945,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 87000,
+    "price": 78000,
     "resourceId": 83892315,
     "assetId": 6235,
     "cardName": "Nedvěd",
@@ -938,65 +1003,11 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 200000,
+    "price": 189000,
     "resourceId": 50609602,
     "assetId": 277954,
     "cardName": "Yıldız",
     "name": "Kenan Yıldız"
-  },
-  {
-    "clubId": 243,
-    "leagueId": 53,
-    "countryId": 54,
-    "versionId": 33,
-    "rating": 90,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 5,
-    "preferredPosition": "LW",
-    "possiblePositions": [
-      "LM",
-      "LW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      13,
-      20,
-      22,
-      25,
-      6
-    ],
-    "playStylesPlus": [
-      21
-    ],
-    "rolesPlus": [
-      127,
-      128,
-      129,
-      130,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      94,
-      87,
-      81,
-      93,
-      32,
-      72
-    ],
-    "hasDynamicImage": true,
-    "price": 1428000,
-    "resourceId": 50570442,
-    "assetId": 238794,
-    "cardName": "Vini Jr.",
-    "name": "Vini Jr."
   },
   {
     "clubId": 9,
@@ -1013,6 +1024,7 @@
     ],
     "playStyles": [
       14,
+      15,
       16,
       19,
       28,
@@ -1037,11 +1049,74 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 290000,
+    "price": 239000,
     "resourceId": 50535024,
     "assetId": 203376,
     "cardName": "van Dijk",
     "name": "Virgil van Dijk"
+  },
+  {
+    "clubId": 5,
+    "leagueId": 13,
+    "countryId": 54,
+    "versionId": 33,
+    "rating": 90,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "RM",
+    "possiblePositions": [
+      "CAM",
+      "LW",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      12,
+      13,
+      22,
+      25,
+      7
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      97,
+      85,
+      85,
+      93,
+      44,
+      69
+    ],
+    "hasDynamicImage": true,
+    "price": 443000,
+    "resourceId": 50408335,
+    "assetId": 76687,
+    "cardName": "Estêvão",
+    "name": "Estêvão"
   },
   {
     "clubId": 436,
@@ -1096,11 +1171,67 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 281000,
+    "price": 276000,
     "resourceId": 100872627,
     "assetId": 209331,
     "cardName": "Salah",
     "name": "Mohamed Salah"
+  },
+  {
+    "clubId": 243,
+    "leagueId": 53,
+    "countryId": 45,
+    "versionId": 33,
+    "rating": 89,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "LB",
+    "possiblePositions": [
+      "CB",
+      "LB",
+      "LM"
+    ],
+    "playStyles": [
+      14,
+      16,
+      26,
+      27,
+      28,
+      9
+    ],
+    "playStylesPlus": [
+      17
+    ],
+    "rolesPlus": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      127,
+      128,
+      129,
+      130,
+      147,
+      148
+    ],
+    "attributes": [
+      93,
+      76,
+      85,
+      88,
+      83,
+      89
+    ],
+    "hasDynamicImage": true,
+    "price": 681000,
+    "resourceId": 84154969,
+    "assetId": 268889,
+    "cardName": "Álvaro Carreras",
+    "name": "Álvaro Carreras"
   },
   {
     "clubId": 112658,
@@ -1150,7 +1281,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 103000,
+    "price": 84500,
     "resourceId": 84077288,
     "assetId": 191208,
     "cardName": "Cha Bum Kun",
@@ -1216,7 +1347,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 189000,
+    "price": 197000,
     "resourceId": 67355954,
     "assetId": 247090,
     "cardName": "Fernández",
@@ -1272,7 +1403,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 301000,
+    "price": 330000,
     "resourceId": 50608679,
     "assetId": 277031,
     "cardName": "Khusanov",
@@ -1289,6 +1420,8 @@
     "skillMoves": 4,
     "preferredPosition": "LB",
     "possiblePositions": [
+      "CDM",
+      "CM",
       "LB",
       "LM",
       "LW"
@@ -1309,6 +1442,15 @@
       108,
       109,
       110,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
       127,
       128,
       129,
@@ -1316,7 +1458,8 @@
       138,
       139,
       140,
-      147
+      147,
+      149
     ],
     "attributes": [
       91,
@@ -1334,123 +1477,6 @@
     "name": "Selma Bacha"
   },
   {
-    "clubId": 5,
-    "leagueId": 13,
-    "countryId": 54,
-    "versionId": 33,
-    "rating": 89,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "RM",
-    "possiblePositions": [
-      "CAM",
-      "LW",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      12,
-      13,
-      25,
-      7
-    ],
-    "playStylesPlus": [
-      20
-    ],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      131,
-      132,
-      133,
-      134,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      96,
-      84,
-      84,
-      92,
-      43,
-      68
-    ],
-    "hasDynamicImage": true,
-    "price": 443000,
-    "resourceId": 50408335,
-    "assetId": 76687,
-    "cardName": "Estêvão",
-    "name": "Estêvão"
-  },
-  {
-    "clubId": 243,
-    "leagueId": 53,
-    "countryId": 45,
-    "versionId": 33,
-    "rating": 88,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 3,
-    "preferredPosition": "LB",
-    "possiblePositions": [
-      "CB",
-      "LB",
-      "LM"
-    ],
-    "playStyles": [
-      14,
-      16,
-      26,
-      27,
-      9
-    ],
-    "playStylesPlus": [
-      17
-    ],
-    "rolesPlus": [
-      107,
-      108,
-      109,
-      110,
-      111,
-      112,
-      113,
-      127,
-      128,
-      129,
-      130,
-      147,
-      148
-    ],
-    "attributes": [
-      92,
-      75,
-      84,
-      87,
-      82,
-      88
-    ],
-    "hasDynamicImage": true,
-    "price": 632000,
-    "resourceId": 84154969,
-    "assetId": 268889,
-    "cardName": "Álvaro Carreras",
-    "name": "Álvaro Carreras"
-  },
-  {
     "clubId": 115998,
     "leagueId": 2215,
     "countryId": 18,
@@ -1461,10 +1487,12 @@
     "skillMoves": 4,
     "preferredPosition": "LW",
     "possiblePositions": [
+      "CAM",
       "LM",
       "LW",
       "RM",
-      "RW"
+      "RW",
+      "ST"
     ],
     "playStyles": [
       0,
@@ -1485,12 +1513,20 @@
       128,
       129,
       130,
+      131,
+      132,
+      133,
+      134,
       135,
       136,
       137,
       138,
       139,
-      140
+      140,
+      141,
+      142,
+      143,
+      144
     ],
     "attributes": [
       92,
@@ -1501,7 +1537,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 35500,
+    "price": 28000,
     "resourceId": 50596512,
     "assetId": 264864,
     "cardName": "Bussy",
@@ -1531,6 +1567,7 @@
       13,
       2,
       22,
+      24,
       7
     ],
     "playStylesPlus": [
@@ -1575,7 +1612,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 22500,
+    "price": 23750,
     "resourceId": 50588501,
     "assetId": 256853,
     "cardName": "Tillman",
@@ -1593,7 +1630,9 @@
     "preferredPosition": "CDM",
     "possiblePositions": [
       "CDM",
-      "CM"
+      "CM",
+      "RB",
+      "RM"
     ],
     "playStyles": [
       17,
@@ -1607,6 +1646,10 @@
       16
     ],
     "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
       114,
       115,
       116,
@@ -1616,6 +1659,11 @@
       120,
       121,
       122,
+      123,
+      124,
+      125,
+      126,
+      146,
       149
     ],
     "attributes": [
@@ -1627,11 +1675,64 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 20500,
+    "price": 22000,
     "resourceId": 50580365,
     "assetId": 248717,
     "cardName": "Oberdorf",
     "name": "Lena Oberdorf"
+  },
+  {
+    "clubId": 234,
+    "leagueId": 308,
+    "countryId": 56,
+    "versionId": 33,
+    "rating": 88,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      21,
+      24,
+      29,
+      6
+    ],
+    "playStylesPlus": [
+      4
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      91,
+      89,
+      79,
+      88,
+      44,
+      92
+    ],
+    "hasDynamicImage": true,
+    "price": 20750,
+    "resourceId": 50578820,
+    "assetId": 247172,
+    "cardName": "Durán",
+    "name": "Jhon Durán"
   },
   {
     "clubId": 116035,
@@ -1645,6 +1746,8 @@
     "preferredPosition": "ST",
     "possiblePositions": [
       "CAM",
+      "LM",
+      "LW",
       "RM",
       "RW",
       "ST"
@@ -1664,6 +1767,10 @@
       124,
       125,
       126,
+      127,
+      128,
+      129,
+      130,
       131,
       132,
       133,
@@ -1671,6 +1778,9 @@
       135,
       136,
       137,
+      138,
+      139,
+      140,
       141,
       142,
       143,
@@ -1685,7 +1795,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 32250,
+    "price": 31250,
     "resourceId": 50577345,
     "assetId": 245697,
     "cardName": "Mateo",
@@ -1751,7 +1861,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 40000,
+    "price": 36250,
     "resourceId": 50566227,
     "assetId": 234579,
     "cardName": "Quiñones",
@@ -1812,7 +1922,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 39500,
+    "price": 38500,
     "resourceId": 50590888,
     "assetId": 259240,
     "cardName": "Wharton",
@@ -1867,63 +1977,11 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 15250,
     "resourceId": 50586465,
     "assetId": 254817,
     "cardName": "Araújo",
     "name": "Maximiliano Araújo"
-  },
-  {
-    "clubId": 234,
-    "leagueId": 308,
-    "countryId": 56,
-    "versionId": 33,
-    "rating": 87,
-    "preferredFoot": "Left",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "CAM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      21,
-      24,
-      29,
-      6
-    ],
-    "playStylesPlus": [
-      4
-    ],
-    "rolesPlus": [
-      131,
-      132,
-      133,
-      134,
-      135,
-      136,
-      137,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      90,
-      88,
-      78,
-      87,
-      43,
-      91
-    ],
-    "hasDynamicImage": true,
-    "price": 18000,
-    "resourceId": 50578820,
-    "assetId": 247172,
-    "cardName": "Durán",
-    "name": "Jhon Durán"
   },
   {
     "clubId": 69,
@@ -1995,7 +2053,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 37000,
+    "price": 34500,
     "resourceId": 50576859,
     "assetId": 245211,
     "cardName": "Teze",
@@ -2078,6 +2136,7 @@
     ],
     "playStyles": [
       2,
+      20,
       21,
       25,
       8
@@ -2110,7 +2169,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 19250,
+    "price": 20750,
     "resourceId": 50554140,
     "assetId": 222492,
     "cardName": "Leroy Sané",
@@ -2151,7 +2210,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 23000,
+    "price": 21500,
     "resourceId": 50593750,
     "assetId": 262102,
     "cardName": "Kluivert",
@@ -2215,7 +2274,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 25000,
+    "price": 22250,
     "resourceId": 50556222,
     "assetId": 224574,
     "cardName": "Pineda",

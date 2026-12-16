@@ -50,7 +50,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 16250,
+      "price": 15000,
       "resourceId": 50407849,
       "assetId": 76201
     },
@@ -68,10 +68,12 @@
       "skillMoves": 4,
       "preferredPosition": "LW",
       "possiblePositions": [
+        "CAM",
         "LM",
         "LW",
         "RM",
-        "RW"
+        "RW",
+        "ST"
       ],
       "playStyles": [
         0,
@@ -92,12 +94,20 @@
         128,
         129,
         130,
+        131,
+        132,
+        133,
+        134,
         135,
         136,
         137,
         138,
         139,
-        140
+        140,
+        141,
+        142,
+        143,
+        144
       ],
       "attributes": [
         92,
@@ -108,7 +118,7 @@
         65
       ],
       "hasDynamicImage": true,
-      "price": 35500,
+      "price": 28000,
       "resourceId": 50596512,
       "assetId": 264864
     },

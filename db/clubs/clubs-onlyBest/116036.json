@@ -108,7 +108,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 400,
       "resourceId": 79717,
       "assetId": 79717
     },
@@ -214,7 +214,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 0,
+      "price": 4800,
       "resourceId": 81434,
       "assetId": 81434
     },
@@ -286,7 +286,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 83542,
       "assetId": 83542
     },
@@ -517,7 +517,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 350,
       "resourceId": 265002,
       "assetId": 265002
     },
@@ -640,7 +640,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 265879,
       "assetId": 265879
     },
@@ -683,52 +683,6 @@
       "resourceId": 268000,
       "assetId": 268000
     },
-    "268640": {
-      "name": "Laurie Cance",
-      "cardName": "Cance",
-      "originalVersionId": "0",
-      "clubId": 116036,
-      "leagueId": 2218,
-      "countryId": 18,
-      "versionId": "2002",
-      "rating": 77,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM",
-        "ST"
-      ],
-      "playStyles": [
-        15,
-        17,
-        26,
-        28,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        16,
-        20,
-        31,
-        44
-      ],
-      "attributes": [
-        80,
-        74,
-        72,
-        79,
-        54,
-        78
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 268640,
-      "assetId": 268640
-    },
     "270558": {
       "name": "Chloé N'Gazi",
       "cardName": "N'Gazi",
@@ -761,7 +715,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 400,
       "resourceId": 270558,
       "assetId": 270558
     },
@@ -795,7 +749,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 800,
       "resourceId": 270966,
       "assetId": 270966
     },
@@ -856,9 +810,69 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 14250,
+      "price": 14500,
       "resourceId": 50597616,
       "assetId": 265968
+    },
+    "50600288": {
+      "name": "Laurie Cance",
+      "cardName": "Cance",
+      "originalVersionId": "3",
+      "clubId": 116036,
+      "leagueId": 2218,
+      "countryId": 18,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM",
+        "ST"
+      ],
+      "playStyles": [
+        17,
+        2,
+        26,
+        28,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144,
+        149
+      ],
+      "attributes": [
+        85,
+        81,
+        78,
+        84,
+        60,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50600288,
+      "assetId": 268640
     }
   }
 }

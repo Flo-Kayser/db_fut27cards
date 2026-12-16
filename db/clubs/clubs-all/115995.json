@@ -161,7 +161,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 86396,
       "assetId": 86396
     },
@@ -237,7 +237,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 750,
       "resourceId": 226998,
       "assetId": 226998
     },
@@ -282,7 +282,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1000,
       "resourceId": 239345,
       "assetId": 239345
     },
@@ -366,7 +366,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1100,
       "resourceId": 247788,
       "assetId": 247788
     },
@@ -458,7 +458,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 12750,
+      "price": 13500,
       "resourceId": 248822,
       "assetId": 248822
     },
@@ -545,7 +545,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1000,
       "resourceId": 264886,
       "assetId": 264886
     },
@@ -627,7 +627,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 650,
       "resourceId": 264903,
       "assetId": 264903
     },
@@ -663,7 +663,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 300,
       "resourceId": 264908,
       "assetId": 264908
     },
@@ -827,7 +827,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 800,
       "resourceId": 271860,
       "assetId": 271860
     },
@@ -981,7 +981,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 750,
       "resourceId": 277039,
       "assetId": 277039
     },
@@ -1022,7 +1022,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 800,
       "resourceId": 277452,
       "assetId": 277452
     },
@@ -1041,7 +1041,9 @@
       "preferredPosition": "CDM",
       "possiblePositions": [
         "CDM",
-        "CM"
+        "CM",
+        "RB",
+        "RM"
       ],
       "playStyles": [
         17,
@@ -1055,6 +1057,10 @@
         16
       ],
       "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
         114,
         115,
         116,
@@ -1064,6 +1070,11 @@
         120,
         121,
         122,
+        123,
+        124,
+        125,
+        126,
+        146,
         149
       ],
       "attributes": [
@@ -1075,7 +1086,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 20500,
+      "price": 22000,
       "resourceId": 50580365,
       "assetId": 248717
     },
@@ -1125,7 +1136,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 20750,
+      "price": 22250,
       "resourceId": 50580470,
       "assetId": 248822
     },
@@ -1183,7 +1194,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 19000,
+      "price": 18000,
       "resourceId": 50590935,
       "assetId": 259287
     },
@@ -1288,7 +1299,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 16250,
+      "price": 13250,
       "resourceId": 50608167,
       "assetId": 276519
     }

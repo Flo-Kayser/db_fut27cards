@@ -35,7 +35,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 600,
       "resourceId": 70336,
       "assetId": 70336
     },
@@ -115,7 +115,7 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 500,
       "resourceId": 85716,
       "assetId": 85716
     },
@@ -233,7 +233,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 600,
       "resourceId": 219670,
       "assetId": 219670
     },
@@ -316,7 +316,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 4900,
+      "price": 4000,
       "resourceId": 235389,
       "assetId": 235389
     },
@@ -388,7 +388,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 600,
       "resourceId": 242571,
       "assetId": 242571
     },
@@ -428,7 +428,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 9500,
+      "price": 4700,
       "resourceId": 245810,
       "assetId": 245810
     },
@@ -473,44 +473,9 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 3500,
+      "price": 3300,
       "resourceId": 247450,
       "assetId": 247450
-    },
-    "251611": {
-      "name": "Gabriel Fernández",
-      "cardName": "Fernández",
-      "originalVersionId": "0",
-      "clubId": 1878,
-      "leagueId": 341,
-      "countryId": 60,
-      "versionId": "2001",
-      "rating": 72,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 2,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        41,
-        44
-      ],
-      "attributes": [
-        76,
-        71,
-        59,
-        62,
-        48,
-        78
-      ],
-      "hasDynamicImage": false,
-      "price": 1400,
-      "resourceId": 251611,
-      "assetId": 251611
     },
     "252801": {
       "name": "Andrés Gudiño",
@@ -542,7 +507,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 2900,
+      "price": 1700,
       "resourceId": 252801,
       "assetId": 252801
     },
@@ -620,7 +585,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 1900,
+      "price": 600,
       "resourceId": 255111,
       "assetId": 255111
     },
@@ -692,7 +657,7 @@
         56
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 500,
       "resourceId": 257511,
       "assetId": 257511
     },
@@ -735,7 +700,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 550,
       "resourceId": 258467,
       "assetId": 258467
     },
@@ -778,7 +743,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 5700,
+      "price": 650,
       "resourceId": 260591,
       "assetId": 260591
     },
@@ -814,7 +779,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 700,
       "resourceId": 261417,
       "assetId": 261417
     },
@@ -850,7 +815,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 650,
       "resourceId": 263836,
       "assetId": 263836
     },
@@ -890,7 +855,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 600,
       "resourceId": 268107,
       "assetId": 268107
     },
@@ -927,9 +892,51 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 550,
       "resourceId": 50562477,
       "assetId": 230829
+    },
+    "50583259": {
+      "name": "Gabriel Fernández",
+      "cardName": "Fernández",
+      "originalVersionId": "3",
+      "clubId": 1878,
+      "leagueId": 341,
+      "countryId": 60,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        11,
+        2,
+        25,
+        29
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        82,
+        72,
+        75,
+        58,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50583259,
+      "assetId": 251611
     },
     "50589432": {
       "name": "Erik Lira",
@@ -1041,7 +1048,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 39250,
+      "price": 34000,
       "resourceId": 67354218,
       "assetId": 245354
     }

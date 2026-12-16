@@ -33,7 +33,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 400,
       "resourceId": 71114,
       "assetId": 71114
     },
@@ -68,7 +68,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 73192,
       "assetId": 73192
     },
@@ -102,7 +102,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 350,
       "resourceId": 79690,
       "assetId": 79690
     },
@@ -181,7 +181,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 650,
       "resourceId": 208787,
       "assetId": 208787
     },
@@ -298,7 +298,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 300,
       "resourceId": 228255,
       "assetId": 228255
     },
@@ -346,7 +346,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 231102,
       "assetId": 231102
     },
@@ -386,7 +386,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 350,
       "resourceId": 236518,
       "assetId": 236518
     },
@@ -424,7 +424,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 243631,
       "assetId": 243631
     },
@@ -505,7 +505,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 253121,
       "assetId": 253121
     },
@@ -548,7 +548,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 4100,
+      "price": 4600,
       "resourceId": 257946,
       "assetId": 257946
     },
@@ -670,7 +670,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 550,
       "resourceId": 271248,
       "assetId": 271248
     },
@@ -711,47 +711,6 @@
       "resourceId": 276787,
       "assetId": 276787
     },
-    "279557": {
-      "name": "Mahamadou Nagida",
-      "cardName": "Nagida",
-      "originalVersionId": "0",
-      "clubId": 74,
-      "leagueId": 16,
-      "countryId": 103,
-      "versionId": "2001",
-      "rating": 70,
-      "preferredFoot": "Left",
-      "weakFoot": 2,
-      "skillMoves": 3,
-      "preferredPosition": "LB",
-      "possiblePositions": [
-        "LB",
-        "LM",
-        "RB",
-        "RM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        5,
-        8,
-        9,
-        24,
-        28
-      ],
-      "attributes": [
-        77,
-        46,
-        59,
-        72,
-        66,
-        56
-      ],
-      "hasDynamicImage": false,
-      "price": 500,
-      "resourceId": 279557,
-      "assetId": 279557
-    },
     "50402063": {
       "name": "Estéban Lepaul",
       "cardName": "Lepaul",
@@ -790,7 +749,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 13500,
+      "price": 13000,
       "resourceId": 50402063,
       "assetId": 70415
     },
@@ -853,7 +812,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 17500,
+      "price": 18750,
       "resourceId": 50567621,
       "assetId": 235973
     },
@@ -904,7 +863,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 16250,
       "resourceId": 50574555,
       "assetId": 242907
     },
@@ -986,9 +945,68 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 13750,
+      "price": 12000,
       "resourceId": 50585769,
       "assetId": 254121
+    },
+    "50611205": {
+      "name": "Mahamadou Nagida",
+      "cardName": "Nagida",
+      "originalVersionId": "3",
+      "clubId": 74,
+      "leagueId": 16,
+      "countryId": 103,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "LB",
+        "LM",
+        "RB",
+        "RM"
+      ],
+      "playStyles": [
+        12,
+        14,
+        18,
+        25
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        146,
+        147
+      ],
+      "attributes": [
+        87,
+        58,
+        71,
+        84,
+        80,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50611205,
+      "assetId": 279557
     }
   }
 }

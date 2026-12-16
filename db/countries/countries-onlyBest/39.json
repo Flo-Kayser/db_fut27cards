@@ -1055,40 +1055,6 @@
     "resourceId": 76200,
     "assetId": 76200
   },
-  "76202": {
-    "name": "Ștefan Lefter",
-    "cardName": "Lefter",
-    "originalVersionId": "0",
-    "clubId": 110751,
-    "leagueId": 330,
-    "countryId": 39,
-    "versionId": "2001",
-    "rating": 65,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 1,
-    "preferredPosition": "GK",
-    "possiblePositions": [
-      "GK"
-    ],
-    "playStyles": [],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      1
-    ],
-    "attributes": [
-      68,
-      62,
-      64,
-      66,
-      32,
-      63
-    ],
-    "hasDynamicImage": false,
-    "price": 400,
-    "resourceId": 76202,
-    "assetId": 76202
-  },
   "76763": {
     "name": "Alexandru Matei",
     "cardName": "Matei",
@@ -3608,7 +3574,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 119000,
+    "price": 113000,
     "resourceId": 166124,
     "assetId": 166124
   },
@@ -3772,7 +3738,7 @@
       59
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 350,
     "resourceId": 211061,
     "assetId": 211061
   },
@@ -4150,7 +4116,7 @@
       62
     ],
     "hasDynamicImage": false,
-    "price": 550,
+    "price": 450,
     "resourceId": 229804,
     "assetId": 229804
   },
@@ -4941,7 +4907,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 500,
+    "price": 300,
     "resourceId": 243023,
     "assetId": 243023
   },
@@ -5370,7 +5336,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 9000,
+    "price": 0,
     "resourceId": 247950,
     "assetId": 247950
   },
@@ -5532,7 +5498,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 800,
+    "price": 400,
     "resourceId": 247972,
     "assetId": 247972
   },
@@ -7951,7 +7917,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 450,
     "resourceId": 260105,
     "assetId": 260105
   },
@@ -8147,7 +8113,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 7900,
+    "price": 9100,
     "resourceId": 262465,
     "assetId": 262465
   },
@@ -10043,6 +10009,47 @@
     "resourceId": 278815,
     "assetId": 278815
   },
+  "50407850": {
+    "name": "Ștefan Lefter",
+    "cardName": "Lefter",
+    "originalVersionId": "3",
+    "clubId": 110751,
+    "leagueId": 330,
+    "countryId": 39,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      10,
+      31,
+      34,
+      35
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      85,
+      80,
+      82,
+      83,
+      50,
+      82
+    ],
+    "hasDynamicImage": true,
+    "price": 13000,
+    "resourceId": 50407850,
+    "assetId": 76202
+  },
   "50412899": {
     "name": "Ioan Vermeșan",
     "cardName": "Vermeșan",
@@ -10280,7 +10287,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 64000,
+    "price": 56500,
     "resourceId": 50579813,
     "assetId": 248165
   },
@@ -10357,7 +10364,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 650,
+    "price": 600,
     "resourceId": 50598376,
     "assetId": 266728
   },
@@ -10432,7 +10439,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 550,
+    "price": 450,
     "resourceId": 50608792,
     "assetId": 277144
   },
@@ -10523,7 +10530,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 18750,
+    "price": 18500,
     "resourceId": 67356819,
     "assetId": 247955
   }

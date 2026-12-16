@@ -541,7 +541,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 300,
       "resourceId": 212321,
       "assetId": 212321
     },
@@ -729,41 +729,6 @@
       "price": 400,
       "resourceId": 251834,
       "assetId": 251834
-    },
-    "262946": {
-      "name": "Phil Harres",
-      "cardName": "Harres",
-      "originalVersionId": "0",
-      "clubId": 576,
-      "leagueId": 20,
-      "countryId": 21,
-      "versionId": "2001",
-      "rating": 70,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42,
-        44
-      ],
-      "attributes": [
-        73,
-        71,
-        50,
-        60,
-        33,
-        73
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 262946,
-      "assetId": 262946
     },
     "263436": {
       "name": "Guillermo Balzi",
@@ -1039,6 +1004,48 @@
       "resourceId": 279022,
       "assetId": 279022
     },
+    "50594594": {
+      "name": "Phil Harres",
+      "cardName": "Harres",
+      "originalVersionId": "3",
+      "clubId": 576,
+      "leagueId": 20,
+      "countryId": 21,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        29,
+        5,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        85,
+        83,
+        65,
+        80,
+        45,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50594594,
+      "assetId": 262946
+    },
     "50597658": {
       "name": "Gyan de Regt",
       "cardName": "de Regt",
@@ -1096,7 +1103,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 27500,
+      "price": 29750,
       "resourceId": 50597658,
       "assetId": 266010
     }

@@ -16,7 +16,9 @@
       "preferredPosition": "CDM",
       "possiblePositions": [
         "CDM",
-        "CM"
+        "CM",
+        "RB",
+        "RM"
       ],
       "playStyles": [
         17,
@@ -30,6 +32,10 @@
         16
       ],
       "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
         114,
         115,
         116,
@@ -39,6 +45,11 @@
         120,
         121,
         122,
+        123,
+        124,
+        125,
+        126,
+        146,
         149
       ],
       "attributes": [
@@ -50,7 +61,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 20500,
+      "price": 22000,
       "resourceId": 50580365,
       "assetId": 248717
     },
@@ -100,7 +111,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 20750,
+      "price": 22250,
       "resourceId": 50580470,
       "assetId": 248822
     },
@@ -158,7 +169,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 19000,
+      "price": 18000,
       "resourceId": 50590935,
       "assetId": 259287
     },
@@ -263,7 +274,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 16250,
+      "price": 13250,
       "resourceId": 50608167,
       "assetId": 276519
     }

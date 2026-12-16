@@ -1,6 +1,64 @@
 {
   "clubName": "QPR",
   "players": {
+    "50570138": {
+      "name": "Ilias Chair",
+      "cardName": "Chair",
+      "originalVersionId": "3",
+      "clubId": 15,
+      "leagueId": 14,
+      "countryId": 129,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        0,
+        12,
+        13,
+        20,
+        3
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        86,
+        78,
+        82,
+        85,
+        41,
+        62
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50570138,
+      "assetId": 238490
+    },
     "50605487": {
       "name": "Pierce Charles",
       "cardName": "Charles",
@@ -37,7 +95,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 15000,
       "resourceId": 50605487,
       "assetId": 273839
     },
@@ -83,7 +141,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 14250,
       "resourceId": 50611505,
       "assetId": 279857
     }

@@ -68,7 +68,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 550,
       "resourceId": 76312,
       "assetId": 76312
     },
@@ -105,50 +105,6 @@
       "price": 200,
       "resourceId": 81438,
       "assetId": 81438
-    },
-    "227310": {
-      "name": "Ada Hegerberg",
-      "cardName": "Hegerberg",
-      "originalVersionId": "0",
-      "clubId": 116033,
-      "leagueId": 2218,
-      "countryId": 36,
-      "versionId": "2002",
-      "rating": 85,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        20,
-        22,
-        29,
-        5
-      ],
-      "playStylesPlus": [
-        4
-      ],
-      "rolesPlus": [
-        32,
-        42,
-        43
-      ],
-      "attributes": [
-        71,
-        85,
-        76,
-        82,
-        39,
-        79
-      ],
-      "hasDynamicImage": false,
-      "price": 3100,
-      "resourceId": 227310,
-      "assetId": 227310
     },
     "227316": {
       "name": "Wendie Renard",
@@ -232,7 +188,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 900,
       "resourceId": 227392,
       "assetId": 227392
     },
@@ -312,7 +268,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1000,
       "resourceId": 242896,
       "assetId": 242896
     },
@@ -349,7 +305,7 @@
         86
       ],
       "hasDynamicImage": false,
-      "price": 3100,
+      "price": 3400,
       "resourceId": 245956,
       "assetId": 245956
     },
@@ -394,7 +350,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 6100,
+      "price": 6300,
       "resourceId": 246272,
       "assetId": 246272
     },
@@ -499,7 +455,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 264899,
       "assetId": 264899
     },
@@ -585,7 +541,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1100,
       "resourceId": 265536,
       "assetId": 265536
     },
@@ -631,7 +587,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 700,
       "resourceId": 265905,
       "assetId": 265905
     },
@@ -672,7 +628,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 273946,
       "assetId": 273946
     },
@@ -706,7 +662,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 450,
       "resourceId": 277169,
       "assetId": 277169
     },
@@ -781,9 +737,59 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 500,
       "resourceId": 277175,
       "assetId": 277175
+    },
+    "50558958": {
+      "name": "Ada Hegerberg",
+      "cardName": "Hegerberg",
+      "originalVersionId": "3",
+      "clubId": 116033,
+      "leagueId": 2218,
+      "countryId": 36,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        20,
+        22,
+        29,
+        4,
+        5
+      ],
+      "playStylesPlus": [
+        6
+      ],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        80,
+        86,
+        78,
+        86,
+        40,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 50558958,
+      "assetId": 227310
     },
     "50577527": {
       "name": "Caroline Weir",
@@ -793,7 +799,7 @@
       "leagueId": 2218,
       "countryId": 42,
       "versionId": "33",
-      "rating": 87,
+      "rating": 88,
       "preferredFoot": "Left",
       "weakFoot": 4,
       "skillMoves": 4,
@@ -841,12 +847,12 @@
         149
       ],
       "attributes": [
-        83,
-        85,
-        87,
+        84,
+        86,
         88,
-        71,
-        74
+        89,
+        72,
+        75
       ],
       "hasDynamicImage": true,
       "price": 0,
@@ -867,6 +873,8 @@
       "skillMoves": 4,
       "preferredPosition": "LB",
       "possiblePositions": [
+        "CDM",
+        "CM",
         "LB",
         "LM",
         "LW"
@@ -887,6 +895,15 @@
         108,
         109,
         110,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
         127,
         128,
         129,
@@ -894,7 +911,8 @@
         138,
         139,
         140,
-        147
+        147,
+        149
       ],
       "attributes": [
         91,
@@ -972,7 +990,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 681000,
+      "price": 659000,
       "resourceId": 50601052,
       "assetId": 269404
     },
@@ -1139,7 +1157,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 569000,
+      "price": 635000,
       "resourceId": 50609867,
       "assetId": 278219
     },
@@ -1193,7 +1211,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 18250,
+      "price": 16750,
       "resourceId": 67370604,
       "assetId": 261740
     },
@@ -1253,7 +1271,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 701000,
+      "price": 741000,
       "resourceId": 67374762,
       "assetId": 265898
     }

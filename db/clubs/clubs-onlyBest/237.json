@@ -34,7 +34,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 70007,
       "assetId": 70007
     },
@@ -103,7 +103,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 71781,
       "assetId": 71781
     },
@@ -146,7 +146,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 850,
       "resourceId": 72754,
       "assetId": 72754
     },
@@ -182,7 +182,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 9700,
+      "price": 750,
       "resourceId": 73379,
       "assetId": 73379
     },
@@ -221,7 +221,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 75150,
       "assetId": 75150
     },
@@ -257,7 +257,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 76123,
       "assetId": 76123
     },
@@ -293,7 +293,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 82746,
       "assetId": 82746
     },
@@ -330,7 +330,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 800,
       "resourceId": 85333,
       "assetId": 85333
     },
@@ -366,7 +366,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 210385,
       "assetId": 210385
     },
@@ -412,7 +412,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1300,
       "resourceId": 227890,
       "assetId": 227890
     },
@@ -451,7 +451,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 750,
       "resourceId": 245158,
       "assetId": 245158
     },
@@ -492,7 +492,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 252144,
       "assetId": 252144
     },
@@ -574,7 +574,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 2000,
       "resourceId": 255634,
       "assetId": 255634
     },
@@ -701,7 +701,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 266097,
       "assetId": 266097
     },
@@ -810,7 +810,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 950,
       "resourceId": 276471,
       "assetId": 276471
     },
@@ -848,7 +848,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 750,
       "resourceId": 277971,
       "assetId": 277971
     },
@@ -885,7 +885,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 250,
       "resourceId": 50411080,
       "assetId": 79432
     },
@@ -954,7 +954,7 @@
       "leagueId": 308,
       "countryId": 60,
       "versionId": "150",
-      "rating": 84,
+      "rating": 85,
       "preferredFoot": "Right",
       "weakFoot": 4,
       "skillMoves": 3,
@@ -989,12 +989,12 @@
         137
       ],
       "attributes": [
-        84,
         85,
-        82,
-        84,
-        68,
-        78
+        86,
+        83,
+        85,
+        69,
+        79
       ],
       "hasDynamicImage": true,
       "price": 0,
@@ -1053,7 +1053,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 15250,
       "resourceId": 50586465,
       "assetId": 254817
     },
@@ -1118,6 +1118,61 @@
       "price": 0,
       "resourceId": 50597893,
       "assetId": 266245
+    },
+    "67360241": {
+      "name": "Rodrigo Zalazar",
+      "cardName": "Zalazar",
+      "originalVersionId": "3",
+      "clubId": 237,
+      "leagueId": 308,
+      "countryId": 60,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        12,
+        2,
+        20,
+        7,
+        8,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "attributes": [
+        85,
+        86,
+        83,
+        85,
+        69,
+        79
+      ],
+      "hasDynamicImage": true,
+      "price": 13500,
+      "resourceId": 67360241,
+      "assetId": 251377
     }
   }
 }

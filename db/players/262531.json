@@ -40,7 +40,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 217000,
+    "price": 223000,
     "resourceId": 262531,
     "assetId": 262531,
     "originalVersionId": 0
@@ -110,8 +110,10 @@
     "skillMoves": 4,
     "preferredPosition": "LW",
     "possiblePositions": [
+      "CAM",
       "LM",
       "LW",
+      "RW",
       "ST"
     ],
     "playStyles": [
@@ -130,6 +132,13 @@
       128,
       129,
       130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
       138,
       139,
       140,
@@ -147,10 +156,63 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 2479000,
+    "price": 2729000,
     "resourceId": 67371395,
     "assetId": 262531,
     "originalVersionId": 33
+  },
+  "100925827": {
+    "clubId": 116325,
+    "leagueId": 2222,
+    "countryId": 45,
+    "versionId": "3",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      11,
+      2,
+      20,
+      21,
+      7,
+      8
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      90,
+      86,
+      89,
+      46,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 2395000,
+    "resourceId": 100925827,
+    "assetId": 262531,
+    "originalVersionId": 3
   },
   "cardName": "Claudia Pina",
   "name": "Claudia Pina"

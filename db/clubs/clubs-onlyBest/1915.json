@@ -519,45 +519,6 @@
       "resourceId": 265747,
       "assetId": 265747
     },
-    "271932": {
-      "name": "Thom van Bergen",
-      "cardName": "van Bergen",
-      "originalVersionId": "0",
-      "clubId": 1915,
-      "leagueId": 10,
-      "countryId": 34,
-      "versionId": "2001",
-      "rating": 68,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        26
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        32,
-        42,
-        44
-      ],
-      "attributes": [
-        77,
-        63,
-        56,
-        70,
-        46,
-        74
-      ],
-      "hasDynamicImage": false,
-      "price": 400,
-      "resourceId": 271932,
-      "assetId": 271932
-    },
     "273008": {
       "name": "Jorg Schreuders",
       "cardName": "Schreuders",
@@ -872,6 +833,59 @@
       "price": 17750,
       "resourceId": 50589605,
       "assetId": 257957
+    },
+    "50603580": {
+      "name": "Thom van Bergen",
+      "cardName": "van Bergen",
+      "originalVersionId": "3",
+      "clubId": 1915,
+      "leagueId": 10,
+      "countryId": 34,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        25,
+        26,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        80,
+        75,
+        84,
+        60,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 12500,
+      "resourceId": 50603580,
+      "assetId": 271932
     }
   }
 }

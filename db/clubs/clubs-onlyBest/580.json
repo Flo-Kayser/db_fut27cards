@@ -1,43 +1,6 @@
 {
   "clubName": "SV Elversberg",
   "players": {
-    "70037": {
-      "name": "Francis Onyeka",
-      "cardName": "Onyeka",
-      "originalVersionId": "0",
-      "clubId": 580,
-      "leagueId": 19,
-      "countryId": 21,
-      "versionId": "2001",
-      "rating": 70,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CAM",
-      "possiblePositions": [
-        "CAM",
-        "CM",
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        31,
-        43
-      ],
-      "attributes": [
-        67,
-        69,
-        64,
-        72,
-        48,
-        58
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 70037,
-      "assetId": 70037
-    },
     "73002": {
       "name": "Frederik Schmahl",
       "cardName": "Schmahl",
@@ -71,7 +34,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 73002,
       "assetId": 73002
     },
@@ -149,7 +112,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 500,
       "resourceId": 73135,
       "assetId": 73135
     },
@@ -183,7 +146,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 350,
       "resourceId": 76133,
       "assetId": 76133
     },
@@ -402,7 +365,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 234860,
       "assetId": 234860
     },
@@ -510,7 +473,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 244233,
       "assetId": 244233
     },
@@ -627,7 +590,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 251320,
       "assetId": 251320
     },
@@ -705,7 +668,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 400,
       "resourceId": 261745,
       "assetId": 261745
     },
@@ -901,7 +864,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 270554,
       "assetId": 270554
     },
@@ -982,7 +945,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 450,
       "resourceId": 276660,
       "assetId": 276660
     },
@@ -1019,6 +982,59 @@
       "price": 200,
       "resourceId": 279212,
       "assetId": 279212
+    },
+    "50401685": {
+      "name": "Francis Onyeka",
+      "cardName": "Onyeka",
+      "originalVersionId": "3",
+      "clubId": 580,
+      "leagueId": 19,
+      "countryId": 21,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CM",
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        20,
+        7,
+        8
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        81,
+        82,
+        80,
+        85,
+        60,
+        74
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50401685,
+      "assetId": 70037
     },
     "50566508": {
       "name": "Amara Condé",

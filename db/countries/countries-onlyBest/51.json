@@ -250,7 +250,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 9000,
+    "price": 0,
     "resourceId": 73558,
     "assetId": 73558
   },
@@ -547,7 +547,7 @@
       58
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 350,
     "resourceId": 79107,
     "assetId": 79107
   },
@@ -939,7 +939,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 850,
+    "price": 500,
     "resourceId": 81319,
     "assetId": 81319
   },
@@ -2170,7 +2170,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 800,
+    "price": 700,
     "resourceId": 224836,
     "assetId": 224836
   },
@@ -2326,7 +2326,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 3200,
+    "price": 3100,
     "resourceId": 230872,
     "assetId": 230872
   },
@@ -2762,7 +2762,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 1600,
+    "price": 1300,
     "resourceId": 251105,
     "assetId": 251105
   },
@@ -2840,7 +2840,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 800,
+    "price": 700,
     "resourceId": 254840,
     "assetId": 254840
   },
@@ -2874,7 +2874,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 350,
     "resourceId": 255827,
     "assetId": 255827
   },
@@ -3242,7 +3242,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 650,
     "resourceId": 269626,
     "assetId": 269626
   },
@@ -3362,7 +3362,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 750,
     "resourceId": 272204,
     "assetId": 272204
   },
@@ -3693,7 +3693,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 500,
+    "price": 400,
     "resourceId": 277022,
     "assetId": 277022
   },
@@ -3876,7 +3876,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 3000,
+    "price": 2700,
     "resourceId": 278318,
     "assetId": 278318
   },
@@ -3947,7 +3947,7 @@
       46
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 200,
     "resourceId": 50410948,
     "assetId": 79300
   },
@@ -4094,7 +4094,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 15500,
     "resourceId": 50555496,
     "assetId": 223848
   },
@@ -4136,7 +4136,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 15250,
     "resourceId": 50578078,
     "assetId": 246430
   },
@@ -4287,7 +4287,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 17750,
+    "price": 17250,
     "resourceId": 50600919,
     "assetId": 269271
   },
@@ -4324,44 +4324,9 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 400,
     "resourceId": 50601120,
     "assetId": 269472
-  },
-  "50607626": {
-    "name": "Petar Ratkov",
-    "cardName": "Ratkov",
-    "originalVersionId": "0",
-    "clubId": 1853,
-    "leagueId": 53,
-    "countryId": 51,
-    "versionId": "2001",
-    "rating": 68,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 2,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      42,
-      44
-    ],
-    "attributes": [
-      63,
-      69,
-      52,
-      67,
-      31,
-      67
-    ],
-    "hasDynamicImage": false,
-    "price": 300,
-    "resourceId": 50607626,
-    "assetId": 275978
   },
   "50607815": {
     "name": "Marko Ivezić",
@@ -4399,6 +4364,48 @@
     "price": 350,
     "resourceId": 50607815,
     "assetId": 276167
+  },
+  "67384842": {
+    "name": "Petar Ratkov",
+    "cardName": "Ratkov",
+    "originalVersionId": "3",
+    "clubId": 1853,
+    "leagueId": 53,
+    "countryId": 51,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      1,
+      25,
+      4,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      81,
+      84,
+      70,
+      84,
+      45,
+      82
+    ],
+    "hasDynamicImage": true,
+    "price": 13000,
+    "resourceId": 67384842,
+    "assetId": 275978
   },
   "84026681": {
     "name": "Nemanja Vidić",
@@ -4441,7 +4448,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 176000,
+    "price": 171000,
     "resourceId": 84026681,
     "assetId": 140601
   }

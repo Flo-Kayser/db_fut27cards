@@ -1,6 +1,48 @@
 {
   "clubName": "CF Cruz Azul",
   "players": {
+    "50583259": {
+      "name": "Gabriel Fernández",
+      "cardName": "Fernández",
+      "originalVersionId": "3",
+      "clubId": 1878,
+      "leagueId": 341,
+      "countryId": 60,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        11,
+        2,
+        25,
+        29
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        82,
+        72,
+        75,
+        58,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50583259,
+      "assetId": 251611
+    },
     "50589432": {
       "name": "Erik Lira",
       "cardName": "Lira",
@@ -111,7 +153,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 39250,
+      "price": 34000,
       "resourceId": 67354218,
       "assetId": 245354
     }
