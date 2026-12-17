@@ -50,11 +50,67 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 1970000,
+    "price": 1867000,
     "resourceId": 50583502,
     "assetId": 251854,
     "cardName": "Pedri",
     "name": "Pedri"
+  },
+  {
+    "clubId": 116325,
+    "leagueId": 2222,
+    "countryId": 45,
+    "versionId": 31,
+    "rating": 91,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      13,
+      20,
+      22,
+      9
+    ],
+    "playStylesPlus": [
+      8
+    ],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      149
+    ],
+    "attributes": [
+      84,
+      86,
+      88,
+      92,
+      81,
+      73
+    ],
+    "hasDynamicImage": true,
+    "price": 397000,
+    "resourceId": 50573315,
+    "assetId": 241667,
+    "cardName": "Aitana Bonmatí",
+    "name": "Aitana Bonmatí"
   },
   {
     "clubId": 73,
@@ -109,7 +165,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 2839000,
+    "price": 2803000,
     "resourceId": 50563091,
     "assetId": 231443,
     "cardName": "Dembélé",
@@ -180,67 +236,69 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 1200000,
+    "price": 1181000,
     "resourceId": 117692883,
     "assetId": 252371,
     "cardName": "Bellingham",
     "name": "Jude Bellingham"
   },
   {
-    "clubId": 116325,
-    "leagueId": 2222,
-    "countryId": 45,
+    "clubId": 116033,
+    "leagueId": 2218,
+    "countryId": 125,
     "versionId": 31,
     "rating": 90,
-    "preferredFoot": "Right",
-    "weakFoot": 5,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
     "skillMoves": 4,
-    "preferredPosition": "CM",
+    "preferredPosition": "LW",
     "possiblePositions": [
       "CAM",
-      "CDM",
-      "CM"
+      "LM",
+      "LW",
+      "ST"
     ],
     "playStyles": [
-      11,
-      13,
+      0,
       20,
-      22,
-      9
+      21,
+      25,
+      6
     ],
     "playStylesPlus": [
-      8
+      7
     ],
     "rolesPlus": [
-      114,
-      115,
-      116,
-      117,
-      118,
-      119,
-      120,
-      121,
-      122,
+      127,
+      128,
+      129,
+      130,
       131,
       132,
       133,
       134,
-      149
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
     ],
     "attributes": [
-      83,
-      85,
-      87,
-      91,
-      80,
-      72
+      97,
+      86,
+      81,
+      89,
+      38,
+      85
     ],
     "hasDynamicImage": true,
-    "price": 359000,
-    "resourceId": 50573315,
-    "assetId": 241667,
-    "cardName": "Aitana Bonmatí",
-    "name": "Aitana Bonmatí"
+    "price": 636000,
+    "resourceId": 50609867,
+    "assetId": 278219,
+    "cardName": "Chawinga",
+    "name": "Tabitha Chawinga"
   },
   {
     "clubId": 21,
@@ -290,69 +348,11 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 308000,
+    "price": 319000,
     "resourceId": 134458812,
     "assetId": 241084,
     "cardName": "Díaz",
     "name": "Luis Díaz"
-  },
-  {
-    "clubId": 116033,
-    "leagueId": 2218,
-    "countryId": 125,
-    "versionId": 31,
-    "rating": 89,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "LW",
-    "possiblePositions": [
-      "CAM",
-      "LM",
-      "LW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      20,
-      21,
-      25,
-      6
-    ],
-    "playStylesPlus": [
-      7
-    ],
-    "rolesPlus": [
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133,
-      134,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      96,
-      85,
-      80,
-      88,
-      37,
-      84
-    ],
-    "hasDynamicImage": true,
-    "price": 635000,
-    "resourceId": 50609867,
-    "assetId": 278219,
-    "cardName": "Chawinga",
-    "name": "Tabitha Chawinga"
   },
   {
     "clubId": 116017,
@@ -405,7 +405,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 42750,
+    "price": 35000,
     "resourceId": 50577478,
     "assetId": 245830,
     "cardName": "Hasegawa",
@@ -450,11 +450,68 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 93000,
+    "price": 92500,
     "resourceId": 67346247,
     "assetId": 237383,
     "cardName": "Bastoni",
     "name": "Alessandro Bastoni"
+  },
+  {
+    "clubId": 116010,
+    "leagueId": 2216,
+    "countryId": 95,
+    "versionId": 31,
+    "rating": 88,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "LM",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      20,
+      22,
+      24,
+      6,
+      9
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      96,
+      84,
+      83,
+      87,
+      50,
+      71
+    ],
+    "hasDynamicImage": true,
+    "price": 42250,
+    "resourceId": 50605114,
+    "assetId": 273466,
+    "cardName": "Thompson",
+    "name": "Alyssa Thompson"
   },
   {
     "clubId": 9,
@@ -500,7 +557,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 97500,
+    "price": 96500,
     "resourceId": 50577752,
     "assetId": 246104,
     "cardName": "Gravenberch",
@@ -566,13 +623,13 @@
     "attributes": [
       90,
       78,
-      88,
       89,
+      90,
       81,
       74
     ],
     "hasDynamicImage": true,
-    "price": 123000,
+    "price": 129000,
     "resourceId": 50565310,
     "assetId": 233662,
     "cardName": "Karchaoui",
@@ -628,7 +685,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 239000,
+    "price": 237000,
     "resourceId": 50557809,
     "assetId": 226161,
     "cardName": "Marcos Llorente",
@@ -685,67 +742,11 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 69500,
+    "price": 63000,
     "resourceId": 67350585,
     "assetId": 241721,
     "cardName": "Rafael Leão",
     "name": "Rafael Leão"
-  },
-  {
-    "clubId": 116010,
-    "leagueId": 2216,
-    "countryId": 95,
-    "versionId": 31,
-    "rating": 87,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 4,
-    "preferredPosition": "LM",
-    "possiblePositions": [
-      "LM",
-      "LW",
-      "RM",
-      "RW"
-    ],
-    "playStyles": [
-      20,
-      22,
-      24,
-      6
-    ],
-    "playStylesPlus": [
-      25
-    ],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      129,
-      130,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140
-    ],
-    "attributes": [
-      95,
-      83,
-      81,
-      85,
-      49,
-      70
-    ],
-    "hasDynamicImage": true,
-    "price": 41250,
-    "resourceId": 50605114,
-    "assetId": 273466,
-    "cardName": "Thompson",
-    "name": "Alyssa Thompson"
   },
   {
     "clubId": 45,
@@ -798,7 +799,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 49500,
+    "price": 40250,
     "resourceId": 50592698,
     "assetId": 261050,
     "cardName": "Francisco Conceição",
@@ -855,7 +856,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 103000,
+    "price": 102000,
     "resourceId": 50578068,
     "assetId": 246420,
     "cardName": "Doku",
@@ -898,7 +899,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 23000,
+    "price": 20000,
     "resourceId": 50524153,
     "assetId": 192505,
     "cardName": "Lukaku",
@@ -956,13 +957,13 @@
     "attributes": [
       91,
       84,
-      85,
-      87,
+      86,
+      88,
       75,
       82
     ],
     "hasDynamicImage": true,
-    "price": 27500,
+    "price": 27750,
     "resourceId": 50596584,
     "assetId": 264936,
     "cardName": "Reuteler",
@@ -1032,7 +1033,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 13250,
     "resourceId": 50593491,
     "assetId": 261843,
     "cardName": "Andreia Jacinto",
@@ -1072,7 +1073,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 76000,
+    "price": 77000,
     "resourceId": 50586451,
     "assetId": 254803,
     "cardName": "Lammens",
@@ -1126,7 +1127,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 36500,
+    "price": 28750,
     "resourceId": 50583127,
     "assetId": 251479,
     "cardName": "De Cuyper",
@@ -1168,7 +1169,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 93000,
+    "price": 95500,
     "resourceId": 50564404,
     "assetId": 232756,
     "cardName": "Tomori",
@@ -1216,7 +1217,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 13000,
     "resourceId": 50558884,
     "assetId": 227236,
     "cardName": "Zambo Anguissa",
@@ -1260,7 +1261,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14000,
     "resourceId": 50539510,
     "assetId": 207862,
     "cardName": "Ginter",
@@ -1388,7 +1389,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 13250,
     "resourceId": 50607066,
     "assetId": 275418,
     "cardName": "Taha",
@@ -1437,7 +1438,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 14000,
     "resourceId": 50606786,
     "assetId": 275138,
     "cardName": "Camara",
@@ -1494,7 +1495,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 20500,
+    "price": 19250,
     "resourceId": 50597343,
     "assetId": 265695,
     "cardName": "Soulé",
@@ -1541,7 +1542,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 18000,
+    "price": 18250,
     "resourceId": 50592052,
     "assetId": 260404,
     "cardName": "Romero",
@@ -1589,7 +1590,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 13250,
     "resourceId": 50590377,
     "assetId": 258729,
     "cardName": "Gabri Veiga",
@@ -1636,7 +1637,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 30250,
+    "price": 33000,
     "resourceId": 50573144,
     "assetId": 241496,
     "cardName": "Weah",
