@@ -143,6 +143,19 @@
         "tertiaryColor": "#8e7846"
       }
     },
+    "35": {
+      "count": 9,
+      "file": "db/versions/35.json",
+      "details": {
+        "name": "Winter Wildcards ICON",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:15:02.053Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_35_0.png",
+        "primaryColor": "#54462b",
+        "secondaryColor": "#dbdbdb",
+        "tertiaryColor": "#94792e"
+      }
+    },
     "42": {
       "count": 3,
       "file": "db/versions/42.json",
@@ -209,7 +222,7 @@
       }
     },
     "54": {
-      "count": 12,
+      "count": 11,
       "file": "db/versions/54.json",
       "details": {
         "name": "Festive Showdown",
@@ -219,6 +232,19 @@
         "primaryColor": "#d3f7ff",
         "secondaryColor": "#860f19",
         "tertiaryColor": "#d3f7ff"
+      }
+    },
+    "55": {
+      "count": 1,
+      "file": "db/versions/55.json",
+      "details": {
+        "name": "Festive Showdown Upgrade",
+        "hasStrip": true,
+        "createdAt": "2026-12-09T17:45:01.847Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_55_0.png",
+        "primaryColor": "#a2fe9d",
+        "secondaryColor": "#313634",
+        "tertiaryColor": "#a2fe9d"
       }
     },
     "57": {
@@ -271,6 +297,19 @@
         "primaryColor": "#fefefe",
         "secondaryColor": "#352c25",
         "tertiaryColor": "#fefefe"
+      }
+    },
+    "70": {
+      "count": 5,
+      "file": "db/versions/70.json",
+      "details": {
+        "name": "Winter Wildcards Hero",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:30:01.775Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_70_0.png",
+        "primaryColor": "#ffdf92",
+        "secondaryColor": "#014332",
+        "tertiaryColor": "#24b9ee"
       }
     },
     "71": {
@@ -388,6 +427,19 @@
         "primaryColor": "#ffffff",
         "secondaryColor": "#171d88",
         "tertiaryColor": "#00e8da"
+      }
+    },
+    "117": {
+      "count": 16,
+      "file": "db/versions/117.json",
+      "details": {
+        "name": "Winter Wildcards",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:15:02.053Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_117_0.png",
+        "primaryColor": "#ffdf92",
+        "secondaryColor": "#014332",
+        "tertiaryColor": "#24b9ee"
       }
     },
     "134": {
@@ -548,8 +600,8 @@
     }
   },
   "meta": {
-    "totalVersions": 42,
-    "totalVersionsWithoutBase": 39,
-    "updatedAt": "2026-12-17T21:58:38.137Z"
+    "totalVersions": 46,
+    "totalVersionsWithoutBase": 43,
+    "updatedAt": "2026-12-18T21:52:12.213Z"
   }
 }

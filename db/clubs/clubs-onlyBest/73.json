@@ -74,7 +74,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 300,
       "resourceId": 85652,
       "assetId": 85652
     },
@@ -113,7 +113,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 200458,
       "assetId": 200458
     },
@@ -200,7 +200,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 25750,
+      "price": 10000,
       "resourceId": 235212,
       "assetId": 235212
     },
@@ -249,7 +249,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 17000,
+      "price": 12500,
       "resourceId": 247635,
       "assetId": 247635
     },
@@ -288,47 +288,6 @@
       "price": 700,
       "resourceId": 251752,
       "assetId": 251752
-    },
-    "256196": {
-      "name": "Willian Pacho",
-      "cardName": "Pacho",
-      "originalVersionId": "0",
-      "clubId": 73,
-      "leagueId": 16,
-      "countryId": 57,
-      "versionId": "2002",
-      "rating": 89,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "CB",
-      "possiblePositions": [
-        "CB"
-      ],
-      "playStyles": [
-        14,
-        15,
-        28
-      ],
-      "playStylesPlus": [
-        17
-      ],
-      "rolesPlus": [
-        11,
-        112
-      ],
-      "attributes": [
-        80,
-        34,
-        63,
-        65,
-        90,
-        86
-      ],
-      "hasDynamicImage": false,
-      "price": 19000,
-      "resourceId": 256196,
-      "assetId": 256196
     },
     "258781": {
       "name": "Illia Zabarnyi",
@@ -411,7 +370,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 10750,
+      "price": 5900,
       "resourceId": 272834,
       "assetId": 272834
     },
@@ -453,7 +412,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 650,
       "resourceId": 279709,
       "assetId": 279709
     },
@@ -509,7 +468,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 0,
+      "price": 20000,
       "resourceId": 50410197,
       "assetId": 78549
     },
@@ -562,7 +521,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 15750,
+      "price": 11750,
       "resourceId": 50412322,
       "assetId": 80674
     },
@@ -601,7 +560,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 9000,
       "resourceId": 50418505,
       "assetId": 86857
     },
@@ -644,7 +603,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 14500,
       "resourceId": 50539513,
       "assetId": 207865
     },
@@ -698,7 +657,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 270000,
+      "price": 166000,
       "resourceId": 50557919,
       "assetId": 226271
     },
@@ -758,7 +717,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 2803000,
+      "price": 2857000,
       "resourceId": 50563091,
       "assetId": 231443
     },
@@ -872,7 +831,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 540000,
+      "price": 471000,
       "resourceId": 50579283,
       "assetId": 247635
     },
@@ -936,9 +895,60 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 751000,
+      "price": 898000,
       "resourceId": 50586901,
       "assetId": 255253
+    },
+    "50587844": {
+      "name": "Willian Pacho",
+      "cardName": "Pacho",
+      "originalVersionId": "117",
+      "clubId": 73,
+      "leagueId": 16,
+      "countryId": 57,
+      "versionId": "117",
+      "rating": 90,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 2,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB",
+        "LB"
+      ],
+      "playStyles": [
+        14,
+        15,
+        17,
+        18,
+        28
+      ],
+      "playStylesPlus": [
+        16
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        147,
+        148
+      ],
+      "attributes": [
+        85,
+        38,
+        66,
+        70,
+        91,
+        90
+      ],
+      "hasDynamicImage": true,
+      "price": 449000,
+      "resourceId": 50587844,
+      "assetId": 256196
     },
     "50590026": {
       "name": "Mika Godts",
@@ -984,7 +994,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 70500,
+      "price": 58000,
       "resourceId": 50590026,
       "assetId": 258378
     },
@@ -1118,7 +1128,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 244000,
+      "price": 213000,
       "resourceId": 50602321,
       "assetId": 270673
     },
@@ -1181,7 +1191,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 1045000,
+      "price": 966000,
       "resourceId": 50603069,
       "assetId": 271421
     },
@@ -1221,7 +1231,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 17750,
+      "price": 16750,
       "resourceId": 67349089,
       "assetId": 240225
     },
@@ -1273,7 +1283,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 745000,
+      "price": 880000,
       "resourceId": 84138225,
       "assetId": 252145
     }

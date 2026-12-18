@@ -54,7 +54,7 @@
         63
       ],
       "hasDynamicImage": true,
-      "price": 298000,
+      "price": 255000,
       "resourceId": 50412024,
       "assetId": 80376
     },
@@ -101,7 +101,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 249000,
+      "price": 146000,
       "resourceId": 50535024,
       "assetId": 203376
     },
@@ -222,7 +222,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 315000,
+      "price": 267000,
       "resourceId": 50568420,
       "assetId": 236772
     },
@@ -272,7 +272,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 65000,
+      "price": 47000,
       "resourceId": 50571485,
       "assetId": 239837
     },
@@ -323,7 +323,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 96500,
+      "price": 46000,
       "resourceId": 50577752,
       "assetId": 246104
     },
@@ -420,7 +420,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 28500,
+      "price": 22500,
       "resourceId": 50592556,
       "assetId": 260908
     },
@@ -474,65 +474,9 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 296000,
+      "price": 170000,
       "resourceId": 50610776,
       "assetId": 279128
-    },
-    "67373516": {
-      "name": "Bradley Barcola",
-      "cardName": "Barcola",
-      "originalVersionId": "8",
-      "clubId": 9,
-      "leagueId": 13,
-      "countryId": 18,
-      "versionId": "8",
-      "rating": 86,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LW",
-      "possiblePositions": [
-        "LM",
-        "LW",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        0,
-        21,
-        22,
-        6,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        130,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        93,
-        80,
-        79,
-        85,
-        41,
-        68
-      ],
-      "hasDynamicImage": true,
-      "price": 280000,
-      "resourceId": 67373516,
-      "assetId": 264652
     },
     "84119811": {
       "name": "Alexander Isak",
@@ -574,9 +518,77 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 212000,
+      "price": 136000,
       "resourceId": 84119811,
       "assetId": 233731
+    },
+    "100927948": {
+      "name": "Bradley Barcola",
+      "cardName": "Barcola",
+      "originalVersionId": "117",
+      "clubId": 9,
+      "leagueId": 13,
+      "countryId": 18,
+      "versionId": "117",
+      "rating": 90,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        21,
+        22,
+        25,
+        6,
+        7
+      ],
+      "playStylesPlus": [
+        0
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        94,
+        85,
+        82,
+        90,
+        42,
+        70
+      ],
+      "hasDynamicImage": true,
+      "price": 368000,
+      "resourceId": 100927948,
+      "assetId": 264652
     },
     "117697142": {
       "name": "Florian Wirtz",
@@ -634,7 +646,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 67700,
+      "sbcPrice": 32050,
       "price": 0,
       "resourceId": 117697142,
       "assetId": 256630

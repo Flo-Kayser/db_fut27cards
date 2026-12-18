@@ -1,51 +1,4 @@
 {
-  "167425": {
-    "name": "Abedi Pelé",
-    "cardName": "Abedi Pelé",
-    "originalVersionId": "72",
-    "clubId": 114605,
-    "leagueId": 16,
-    "countryId": 117,
-    "versionId": "72",
-    "rating": 89,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "LM",
-      "LW"
-    ],
-    "playStyles": [
-      12,
-      13,
-      25,
-      5,
-      8
-    ],
-    "playStylesPlus": [
-      21
-    ],
-    "rolesPlus": [
-      32,
-      40,
-      129,
-      131
-    ],
-    "attributes": [
-      91,
-      83,
-      87,
-      91,
-      48,
-      66
-    ],
-    "hasDynamicImage": false,
-    "price": 126000,
-    "resourceId": 167425,
-    "assetId": 167425
-  },
   "50409143": {
     "name": "Manu Duah",
     "cardName": "Duah",
@@ -140,7 +93,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 17000,
+    "price": 16250,
     "resourceId": 50544661,
     "assetId": 213013
   },
@@ -196,7 +149,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 12750,
     "resourceId": 50572884,
     "assetId": 241236
   },
@@ -248,8 +201,68 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 149000,
+    "price": 98000,
     "resourceId": 83931754,
     "assetId": 45674
+  },
+  "84053505": {
+    "name": "Abedi Pelé",
+    "cardName": "Abedi Pelé",
+    "originalVersionId": "70",
+    "clubId": 114605,
+    "leagueId": 16,
+    "countryId": 117,
+    "versionId": "70",
+    "rating": 91,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      12,
+      13,
+      21,
+      25,
+      5,
+      8
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      87,
+      88,
+      92,
+      50,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 350000,
+    "resourceId": 84053505,
+    "assetId": 167425
   }
 }

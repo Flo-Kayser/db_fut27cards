@@ -79,7 +79,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 700,
       "resourceId": 74463,
       "assetId": 74463
     },
@@ -123,7 +123,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1200,
       "resourceId": 88043,
       "assetId": 88043
     },
@@ -197,52 +197,9 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 650,
       "resourceId": 213661,
       "assetId": 213661
-    },
-    "231866": {
-      "name": "Rodri",
-      "cardName": "Rodri",
-      "originalVersionId": "0",
-      "clubId": 241,
-      "leagueId": 53,
-      "countryId": 45,
-      "versionId": "2002",
-      "rating": 90,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CDM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        19,
-        2,
-        24,
-        28
-      ],
-      "playStylesPlus": [
-        11
-      ],
-      "rolesPlus": [
-        116,
-        120
-      ],
-      "attributes": [
-        62,
-        78,
-        86,
-        81,
-        85,
-        81
-      ],
-      "hasDynamicImage": false,
-      "price": 24250,
-      "resourceId": 231866,
-      "assetId": 231866
     },
     "241486": {
       "name": "Jules Koundé",
@@ -282,7 +239,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 2500,
+      "price": 1200,
       "resourceId": 241486,
       "assetId": 241486
     },
@@ -330,7 +287,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 244260,
       "assetId": 244260
     },
@@ -377,7 +334,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 2300,
+      "price": 1600,
       "resourceId": 245037,
       "assetId": 245037
     },
@@ -416,7 +373,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 4700,
+      "price": 1500,
       "resourceId": 259532,
       "assetId": 259532
     },
@@ -457,7 +414,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 263578,
       "assetId": 263578
     },
@@ -544,7 +501,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 265600,
       "assetId": 265600
     },
@@ -584,7 +541,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 4400,
+      "price": 2000,
       "resourceId": 278046,
       "assetId": 278046
     },
@@ -686,7 +643,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 19000,
+      "price": 14000,
       "resourceId": 50417754,
       "assetId": 86106
     },
@@ -745,7 +702,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 32750,
+      "price": 30000,
       "resourceId": 50542162,
       "assetId": 210514
     },
@@ -813,7 +770,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 393000,
+      "price": 400000,
       "resourceId": 50560350,
       "assetId": 228702
     },
@@ -891,7 +848,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 50573319,
       "assetId": 241671
     },
@@ -1015,7 +972,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 1867000,
+      "price": 1821000,
       "resourceId": 50583502,
       "assetId": 251854
     },
@@ -1069,9 +1026,63 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 16750,
+      "price": 12750,
       "resourceId": 50608827,
       "assetId": 277179
+    },
+    "67340730": {
+      "name": "Rodri",
+      "cardName": "Rodri",
+      "originalVersionId": "117",
+      "clubId": 241,
+      "leagueId": 53,
+      "countryId": 45,
+      "versionId": "117",
+      "rating": 92,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        11,
+        16,
+        19,
+        2,
+        24,
+        28,
+        9
+      ],
+      "playStylesPlus": [
+        17
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        83,
+        83,
+        91,
+        85,
+        88,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 1080000,
+      "resourceId": 67340730,
+      "assetId": 231866
     },
     "67360716": {
       "name": "Karim Adeyemi",
@@ -1136,7 +1147,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 44000,
+      "price": 23000,
       "resourceId": 67360716,
       "assetId": 251852
     },
@@ -1187,7 +1198,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 158000,
+      "price": 140000,
       "resourceId": 84129044,
       "assetId": 242964
     },
@@ -1245,7 +1256,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 339000,
+      "price": 317000,
       "resourceId": 84137934,
       "assetId": 251854
     },
@@ -1314,7 +1325,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 3698000,
+      "price": 3479000,
       "resourceId": 100896715,
       "assetId": 233419
     },
@@ -1379,7 +1390,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 2708000,
+      "price": 2517000,
       "resourceId": 117718155,
       "assetId": 277643
     },
@@ -1448,7 +1459,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 989000,
+      "price": 994000,
       "resourceId": 134451147,
       "assetId": 233419
     }

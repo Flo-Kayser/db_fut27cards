@@ -106,7 +106,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 400,
       "resourceId": 80053,
       "assetId": 80053
     },
@@ -181,7 +181,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 2100,
+      "price": 1100,
       "resourceId": 227110,
       "assetId": 227110
     },
@@ -220,7 +220,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 800,
       "resourceId": 227119,
       "assetId": 227119
     },
@@ -262,7 +262,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 700,
       "resourceId": 233364,
       "assetId": 233364
     },
@@ -303,7 +303,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 239761,
       "assetId": 239761
     },
@@ -344,7 +344,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 750,
       "resourceId": 245872,
       "assetId": 245872
     },
@@ -383,7 +383,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 1400,
       "resourceId": 246426,
       "assetId": 246426
     },
@@ -423,54 +423,9 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 2400,
+      "price": 1000,
       "resourceId": 248343,
       "assetId": 248343
-    },
-    "253436": {
-      "name": "Ona Batlle",
-      "cardName": "Ona Batlle",
-      "originalVersionId": "0",
-      "clubId": 116009,
-      "leagueId": 2216,
-      "countryId": 45,
-      "versionId": "2002",
-      "rating": 87,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "RB",
-      "possiblePositions": [
-        "LB",
-        "LM",
-        "RB",
-        "RM"
-      ],
-      "playStyles": [
-        12,
-        14,
-        21,
-        26
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        23,
-        27,
-        106,
-        110
-      ],
-      "attributes": [
-        88,
-        62,
-        80,
-        82,
-        82,
-        72
-      ],
-      "hasDynamicImage": false,
-      "price": 5600,
-      "resourceId": 253436,
-      "assetId": 253436
     },
     "258680": {
       "name": "Daphne van Domselaar",
@@ -505,7 +460,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 258680,
       "assetId": 258680
     },
@@ -542,7 +497,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 258789,
       "assetId": 258789
     },
@@ -616,7 +571,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 263013,
       "assetId": 263013
     },
@@ -657,7 +612,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 800,
       "resourceId": 265025,
       "assetId": 265025
     },
@@ -769,7 +724,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 276299,
       "assetId": 276299
     },
@@ -822,7 +777,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 96000,
+      "price": 68500,
       "resourceId": 50568936,
       "assetId": 237288
     },
@@ -873,9 +828,78 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 31750,
+      "price": 19000,
       "resourceId": 50575052,
       "assetId": 243404
+    },
+    "50585084": {
+      "name": "Ona Batlle",
+      "cardName": "Ona Batlle",
+      "originalVersionId": "117",
+      "clubId": 116009,
+      "leagueId": 2216,
+      "countryId": 45,
+      "versionId": "117",
+      "rating": 88,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 3,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "CDM",
+        "LB",
+        "LM",
+        "RB",
+        "RM"
+      ],
+      "playStyles": [
+        10,
+        12,
+        16,
+        21,
+        26,
+        8
+      ],
+      "playStylesPlus": [
+        14
+      ],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        114,
+        115,
+        116,
+        117,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        146,
+        147,
+        149
+      ],
+      "attributes": [
+        90,
+        65,
+        88,
+        84,
+        85,
+        76
+      ],
+      "hasDynamicImage": true,
+      "price": 37750,
+      "resourceId": 50585084,
+      "assetId": 253436
     },
     "50585117": {
       "name": "Élisa De Almeida",
@@ -1028,7 +1052,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 21750,
+      "price": 17000,
       "resourceId": 50590628,
       "assetId": 258980
     },
@@ -1093,7 +1117,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 27750,
+      "price": 17250,
       "resourceId": 50596584,
       "assetId": 264936
     },

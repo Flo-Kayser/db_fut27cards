@@ -1,42 +1,6 @@
 {
   "clubName": "Bay FC",
   "players": {
-    "70490": {
-      "name": "Alex Pfeiffer",
-      "cardName": "Pfeiffer",
-      "originalVersionId": "0",
-      "clubId": 131477,
-      "leagueId": 2221,
-      "countryId": 95,
-      "versionId": "2001",
-      "rating": 69,
-      "preferredFoot": "Right",
-      "weakFoot": 5,
-      "skillMoves": 3,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "RM",
-        "RW"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        23,
-        35
-      ],
-      "attributes": [
-        70,
-        66,
-        69,
-        69,
-        43,
-        62
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 70490,
-      "assetId": 70490
-    },
     "71583": {
       "name": "Kennedy Fuller",
       "cardName": "Fuller",
@@ -75,7 +39,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 250,
       "resourceId": 71583,
       "assetId": 71583
     },
@@ -117,7 +81,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 71599,
       "assetId": 71599
     },
@@ -224,7 +188,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 250,
       "resourceId": 76214,
       "assetId": 76214
     },
@@ -264,7 +228,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 76377,
       "assetId": 76377
     },
@@ -300,7 +264,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 77162,
       "assetId": 77162
     },
@@ -373,7 +337,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 750,
       "resourceId": 227073,
       "assetId": 227073
     },
@@ -485,7 +449,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 200,
       "resourceId": 267208,
       "assetId": 267208
     },
@@ -519,7 +483,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 267220,
       "assetId": 267220
     },
@@ -626,7 +590,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 250,
       "resourceId": 267283,
       "assetId": 267283
     },
@@ -714,7 +678,7 @@
         88
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 950,
       "resourceId": 272076,
       "assetId": 272076
     },
@@ -752,7 +716,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 273469,
       "assetId": 273469
     },
@@ -828,7 +792,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 273483,
       "assetId": 273483
     },
@@ -867,7 +831,7 @@
         56
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 273687,
       "assetId": 273687
     },
@@ -906,6 +870,69 @@
       "price": 350,
       "resourceId": 277508,
       "assetId": 277508
+    },
+    "50402138": {
+      "name": "Alex Pfeiffer",
+      "cardName": "Pfeiffer",
+      "originalVersionId": "117",
+      "clubId": 131477,
+      "leagueId": 2221,
+      "countryId": 95,
+      "versionId": "117",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 4,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        12,
+        21,
+        25,
+        6
+      ],
+      "playStylesPlus": [
+        22
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        90,
+        86,
+        84,
+        86,
+        45,
+        70
+      ],
+      "hasDynamicImage": true,
+      "price": 25250,
+      "resourceId": 50402138,
+      "assetId": 70490
     },
     "50611347": {
       "name": "Claire Hutton",

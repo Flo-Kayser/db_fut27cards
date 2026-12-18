@@ -2,6 +2,66 @@
   {
     "clubId": 114605,
     "leagueId": 10,
+    "countryId": 34,
+    "versionId": "70",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "LM",
+      "LW"
+    ],
+    "playStyles": [
+      12,
+      2,
+      22,
+      23,
+      25,
+      9
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      90,
+      82,
+      85,
+      85,
+      50,
+      71
+    ],
+    "hasDynamicImage": true,
+    "price": 50500,
+    "resourceId": 100938046,
+    "assetId": 274750,
+    "name": "Wesley Sneijder",
+    "cardName": "Sneijder"
+  },
+  {
+    "clubId": 114605,
+    "leagueId": 10,
     "countryId": 17,
     "versionId": "72",
     "rating": 88,
@@ -37,7 +97,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 21000,
+    "price": 12000,
     "resourceId": 5673,
     "assetId": 5673,
     "name": "Jari Litmanen",
@@ -84,7 +144,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 17000,
+    "price": 12750,
     "resourceId": 15723,
     "assetId": 15723,
     "name": "Dirk Kuyt",

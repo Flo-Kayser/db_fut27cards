@@ -36,7 +36,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 74774,
       "assetId": 74774
     },
@@ -70,7 +70,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 76250,
       "assetId": 76250
     },
@@ -228,45 +228,6 @@
       "resourceId": 186905,
       "assetId": 186905
     },
-    "188377": {
-      "name": "Kyle Walker",
-      "cardName": "Walker",
-      "originalVersionId": "0",
-      "clubId": 1796,
-      "leagueId": 14,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 76,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 3,
-      "preferredPosition": "RB",
-      "possiblePositions": [
-        "RB"
-      ],
-      "playStyles": [
-        14,
-        2,
-        21,
-        27
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        4
-      ],
-      "attributes": [
-        81,
-        63,
-        72,
-        71,
-        73,
-        76
-      ],
-      "hasDynamicImage": false,
-      "price": 1800,
-      "resourceId": 188377,
-      "assetId": 188377
-    },
     "217826": {
       "name": "Josh Laurent",
       "cardName": "Laurent",
@@ -340,7 +301,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 225147,
       "assetId": 225147
     },
@@ -380,7 +341,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 227503,
       "assetId": 227503
     },
@@ -461,7 +422,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 3900,
+      "price": 4400,
       "resourceId": 235619,
       "assetId": 235619
     },
@@ -532,7 +493,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 239203,
       "assetId": 239203
     },
@@ -602,7 +563,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 242660,
       "assetId": 242660
     },
@@ -675,7 +636,7 @@
         47
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 253150,
       "assetId": 253150
     },
@@ -710,7 +671,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 256268,
       "assetId": 256268
     },
@@ -786,7 +747,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 261766,
       "assetId": 261766
     },
@@ -829,7 +790,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 250,
       "resourceId": 262794,
       "assetId": 262794
     },
@@ -905,7 +866,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 200,
       "resourceId": 269096,
       "assetId": 269096
     },
@@ -944,7 +905,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 200,
       "resourceId": 272777,
       "assetId": 272777
     },
@@ -1056,9 +1017,66 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 200,
       "resourceId": 277068,
       "assetId": 277068
+    },
+    "50520025": {
+      "name": "Kyle Walker",
+      "cardName": "Walker",
+      "originalVersionId": "117",
+      "clubId": 1796,
+      "leagueId": 14,
+      "countryId": 14,
+      "versionId": "117",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "RB",
+      "possiblePositions": [
+        "CB",
+        "LB",
+        "RB"
+      ],
+      "playStyles": [
+        14,
+        18,
+        2,
+        21,
+        28
+      ],
+      "playStylesPlus": [
+        25
+      ],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        146,
+        147,
+        148
+      ],
+      "attributes": [
+        90,
+        68,
+        74,
+        75,
+        85,
+        87
+      ],
+      "hasDynamicImage": true,
+      "price": 39000,
+      "resourceId": 50520025,
+      "assetId": 188377
     },
     "50540478": {
       "name": "Jamie Vardy",
@@ -1141,7 +1159,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 600,
       "resourceId": 50567267,
       "assetId": 235619
     },
@@ -1268,7 +1286,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 250,
       "resourceId": 50587390,
       "assetId": 255742
     },
@@ -1362,7 +1380,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 13250,
       "resourceId": 50594290,
       "assetId": 262642
     }
