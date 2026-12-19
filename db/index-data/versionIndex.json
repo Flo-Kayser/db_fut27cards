@@ -221,6 +221,19 @@
         "tertiaryColor": "#ff4be0"
       }
     },
+    "53": {
+      "count": 1,
+      "file": "db/versions/53.json",
+      "details": {
+        "name": "Winter Wildcards ICON Red",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:15:02.053Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_53_0.png",
+        "primaryColor": "#531814",
+        "secondaryColor": "#dbdbdb",
+        "tertiaryColor": "#94792e"
+      }
+    },
     "54": {
       "count": 11,
       "file": "db/versions/54.json",
@@ -273,6 +286,19 @@
         "tertiaryColor": "#f2f2f2"
       }
     },
+    "59": {
+      "count": 7,
+      "file": "db/versions/59.json",
+      "details": {
+        "name": "Winter Wildcards Red",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:15:02.053Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_59_0.png",
+        "primaryColor": "#ffdf92",
+        "secondaryColor": "#961d25",
+        "tertiaryColor": "#ff8f91"
+      }
+    },
     "62": {
       "count": 24,
       "file": "db/versions/62.json",
@@ -284,6 +310,19 @@
         "primaryColor": "#fcfcf7",
         "secondaryColor": "#2e0050",
         "tertiaryColor": "#b959ff"
+      }
+    },
+    "67": {
+      "count": 1,
+      "file": "db/versions/67.json",
+      "details": {
+        "name": "Winter Wildcards Hero Red",
+        "hasStrip": true,
+        "createdAt": "2026-12-17T17:30:01.775Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_67_0.png",
+        "primaryColor": "#ffdf92",
+        "secondaryColor": "#961d25",
+        "tertiaryColor": "#ff8f91"
       }
     },
     "69": {
@@ -600,8 +639,8 @@
     }
   },
   "meta": {
-    "totalVersions": 46,
-    "totalVersionsWithoutBase": 43,
-    "updatedAt": "2026-12-18T21:52:12.213Z"
+    "totalVersions": 49,
+    "totalVersionsWithoutBase": 46,
+    "updatedAt": "2026-12-19T21:10:10.687Z"
   }
 }
