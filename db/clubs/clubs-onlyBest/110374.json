@@ -295,7 +295,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 2100,
+      "price": 2000,
       "resourceId": 240777,
       "assetId": 240777
     },
@@ -374,7 +374,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 950,
       "resourceId": 257290,
       "assetId": 257290
     },
@@ -448,7 +448,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 258976,
       "assetId": 258976
     },
@@ -705,49 +705,9 @@
         50
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 50402128,
       "assetId": 70480
-    },
-    "50524728": {
-      "name": "De Gea",
-      "cardName": "De Gea",
-      "originalVersionId": "103",
-      "clubId": 110374,
-      "leagueId": 31,
-      "countryId": 45,
-      "versionId": "103",
-      "rating": 84,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [
-        31,
-        33,
-        34
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        101,
-        102,
-        145
-      ],
-      "attributes": [
-        85,
-        81,
-        77,
-        88,
-        50,
-        85
-      ],
-      "hasDynamicImage": true,
-      "price": 0,
-      "resourceId": 50524728,
-      "assetId": 193080
     },
     "50572598": {
       "name": "Pedro Gonçalves",
@@ -836,7 +796,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1600,
       "resourceId": 50583540,
       "assetId": 251892
     },
@@ -879,9 +839,51 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 250,
       "resourceId": 50590554,
       "assetId": 258906
+    },
+    "67301944": {
+      "name": "De Gea",
+      "cardName": "De Gea",
+      "originalVersionId": "8",
+      "clubId": 110374,
+      "leagueId": 31,
+      "countryId": 45,
+      "versionId": "8",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        10,
+        31,
+        33,
+        35
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        88,
+        84,
+        80,
+        91,
+        55,
+        88
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 16400,
+      "price": 0,
+      "resourceId": 67301944,
+      "assetId": 193080
     },
     "84165253": {
       "name": "Franco Mastantuono",
@@ -931,7 +933,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 44500,
+      "price": 50500,
       "resourceId": 84165253,
       "assetId": 279173
     }

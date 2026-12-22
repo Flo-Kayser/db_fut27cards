@@ -42,7 +42,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 620000,
+    "price": 660000,
     "resourceId": 183277,
     "assetId": 183277
   },
@@ -89,7 +89,7 @@
       86
     ],
     "hasDynamicImage": false,
-    "price": 127000,
+    "price": 135000,
     "resourceId": 251483,
     "assetId": 251483
   },
@@ -147,7 +147,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 20250,
+    "price": 21000,
     "resourceId": 50402953,
     "assetId": 71305
   },
@@ -303,7 +303,7 @@
       92
     ],
     "hasDynamicImage": true,
-    "price": 162000,
+    "price": 152000,
     "resourceId": 50508592,
     "assetId": 176944
   },
@@ -450,7 +450,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 13500,
     "resourceId": 50524633,
     "assetId": 192985
   },
@@ -506,7 +506,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 16500,
     "resourceId": 50539069,
     "assetId": 207421
   },
@@ -556,7 +556,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 15250,
     "resourceId": 50540066,
     "assetId": 208418
   },
@@ -652,7 +652,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 36250,
+    "price": 27000,
     "resourceId": 50574527,
     "assetId": 242879
   },
@@ -813,7 +813,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 75000,
+    "price": 77500,
     "resourceId": 50578068,
     "assetId": 246420
   },
@@ -868,7 +868,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 17750,
+    "price": 17000,
     "resourceId": 50583127,
     "assetId": 251479
   },
@@ -909,7 +909,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 70000,
+    "price": 30250,
     "resourceId": 50586451,
     "assetId": 254803
   },
@@ -957,7 +957,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 61000,
+    "price": 55000,
     "resourceId": 50590026,
     "assetId": 258378
   },
@@ -1055,7 +1055,7 @@
       67
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 12250,
     "resourceId": 50593753,
     "assetId": 262105
   },
@@ -1160,7 +1160,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 22750,
+    "price": 23750,
     "resourceId": 50601687,
     "assetId": 270039
   },
@@ -1208,54 +1208,9 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 12500,
+    "price": 12750,
     "resourceId": 50603146,
     "assetId": 271498
-  },
-  "67183430": {
-    "name": "Samuel Mbangula",
-    "cardName": "Mbangula",
-    "originalVersionId": "3",
-    "clubId": 189,
-    "leagueId": 31,
-    "countryId": 7,
-    "versionId": "3",
-    "rating": 80,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 4,
-    "preferredPosition": "LW",
-    "possiblePositions": [
-      "LM",
-      "LW"
-    ],
-    "playStyles": [
-      0,
-      23,
-      25
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      127,
-      128,
-      129,
-      130,
-      138,
-      139,
-      140
-    ],
-    "attributes": [
-      87,
-      80,
-      76,
-      83,
-      41,
-      63
-    ],
-    "hasDynamicImage": true,
-    "price": 14500,
-    "resourceId": 67183430,
-    "assetId": 74566
   },
   "67384912": {
     "name": "Matias Fernandez-Pardo",
@@ -1306,8 +1261,59 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 12500,
+    "price": 13000,
     "resourceId": 67384912,
     "assetId": 276048
+  },
+  "134292294": {
+    "name": "Samuel Mbangula",
+    "cardName": "Mbangula",
+    "originalVersionId": "8",
+    "clubId": 189,
+    "leagueId": 31,
+    "countryId": 7,
+    "versionId": "8",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW"
+    ],
+    "playStyles": [
+      0,
+      22,
+      23,
+      25
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      92,
+      86,
+      83,
+      88,
+      48,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 38500,
+    "resourceId": 134292294,
+    "assetId": 74566
   }
 }

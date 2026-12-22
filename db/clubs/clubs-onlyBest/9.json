@@ -71,7 +71,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 650,
       "resourceId": 70994,
       "assetId": 70994
     },
@@ -156,7 +156,7 @@
         86
       ],
       "hasDynamicImage": false,
-      "price": 5700,
+      "price": 6300,
       "resourceId": 212831,
       "assetId": 212831
     },
@@ -190,7 +190,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 550,
       "resourceId": 222514,
       "assetId": 222514
     },
@@ -231,7 +231,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 650,
       "resourceId": 225100,
       "assetId": 225100
     },
@@ -306,7 +306,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 800,
       "resourceId": 232487,
       "assetId": 232487
     },
@@ -349,7 +349,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 242516,
       "assetId": 242516
     },
@@ -391,7 +391,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 253149,
       "assetId": 253149
     },
@@ -425,7 +425,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 600,
       "resourceId": 253428,
       "assetId": 253428
     },
@@ -465,7 +465,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 2000,
       "resourceId": 257289,
       "assetId": 257289
     },
@@ -501,7 +501,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 750,
       "resourceId": 262621,
       "assetId": 262621
     },
@@ -609,45 +609,9 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 450,
       "resourceId": 271977,
       "assetId": 271977
-    },
-    "278292": {
-      "name": "James McConnell",
-      "cardName": "McConnell",
-      "originalVersionId": "0",
-      "clubId": 9,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2001",
-      "rating": 68,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "CDM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        14,
-        19
-      ],
-      "attributes": [
-        64,
-        57,
-        68,
-        67,
-        61,
-        64
-      ],
-      "hasDynamicImage": false,
-      "price": 750,
-      "resourceId": 278292,
-      "assetId": 278292
     },
     "278903": {
       "name": "Jérémy Jacquet",
@@ -682,7 +646,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 18000,
+      "price": 15750,
       "resourceId": 278903,
       "assetId": 278903
     },
@@ -739,7 +703,7 @@
         63
       ],
       "hasDynamicImage": true,
-      "price": 250000,
+      "price": 269000,
       "resourceId": 50412024,
       "assetId": 80376
     },
@@ -786,7 +750,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 139000,
+      "price": 135000,
       "resourceId": 50535024,
       "assetId": 203376
     },
@@ -907,7 +871,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 304000,
+      "price": 292000,
       "resourceId": 50568420,
       "assetId": 236772
     },
@@ -957,7 +921,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 87000,
+      "price": 82500,
       "resourceId": 50571485,
       "assetId": 239837
     },
@@ -1008,7 +972,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 72000,
+      "price": 74500,
       "resourceId": 50577752,
       "assetId": 246104
     },
@@ -1109,6 +1073,55 @@
       "resourceId": 50592556,
       "assetId": 260908
     },
+    "50609940": {
+      "name": "James McConnell",
+      "cardName": "McConnell",
+      "originalVersionId": "8",
+      "clubId": 9,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "8",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        22,
+        6,
+        8,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        82,
+        83,
+        85,
+        86,
+        80,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 83000,
+      "resourceId": 50609940,
+      "assetId": 278292
+    },
     "50610776": {
       "name": "Trey Nyoni",
       "cardName": "Nyoni",
@@ -1159,7 +1172,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 185000,
+      "price": 180000,
       "resourceId": 50610776,
       "assetId": 279128
     },
@@ -1203,7 +1216,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 181000,
+      "price": 182000,
       "resourceId": 84119811,
       "assetId": 233731
     },
@@ -1271,7 +1284,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 234000,
+      "price": 251000,
       "resourceId": 100927948,
       "assetId": 264652
     },
@@ -1331,7 +1344,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 50200,
+      "sbcPrice": 56800,
       "price": 0,
       "resourceId": 117697142,
       "assetId": 256630

@@ -40,7 +40,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 7510000,
+    "price": 7771000,
     "resourceId": 168003907,
     "assetId": 231747,
     "cardName": "Mbappé",
@@ -87,7 +87,7 @@
       64
     ],
     "hasDynamicImage": true,
-    "price": 1426000,
+    "price": 1250000,
     "resourceId": 84163723,
     "assetId": 277643,
     "cardName": "Lamine Yamal",
@@ -130,11 +130,68 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 181000,
+    "price": 182000,
     "resourceId": 84119811,
     "assetId": 233731,
     "cardName": "Isak",
     "name": "Alexander Isak"
+  },
+  {
+    "clubId": 10,
+    "leagueId": 13,
+    "countryId": 18,
+    "versionId": 8,
+    "rating": 89,
+    "preferredFoot": "Left",
+    "weakFoot": 5,
+    "skillMoves": 5,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      0,
+      11,
+      20,
+      23,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "attributes": [
+      84,
+      84,
+      89,
+      93,
+      45,
+      73
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 67360434,
+    "assetId": 251570,
+    "cardName": "Cherki",
+    "name": "Rayan Cherki"
   },
   {
     "clubId": 1745,
@@ -177,7 +234,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 299000,
+    "price": 264000,
     "resourceId": 84163926,
     "assetId": 277846,
     "cardName": "Nico Paz",
@@ -233,7 +290,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 387000,
+    "price": 338000,
     "resourceId": 117645482,
     "assetId": 204970,
     "cardName": "Thauvin",
@@ -283,11 +340,105 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 148000,
+    "price": 153000,
     "resourceId": 84129044,
     "assetId": 242964,
     "cardName": "Gordon",
     "name": "Anthony Gordon"
+  },
+  {
+    "clubId": 1799,
+    "leagueId": 13,
+    "countryId": 34,
+    "versionId": 8,
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      20,
+      28,
+      6,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      149
+    ],
+    "attributes": [
+      84,
+      85,
+      83,
+      87,
+      82,
+      89
+    ],
+    "hasDynamicImage": true,
+    "price": 237000,
+    "resourceId": 67360670,
+    "assetId": 251806,
+    "cardName": "Timber",
+    "name": "Quinten Timber"
+  },
+  {
+    "clubId": 110374,
+    "leagueId": 31,
+    "countryId": 45,
+    "versionId": 8,
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 1,
+    "preferredPosition": "GK",
+    "possiblePositions": [
+      "GK"
+    ],
+    "playStyles": [
+      10,
+      31,
+      33,
+      35
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      101,
+      102,
+      145
+    ],
+    "attributes": [
+      88,
+      84,
+      80,
+      91,
+      55,
+      88
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 16400,
+    "price": 0,
+    "resourceId": 67301944,
+    "assetId": 193080,
+    "cardName": "De Gea",
+    "name": "De Gea"
   },
   {
     "clubId": 73,
@@ -345,7 +496,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 830000,
+    "price": 991000,
     "resourceId": 50603069,
     "assetId": 271421,
     "cardName": "Doué",
@@ -411,7 +562,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 900000,
+    "price": 783000,
     "resourceId": 50594853,
     "assetId": 263205,
     "cardName": "Yılmaz",
@@ -453,11 +604,67 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 193000,
+    "price": 187000,
     "resourceId": 50586199,
     "assetId": 254551,
     "cardName": "Mikautadze",
     "name": "Georges Mikautadze"
+  },
+  {
+    "clubId": 101112,
+    "leagueId": 39,
+    "countryId": 60,
+    "versionId": 8,
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB",
+      "RB",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      16,
+      19,
+      28,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      111,
+      112,
+      113,
+      123,
+      124,
+      125,
+      126,
+      135,
+      136,
+      137,
+      146,
+      148
+    ],
+    "attributes": [
+      84,
+      80,
+      80,
+      81,
+      86,
+      87
+    ],
+    "hasDynamicImage": true,
+    "price": 41000,
+    "resourceId": 50584944,
+    "assetId": 253296,
+    "cardName": "Laborda",
+    "name": "Mathías Laborda"
   },
   {
     "clubId": 10,
@@ -510,7 +717,7 @@
       57
     ],
     "hasDynamicImage": true,
-    "price": 193000,
+    "price": 180000,
     "resourceId": 50569340,
     "assetId": 237692,
     "cardName": "Foden",
@@ -563,7 +770,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 179000,
+    "price": 166000,
     "resourceId": 50557919,
     "assetId": 226271,
     "cardName": "Fabián Ruiz",
@@ -616,7 +823,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 0,
+    "price": 524000,
     "resourceId": 50536571,
     "assetId": 204923,
     "cardName": "Sabitzer",
@@ -673,7 +880,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 266000,
+    "price": 294000,
     "resourceId": 134480591,
     "assetId": 262863,
     "cardName": "Nusa",
@@ -728,7 +935,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 133000,
+    "price": 138000,
     "resourceId": 67373516,
     "assetId": 264652,
     "cardName": "Barcola",
@@ -779,7 +986,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 47250,
+    "price": 46750,
     "resourceId": 67369009,
     "assetId": 260145,
     "cardName": "Hutchinson",
@@ -822,7 +1029,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 28750,
+    "price": 29250,
     "resourceId": 67324305,
     "assetId": 215441,
     "cardName": "Guirassy",
@@ -875,11 +1082,59 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 185000,
+    "price": 180000,
     "resourceId": 50610776,
     "assetId": 279128,
     "cardName": "Nyoni",
     "name": "Trey Nyoni"
+  },
+  {
+    "clubId": 9,
+    "leagueId": 13,
+    "countryId": 14,
+    "versionId": 8,
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      22,
+      6,
+      8,
+      9
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      82,
+      83,
+      85,
+      86,
+      80,
+      82
+    ],
+    "hasDynamicImage": true,
+    "price": 83000,
+    "resourceId": 50609940,
+    "assetId": 278292,
+    "cardName": "McConnell",
+    "name": "James McConnell"
   },
   {
     "clubId": 21,
@@ -976,7 +1231,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 27250,
+    "price": 31500,
     "resourceId": 50599242,
     "assetId": 267594,
     "cardName": "Jurásek",
@@ -1036,7 +1291,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 24750,
+    "price": 30250,
     "resourceId": 50597658,
     "assetId": 266010,
     "cardName": "de Regt",
@@ -1085,7 +1340,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 87000,
+    "price": 82500,
     "resourceId": 50571485,
     "assetId": 239837,
     "cardName": "Mac Allister",
@@ -1139,7 +1394,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 58000,
+    "price": 60000,
     "resourceId": 50570544,
     "assetId": 238896,
     "cardName": "Pepê",
@@ -1198,7 +1453,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 258000,
+    "price": 254000,
     "resourceId": 50557023,
     "assetId": 225375,
     "cardName": "Laimer",
@@ -1249,7 +1504,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 54500,
+    "price": 62000,
     "resourceId": 50410885,
     "assetId": 79237,
     "cardName": "Kubiak",
@@ -1295,7 +1550,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 84000,
+    "price": 68500,
     "resourceId": 50407930,
     "assetId": 76282,
     "cardName": "Ebnoutalib",
@@ -1336,11 +1591,61 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 27250,
+    "price": 28000,
     "resourceId": 50406873,
     "assetId": 75225,
     "cardName": "Fellipe Jack",
     "name": "Fellipe Jack"
+  },
+  {
+    "clubId": 189,
+    "leagueId": 31,
+    "countryId": 7,
+    "versionId": 8,
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW"
+    ],
+    "playStyles": [
+      0,
+      22,
+      23,
+      25
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      92,
+      86,
+      83,
+      88,
+      48,
+      70
+    ],
+    "hasDynamicImage": true,
+    "price": 38500,
+    "resourceId": 134292294,
+    "assetId": 74566,
+    "cardName": "Mbangula",
+    "name": "Samuel Mbangula"
   },
   {
     "clubId": 1745,
@@ -1464,7 +1769,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 25500,
+    "price": 23500,
     "resourceId": 50609974,
     "assetId": 278326,
     "cardName": "Cissè",
@@ -1562,7 +1867,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 56500,
+    "price": 56000,
     "resourceId": 50600878,
     "assetId": 269230,
     "cardName": "Sadiki",
@@ -1613,7 +1918,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 98500,
+    "price": 94000,
     "resourceId": 50594616,
     "assetId": 262968,
     "cardName": "Brown",
@@ -1652,7 +1957,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 36250,
+    "price": 27000,
     "resourceId": 50574527,
     "assetId": 242879,
     "cardName": "Vandevoordt",
@@ -1698,7 +2003,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 26500,
+    "price": 24250,
     "resourceId": 50568682,
     "assetId": 237034,
     "cardName": "Cucho Hernández",
@@ -1738,7 +2043,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 23250,
+    "price": 22000,
     "resourceId": 50555289,
     "assetId": 223641,
     "cardName": "Baumgartl",
@@ -1777,7 +2082,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 45750,
+    "price": 26750,
     "resourceId": 50539254,
     "assetId": 207606,
     "cardName": "Lynch",
@@ -1822,7 +2127,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 103000,
+    "price": 109000,
     "resourceId": 50414884,
     "assetId": 83236,
     "cardName": "Ta Bi",
@@ -1881,7 +2186,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 63500,
+    "price": 61500,
     "resourceId": 50413372,
     "assetId": 81724,
     "cardName": "Durán",
@@ -1934,7 +2239,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 22000,
+    "price": 22750,
     "resourceId": 50409024,
     "assetId": 77376,
     "cardName": "Mazurek",
@@ -1991,7 +2296,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 20250,
+    "price": 21000,
     "resourceId": 50402953,
     "assetId": 71305,
     "cardName": "Seys",
