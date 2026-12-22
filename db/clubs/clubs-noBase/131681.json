@@ -54,7 +54,7 @@
         65
       ],
       "hasDynamicImage": true,
-      "price": 13500,
+      "price": 13000,
       "resourceId": 50508651,
       "assetId": 177003
     },
@@ -268,7 +268,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 62500,
+      "price": 100000,
       "resourceId": 50564404,
       "assetId": 232756
     },
@@ -415,7 +415,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 18250,
+      "price": 22750,
       "resourceId": 50601687,
       "assetId": 270039
     },
@@ -462,7 +462,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 21750,
+      "price": 25500,
       "resourceId": 50609974,
       "assetId": 278326
     },
@@ -514,9 +514,77 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 29000,
+      "price": 47250,
       "resourceId": 67369009,
       "assetId": 260145
+    },
+    "117617515": {
+      "name": "Luka Modrić",
+      "cardName": "Modrić",
+      "originalVersionId": "59",
+      "clubId": 131681,
+      "leagueId": 31,
+      "countryId": 10,
+      "versionId": "59",
+      "rating": 89,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 4,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        10,
+        13,
+        14,
+        16,
+        20,
+        9
+      ],
+      "playStylesPlus": [
+        11
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        149
+      ],
+      "attributes": [
+        82,
+        85,
+        91,
+        90,
+        77,
+        68
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 53900,
+      "price": 0,
+      "resourceId": 117617515,
+      "assetId": 177003
     }
   }
 }
