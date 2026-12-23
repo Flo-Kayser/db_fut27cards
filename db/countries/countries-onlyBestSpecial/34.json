@@ -38,7 +38,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 73500,
+    "price": 79000,
     "resourceId": 10264,
     "assetId": 10264
   },
@@ -83,7 +83,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 124000,
+    "price": 120000,
     "resourceId": 167680,
     "assetId": 167680
   },
@@ -129,7 +129,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 3632000,
+    "price": 3456000,
     "resourceId": 190045,
     "assetId": 190045
   },
@@ -173,7 +173,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 103000,
+    "price": 107000,
     "resourceId": 192181,
     "assetId": 192181
   },
@@ -221,7 +221,7 @@
       87
     ],
     "hasDynamicImage": false,
-    "price": 109000,
+    "price": 107000,
     "resourceId": 214098,
     "assetId": 214098
   },
@@ -272,7 +272,7 @@
       88
     ],
     "hasDynamicImage": false,
-    "price": 3333000,
+    "price": 3350000,
     "resourceId": 214100,
     "assetId": 214100
   },
@@ -318,7 +318,7 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 97500,
+    "price": 99500,
     "resourceId": 238388,
     "assetId": 238388
   },
@@ -360,7 +360,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 15250,
+    "price": 17250,
     "resourceId": 238424,
     "assetId": 238424
   },
@@ -457,7 +457,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 18000,
     "resourceId": 50407849,
     "assetId": 76201
   },
@@ -507,9 +507,75 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 19750,
+    "price": 16000,
     "resourceId": 50413981,
     "assetId": 82333
+  },
+  "50418044": {
+    "name": "Sophie Proost",
+    "cardName": "Proost",
+    "originalVersionId": "3",
+    "clubId": 115995,
+    "leagueId": 2215,
+    "countryId": 34,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "RM",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "LM",
+      "LW",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      20,
+      21,
+      7,
+      9
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      83,
+      81,
+      83,
+      85,
+      61,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 13000,
+    "resourceId": 50418044,
+    "assetId": 86396
   },
   "50503697": {
     "name": "Eljero Elia",
@@ -560,7 +626,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 21000,
+    "price": 18500,
     "resourceId": 50503697,
     "assetId": 172049
   },
@@ -607,7 +673,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 135000,
+    "price": 136000,
     "resourceId": 50535024,
     "assetId": 203376
   },
@@ -655,7 +721,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 18500,
     "resourceId": 50535131,
     "assetId": 203483
   },
@@ -696,7 +762,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 27250,
+    "price": 25500,
     "resourceId": 50555337,
     "assetId": 223689
   },
@@ -864,7 +930,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 393000,
+    "price": 412000,
     "resourceId": 50560350,
     "assetId": 228702
   },
@@ -969,7 +1035,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 54800,
+    "sbcPrice": 48600,
     "price": 0,
     "resourceId": 50564744,
     "assetId": 233096
@@ -1039,7 +1105,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 13250,
     "resourceId": 50565399,
     "assetId": 233751
   },
@@ -1311,9 +1377,62 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 32750,
+    "price": 34750,
     "resourceId": 50572365,
     "assetId": 240717
+  },
+  "50574164": {
+    "name": "Cody Gakpo",
+    "cardName": "Gakpo",
+    "originalVersionId": "3",
+    "clubId": 9,
+    "leagueId": 13,
+    "countryId": 34,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "LM",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      12,
+      24,
+      7
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      83,
+      87,
+      84,
+      86,
+      51,
+      80
+    ],
+    "hasDynamicImage": true,
+    "price": 13750,
+    "resourceId": 50574164,
+    "assetId": 242516
   },
   "50575712": {
     "name": "Victoria Pelova",
@@ -1359,7 +1478,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 15500,
     "resourceId": 50575712,
     "assetId": 244064
   },
@@ -1487,7 +1606,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 74500,
+    "price": 77000,
     "resourceId": 50577752,
     "assetId": 246104
   },
@@ -1695,7 +1814,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 15000,
     "resourceId": 50589132,
     "assetId": 257484
   },
@@ -1736,7 +1855,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 37000,
+    "price": 32500,
     "resourceId": 50590556,
     "assetId": 258908
   },
@@ -1778,7 +1897,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 21000,
+    "price": 20250,
     "resourceId": 50593750,
     "assetId": 262102
   },
@@ -1819,7 +1938,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 28000,
+    "price": 34250,
     "resourceId": 50595905,
     "assetId": 264257
   },
@@ -1943,7 +2062,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 187000,
+    "price": 190000,
     "resourceId": 50596101,
     "assetId": 264453
   },
@@ -2008,7 +2127,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 24750,
+    "price": 27250,
     "resourceId": 50597057,
     "assetId": 265409
   },
@@ -2069,7 +2188,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 30250,
+    "price": 30500,
     "resourceId": 50597658,
     "assetId": 266010
   },
@@ -2112,7 +2231,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 27500,
+    "price": 14500,
     "resourceId": 50599622,
     "assetId": 267974
   },
@@ -2434,7 +2553,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 14250,
     "resourceId": 50609600,
     "assetId": 277952
   },
@@ -2486,7 +2605,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 18500,
+    "price": 17500,
     "resourceId": 67154438,
     "assetId": 45574
   },
@@ -2554,7 +2673,7 @@
       92
     ],
     "hasDynamicImage": true,
-    "price": 3199000,
+    "price": 3099000,
     "resourceId": 67322964,
     "assetId": 214100
   },
@@ -2663,7 +2782,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 237000,
+    "price": 194000,
     "resourceId": 67360670,
     "assetId": 251806
   },
@@ -2722,7 +2841,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 18000,
+    "price": 16750,
     "resourceId": 67363653,
     "assetId": 254789
   },
@@ -2789,7 +2908,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 23250,
+    "price": 26250,
     "resourceId": 67376394,
     "assetId": 267530
   },
@@ -2840,7 +2959,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 758000,
+    "price": 809000,
     "resourceId": 83891820,
     "assetId": 5740
   },
@@ -3036,7 +3155,7 @@
       93
     ],
     "hasDynamicImage": true,
-    "price": 244000,
+    "price": 217000,
     "resourceId": 83937619,
     "assetId": 51539
   },
@@ -3143,7 +3262,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 78500,
+    "price": 67000,
     "resourceId": 84160830,
     "assetId": 274750
   },
@@ -3187,7 +3306,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 38100,
+    "sbcPrice": 33700,
     "price": 0,
     "resourceId": 134449175,
     "assetId": 231447

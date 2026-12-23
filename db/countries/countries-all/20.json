@@ -440,7 +440,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 250,
     "resourceId": 237633,
     "assetId": 237633
   },
@@ -483,7 +483,7 @@
       63
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 400,
     "resourceId": 239755,
     "assetId": 239755
   },
@@ -526,7 +526,7 @@
       64
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 300,
     "resourceId": 241168,
     "assetId": 241168
   },
@@ -660,7 +660,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 12750,
+    "price": 12250,
     "resourceId": 247635,
     "assetId": 247635
   },
@@ -817,7 +817,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 400,
     "resourceId": 260813,
     "assetId": 260813
   },
@@ -853,7 +853,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 750,
+    "price": 800,
     "resourceId": 262621,
     "assetId": 262621
   },
@@ -1299,7 +1299,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 409000,
+    "price": 402000,
     "resourceId": 50579283,
     "assetId": 247635
   },
@@ -1342,8 +1342,110 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 187000,
+    "price": 197000,
     "resourceId": 50586199,
+    "assetId": 254551
+  },
+  "50592461": {
+    "name": "Giorgi Kochorashvili",
+    "cardName": "Kochorashvili",
+    "originalVersionId": "3",
+    "clubId": 481,
+    "leagueId": 53,
+    "countryId": 20,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CB",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      0,
+      10,
+      3,
+      8
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      148,
+      149
+    ],
+    "attributes": [
+      80,
+      80,
+      82,
+      83,
+      76,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 12750,
+    "resourceId": 50592461,
+    "assetId": 260813
+  },
+  "84140631": {
+    "name": "Georges Mikautadze",
+    "cardName": "Mikautadze",
+    "originalVersionId": "3",
+    "clubId": 483,
+    "leagueId": 53,
+    "countryId": 20,
+    "versionId": "3",
+    "rating": 83,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      20,
+      22,
+      7
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      84,
+      78,
+      86,
+      45,
+      78
+    ],
+    "hasDynamicImage": true,
+    "price": 13000,
+    "resourceId": 84140631,
     "assetId": 254551
   }
 }

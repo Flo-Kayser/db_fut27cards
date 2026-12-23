@@ -40,7 +40,7 @@
       88
     ],
     "hasDynamicImage": false,
-    "price": 79000,
+    "price": 78000,
     "resourceId": 26709,
     "assetId": 26709
   },
@@ -83,7 +83,7 @@
     ],
     "hasDynamicImage": false,
     "sbcPrice": 216900,
-    "price": 23000,
+    "price": 20750,
     "resourceId": 156353,
     "assetId": 156353
   },
@@ -127,7 +127,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 107000,
+    "price": 105000,
     "resourceId": 166149,
     "assetId": 166149
   },
@@ -264,7 +264,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 24000,
+    "price": 24750,
     "resourceId": 191694,
     "assetId": 191694
   },
@@ -311,7 +311,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 21500,
+    "price": 19250,
     "resourceId": 50410432,
     "assetId": 78784
   },
@@ -370,7 +370,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 15500,
     "resourceId": 50411047,
     "assetId": 79399
   },
@@ -555,7 +555,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 32250,
+    "price": 31250,
     "resourceId": 50509970,
     "assetId": 178322
   },
@@ -662,7 +662,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 24000,
+    "price": 27500,
     "resourceId": 50555799,
     "assetId": 224151
   },
@@ -727,7 +727,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 12750,
     "resourceId": 50556222,
     "assetId": 224574
   },
@@ -739,7 +739,7 @@
     "leagueId": 350,
     "countryId": 83,
     "versionId": "33",
-    "rating": 88,
+    "rating": 89,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
@@ -755,6 +755,7 @@
     "playStyles": [
       1,
       21,
+      29,
       4,
       6
     ],
@@ -786,15 +787,15 @@
       144
     ],
     "attributes": [
-      92,
-      87,
-      76,
+      93,
       88,
-      41,
-      86
+      77,
+      89,
+      42,
+      87
     ],
     "hasDynamicImage": true,
-    "price": 25500,
+    "price": 31250,
     "resourceId": 50566227,
     "assetId": 234579
   },
@@ -1083,5 +1084,61 @@
     "price": 0,
     "resourceId": 50592632,
     "assetId": 260984
+  },
+  "84120659": {
+    "name": "Julián Quiñones",
+    "cardName": "Quiñones",
+    "originalVersionId": "3",
+    "clubId": 112391,
+    "leagueId": 350,
+    "countryId": 83,
+    "versionId": "3",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      1,
+      21,
+      4,
+      6
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      92,
+      85,
+      74,
+      84,
+      39,
+      84
+    ],
+    "hasDynamicImage": true,
+    "price": 12750,
+    "resourceId": 84120659,
+    "assetId": 234579
   }
 }

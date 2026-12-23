@@ -33,7 +33,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 75263,
       "assetId": 75263
     },
@@ -70,7 +70,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 76945,
       "assetId": 76945
     },
@@ -369,7 +369,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 700,
       "resourceId": 212218,
       "assetId": 212218
     },
@@ -695,7 +695,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 248550,
       "assetId": 248550
     },
@@ -827,7 +827,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 259422,
       "assetId": 259422
     },
@@ -906,7 +906,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 263617,
       "assetId": 263617
     },
@@ -985,7 +985,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 7700,
+      "price": 7100,
       "resourceId": 271302,
       "assetId": 271302
     },
@@ -1188,7 +1188,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 11500,
+      "price": 11750,
       "resourceId": 50406911,
       "assetId": 75263
     },
@@ -1247,7 +1247,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 15500,
       "resourceId": 50556849,
       "assetId": 225201
     },
@@ -1294,12 +1294,12 @@
     "50580198": {
       "name": "Vivian",
       "cardName": "Vivian",
-      "originalVersionId": "54",
+      "originalVersionId": "55",
       "clubId": 448,
       "leagueId": 53,
       "countryId": 45,
-      "versionId": "54",
-      "rating": 86,
+      "versionId": "55",
+      "rating": 88,
       "preferredFoot": "Right",
       "weakFoot": 3,
       "skillMoves": 2,
@@ -1312,7 +1312,8 @@
         10,
         14,
         15,
-        16
+        16,
+        19
       ],
       "playStylesPlus": [
         17
@@ -1329,18 +1330,73 @@
         148
       ],
       "attributes": [
-        80,
-        54,
-        66,
-        73,
-        86,
-        87
+        82,
+        56,
+        68,
+        75,
+        88,
+        89
       ],
       "hasDynamicImage": true,
       "sbcPrice": 50200,
       "price": 0,
       "resourceId": 50580198,
       "assetId": 248550
+    },
+    "50584778": {
+      "name": "Robert Navarro",
+      "cardName": "Robert Navarro",
+      "originalVersionId": "3",
+      "clubId": 448,
+      "leagueId": 53,
+      "countryId": 45,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        1,
+        20,
+        25,
+        7
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        88,
+        80,
+        78,
+        85,
+        51,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50584778,
+      "assetId": 253130
     },
     "50602950": {
       "name": "Álvaro Djaló",
@@ -1431,7 +1487,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 13750,
+      "price": 14250,
       "resourceId": 50611252,
       "assetId": 279604
     },

@@ -181,7 +181,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 850,
       "resourceId": 82968,
       "assetId": 82968
     },
@@ -257,7 +257,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1400,
       "resourceId": 200110,
       "assetId": 200110
     },
@@ -304,7 +304,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 210881,
       "assetId": 210881
     },
@@ -340,7 +340,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 800,
       "resourceId": 212419,
       "assetId": 212419
     },
@@ -374,7 +374,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 700,
       "resourceId": 221660,
       "assetId": 221660
     },
@@ -454,7 +454,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 750,
       "resourceId": 227174,
       "assetId": 227174
     },
@@ -497,7 +497,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 229880,
       "assetId": 229880
     },
@@ -533,7 +533,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1400,
       "resourceId": 231352,
       "assetId": 231352
     },
@@ -609,7 +609,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 241464,
       "assetId": 241464
     },
@@ -725,7 +725,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 257057,
       "assetId": 257057
     },
@@ -763,7 +763,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 259584,
       "assetId": 259584
     },
@@ -801,7 +801,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 264209,
       "assetId": 264209
     },
@@ -879,7 +879,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 273463,
       "assetId": 273463
     },
@@ -962,7 +962,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 900,
       "resourceId": 50406097,
       "assetId": 74449
     },
@@ -1115,7 +1115,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 34000,
+      "price": 32000,
       "resourceId": 50542529,
       "assetId": 210881
     },
@@ -1289,7 +1289,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 1100,
       "resourceId": 50584441,
       "assetId": 252793
     },
@@ -1326,7 +1326,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 1200,
       "resourceId": 50590845,
       "assetId": 259197
     },
@@ -1422,9 +1422,55 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 16000,
+      "price": 16250,
       "resourceId": 67368061,
       "assetId": 259197
+    },
+    "83969048": {
+      "name": "Alysson",
+      "cardName": "Alysson",
+      "originalVersionId": "3",
+      "clubId": 2,
+      "leagueId": 13,
+      "countryId": 54,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        22,
+        23,
+        25
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        135,
+        136,
+        137
+      ],
+      "attributes": [
+        87,
+        80,
+        78,
+        85,
+        46,
+        74
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 83969048,
+      "assetId": 82968
     },
     "84095738": {
       "name": "Leon Goretzka",
@@ -1564,7 +1610,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 12500,
       "resourceId": 151254141,
       "assetId": 259197
     }

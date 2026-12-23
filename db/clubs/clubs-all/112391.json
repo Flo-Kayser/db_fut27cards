@@ -39,7 +39,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 1400,
       "resourceId": 74436,
       "assetId": 74436
     },
@@ -77,7 +77,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 650,
       "resourceId": 74699,
       "assetId": 74699
     },
@@ -146,7 +146,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 4900,
+      "price": 0,
       "resourceId": 83303,
       "assetId": 83303
     },
@@ -220,7 +220,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 192984,
       "assetId": 192984
     },
@@ -338,7 +338,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 25000,
+      "price": 26000,
       "resourceId": 210411,
       "assetId": 210411
     },
@@ -378,7 +378,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 450,
       "resourceId": 210603,
       "assetId": 210603
     },
@@ -416,7 +416,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 800,
       "resourceId": 211395,
       "assetId": 211395
     },
@@ -532,7 +532,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 4000,
       "resourceId": 230801,
       "assetId": 230801
     },
@@ -668,7 +668,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 240638,
       "assetId": 240638
     },
@@ -707,7 +707,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 700,
       "resourceId": 241809,
       "assetId": 241809
     },
@@ -859,7 +859,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 600,
       "resourceId": 248836,
       "assetId": 248836
     },
@@ -905,7 +905,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 50500,
+      "price": 65000,
       "resourceId": 256688,
       "assetId": 256688
     },
@@ -943,7 +943,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 257842,
       "assetId": 257842
     },
@@ -1022,7 +1022,7 @@
         42
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 265407,
       "assetId": 265407
     },
@@ -1065,7 +1065,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 2500,
       "resourceId": 266797,
       "assetId": 266797
     },
@@ -1107,7 +1107,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 1400,
       "resourceId": 274913,
       "assetId": 274913
     },
@@ -1143,7 +1143,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 50411142,
       "assetId": 79494
     },
@@ -1217,7 +1217,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 50414874,
       "assetId": 83226
     },
@@ -1229,7 +1229,7 @@
       "leagueId": 350,
       "countryId": 83,
       "versionId": "33",
-      "rating": 88,
+      "rating": 89,
       "preferredFoot": "Right",
       "weakFoot": 4,
       "skillMoves": 4,
@@ -1245,6 +1245,7 @@
       "playStyles": [
         1,
         21,
+        29,
         4,
         6
       ],
@@ -1276,15 +1277,15 @@
         144
       ],
       "attributes": [
-        92,
-        87,
-        76,
+        93,
         88,
-        41,
-        86
+        77,
+        89,
+        42,
+        87
       ],
       "hasDynamicImage": true,
-      "price": 25500,
+      "price": 31250,
       "resourceId": 50566227,
       "assetId": 234579
     },
@@ -1381,7 +1382,7 @@
         50
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 50607219,
       "assetId": 275571
     },
@@ -1439,6 +1440,62 @@
       "price": 16000,
       "resourceId": 67349502,
       "assetId": 240638
+    },
+    "84120659": {
+      "name": "Julián Quiñones",
+      "cardName": "Quiñones",
+      "originalVersionId": "3",
+      "clubId": 112391,
+      "leagueId": 350,
+      "countryId": 83,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        21,
+        4,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        92,
+        85,
+        74,
+        84,
+        39,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 12750,
+      "resourceId": 84120659,
+      "assetId": 234579
     }
   }
 }

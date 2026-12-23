@@ -1,4 +1,47 @@
 {
   "clubName": "R. Valladolid CF",
-  "players": {}
+  "players": {
+    "50611330": {
+      "name": "Arnu",
+      "cardName": "Arnu",
+      "originalVersionId": "3",
+      "clubId": 462,
+      "leagueId": 54,
+      "countryId": 45,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        29,
+        5,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        83,
+        84,
+        71,
+        82,
+        46,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50611330,
+      "assetId": 279682
+    }
+  }
 }

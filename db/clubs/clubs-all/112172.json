@@ -265,7 +265,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 0,
+      "price": 10000,
       "resourceId": 83137,
       "assetId": 83137
     },
@@ -342,7 +342,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 204638,
       "assetId": 204638
     },
@@ -674,7 +674,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 257876,
       "assetId": 257876
     },
@@ -755,7 +755,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 850,
       "resourceId": 262042,
       "assetId": 262042
     },
@@ -966,7 +966,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 2800,
+      "price": 2600,
       "resourceId": 276216,
       "assetId": 276216
     },
@@ -1136,7 +1136,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 15500,
+      "price": 18000,
       "resourceId": 50403898,
       "assetId": 72250
     },
@@ -1216,7 +1216,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 27000,
+      "price": 21250,
       "resourceId": 50574527,
       "assetId": 242879
     },
@@ -1264,7 +1264,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 13750,
+      "price": 14500,
       "resourceId": 50593786,
       "assetId": 262138
     },
@@ -1565,7 +1565,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 50610461,
       "assetId": 278813
     },
@@ -1611,7 +1611,7 @@
         60
       ],
       "hasDynamicImage": true,
-      "price": 15500,
+      "price": 14500,
       "resourceId": 67341275,
       "assetId": 232411
     },
@@ -1668,7 +1668,7 @@
         67
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 19500,
       "resourceId": 67371727,
       "assetId": 262863
     },
@@ -1727,7 +1727,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 21250,
+      "price": 21750,
       "resourceId": 67381476,
       "assetId": 272612
     },
@@ -1768,6 +1768,53 @@
       "price": 250,
       "resourceId": 67385080,
       "assetId": 276216
+    },
+    "134450139": {
+      "name": "Christopher Nkunku",
+      "cardName": "Nkunku",
+      "originalVersionId": "3",
+      "clubId": 112172,
+      "leagueId": 19,
+      "countryId": 18,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        24,
+        6
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        84,
+        88,
+        85,
+        87,
+        48,
+        65
+      ],
+      "hasDynamicImage": true,
+      "price": 12750,
+      "resourceId": 134450139,
+      "assetId": 232411
     },
     "134480591": {
       "name": "Antonio Nusa",
@@ -1823,7 +1870,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 294000,
+      "price": 309000,
       "resourceId": 134480591,
       "assetId": 262863
     }

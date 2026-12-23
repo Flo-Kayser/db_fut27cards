@@ -47,7 +47,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "price": 15000,
+      "price": 14000,
       "resourceId": 50411180,
       "assetId": 79532
     },
@@ -59,7 +59,7 @@
       "leagueId": 2218,
       "countryId": 18,
       "versionId": "33",
-      "rating": 88,
+      "rating": 89,
       "preferredFoot": "Right",
       "weakFoot": 4,
       "skillMoves": 4,
@@ -107,17 +107,66 @@
         144
       ],
       "attributes": [
-        90,
-        88,
-        84,
-        88,
-        60,
-        80
+        91,
+        89,
+        85,
+        89,
+        61,
+        81
       ],
       "hasDynamicImage": true,
-      "price": 19250,
+      "price": 24000,
       "resourceId": 50577345,
       "assetId": 245697
+    },
+    "50608510": {
+      "name": "Kaja Korošec",
+      "cardName": "Korošec",
+      "originalVersionId": "3",
+      "clubId": 116035,
+      "leagueId": 2218,
+      "countryId": 44,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        10,
+        16,
+        19,
+        24
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        77,
+        82,
+        78,
+        82,
+        80,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50608510,
+      "assetId": 276862
     }
   }
 }

@@ -31,7 +31,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 1100,
       "resourceId": 70824,
       "assetId": 70824
     },
@@ -71,7 +71,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 70994,
       "assetId": 70994
     },
@@ -156,7 +156,7 @@
         86
       ],
       "hasDynamicImage": false,
-      "price": 6300,
+      "price": 5500,
       "resourceId": 212831,
       "assetId": 212831
     },
@@ -190,7 +190,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 2300,
       "resourceId": 222514,
       "assetId": 222514
     },
@@ -231,7 +231,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 950,
       "resourceId": 225100,
       "assetId": 225100
     },
@@ -306,52 +306,9 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 850,
       "resourceId": 232487,
       "assetId": 232487
-    },
-    "242516": {
-      "name": "Cody Gakpo",
-      "cardName": "Gakpo",
-      "originalVersionId": "0",
-      "clubId": 9,
-      "leagueId": 13,
-      "countryId": 34,
-      "versionId": "2002",
-      "rating": 82,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW",
-        "ST"
-      ],
-      "playStyles": [
-        0,
-        12,
-        24
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        27,
-        30,
-        39,
-        42
-      ],
-      "attributes": [
-        77,
-        83,
-        80,
-        81,
-        47,
-        74
-      ],
-      "hasDynamicImage": false,
-      "price": 750,
-      "resourceId": 242516,
-      "assetId": 242516
     },
     "253149": {
       "name": "Jeremie Frimpong",
@@ -425,7 +382,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 850,
       "resourceId": 253428,
       "assetId": 253428
     },
@@ -465,7 +422,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 2000,
+      "price": 1800,
       "resourceId": 257289,
       "assetId": 257289
     },
@@ -501,7 +458,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 800,
       "resourceId": 262621,
       "assetId": 262621
     },
@@ -537,7 +494,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 264298,
       "assetId": 264298
     },
@@ -609,7 +566,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 600,
       "resourceId": 271977,
       "assetId": 271977
     },
@@ -646,7 +603,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 15750,
+      "price": 12250,
       "resourceId": 278903,
       "assetId": 278903
     },
@@ -703,7 +660,7 @@
         63
       ],
       "hasDynamicImage": true,
-      "price": 269000,
+      "price": 271000,
       "resourceId": 50412024,
       "assetId": 80376
     },
@@ -750,7 +707,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 135000,
+      "price": 136000,
       "resourceId": 50535024,
       "assetId": 203376
     },
@@ -871,7 +828,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 292000,
+      "price": 290000,
       "resourceId": 50568420,
       "assetId": 236772
     },
@@ -921,9 +878,62 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 82500,
+      "price": 84000,
       "resourceId": 50571485,
       "assetId": 239837
+    },
+    "50574164": {
+      "name": "Cody Gakpo",
+      "cardName": "Gakpo",
+      "originalVersionId": "3",
+      "clubId": 9,
+      "leagueId": 13,
+      "countryId": 34,
+      "versionId": "3",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        12,
+        24,
+        7
+      ],
+      "playStylesPlus": [
+        20
+      ],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        83,
+        87,
+        84,
+        86,
+        51,
+        80
+      ],
+      "hasDynamicImage": true,
+      "price": 13750,
+      "resourceId": 50574164,
+      "assetId": 242516
     },
     "50577752": {
       "name": "Ryan Gravenberch",
@@ -972,7 +982,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 74500,
+      "price": 77000,
       "resourceId": 50577752,
       "assetId": 246104
     },
@@ -995,6 +1005,7 @@
       ],
       "playStyles": [
         14,
+        17,
         18,
         19,
         28,
@@ -1069,7 +1080,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 24500,
+      "price": 26000,
       "resourceId": 50592556,
       "assetId": 260908
     },
@@ -1118,7 +1129,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 83000,
+      "price": 43750,
       "resourceId": 50609940,
       "assetId": 278292
     },
@@ -1172,7 +1183,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 180000,
+      "price": 175000,
       "resourceId": 50610776,
       "assetId": 279128
     },
@@ -1216,7 +1227,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 182000,
+      "price": 197000,
       "resourceId": 84119811,
       "assetId": 233731
     },
@@ -1284,7 +1295,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 251000,
+      "price": 219000,
       "resourceId": 100927948,
       "assetId": 264652
     },
@@ -1344,7 +1355,7 @@
         68
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 56800,
+      "sbcPrice": 50200,
       "price": 0,
       "resourceId": 117697142,
       "assetId": 256630

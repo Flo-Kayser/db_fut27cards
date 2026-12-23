@@ -32,7 +32,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 74606,
       "assetId": 74606
     },
@@ -354,7 +354,7 @@
         83
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 250,
       "resourceId": 193794,
       "assetId": 193794
     },
@@ -706,7 +706,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 300,
       "resourceId": 269639,
       "assetId": 269639
     },
@@ -781,7 +781,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 14000,
+      "price": 14750,
       "resourceId": 50406346,
       "assetId": 74698
     },
@@ -876,6 +876,8 @@
       "skillMoves": 3,
       "preferredPosition": "ST",
       "possiblePositions": [
+        "LM",
+        "LW",
         "ST"
       ],
       "playStyles": [
@@ -889,6 +891,13 @@
         29
       ],
       "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140,
         141,
         142,
         143,
@@ -1028,7 +1037,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 200,
       "resourceId": 50600270,
       "assetId": 268622
     },
@@ -1067,7 +1076,7 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 250,
       "resourceId": 50604373,
       "assetId": 272725
     },
@@ -1110,7 +1119,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 19800,
+      "sbcPrice": 17600,
       "price": 0,
       "resourceId": 117515210,
       "assetId": 74698

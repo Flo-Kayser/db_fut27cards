@@ -216,7 +216,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 199833,
       "assetId": 199833
     },
@@ -293,7 +293,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 200,
       "resourceId": 228279,
       "assetId": 228279
     },
@@ -491,7 +491,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 259563,
       "assetId": 259563
     },
@@ -802,43 +802,6 @@
       "resourceId": 277542,
       "assetId": 277542
     },
-    "277968": {
-      "name": "Daouda Weidmann",
-      "cardName": "Weidmann",
-      "originalVersionId": "0",
-      "clubId": 1908,
-      "leagueId": 10,
-      "countryId": 18,
-      "versionId": "2001",
-      "rating": 65,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        14,
-        18,
-        19
-      ],
-      "attributes": [
-        70,
-        57,
-        65,
-        67,
-        58,
-        53
-      ],
-      "hasDynamicImage": false,
-      "price": 400,
-      "resourceId": 277968,
-      "assetId": 277968
-    },
     "50504652": {
       "name": "Michał Rosiak",
       "cardName": "Rosiak",
@@ -912,7 +875,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 27250,
+      "price": 25500,
       "resourceId": 50555337,
       "assetId": 223689
     },
@@ -982,6 +945,55 @@
       "price": 11500,
       "resourceId": 50607066,
       "assetId": 275418
+    },
+    "50609616": {
+      "name": "Daouda Weidmann",
+      "cardName": "Weidmann",
+      "originalVersionId": "3",
+      "clubId": 1908,
+      "leagueId": 10,
+      "countryId": 18,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        11,
+        16,
+        2,
+        24
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        83,
+        75,
+        83,
+        84,
+        76,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 13000,
+      "resourceId": 50609616,
+      "assetId": 277968
     }
   }
 }
