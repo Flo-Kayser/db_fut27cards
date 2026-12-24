@@ -7,12 +7,13 @@
     "leagueId": 54,
     "countryId": 45,
     "versionId": "62",
-    "rating": 73,
+    "rating": 74,
     "preferredFoot": "Right",
     "weakFoot": 3,
     "skillMoves": 2,
     "preferredPosition": "CM",
     "possiblePositions": [
+      "CAM",
       "CDM",
       "CM"
     ],
@@ -32,18 +33,22 @@
       120,
       121,
       122,
+      131,
+      132,
+      133,
+      134,
       149
     ],
     "attributes": [
+      76,
+      66,
+      72,
       75,
-      65,
-      71,
-      74,
-      67,
-      71
+      68,
+      72
     ],
     "hasDynamicImage": true,
-    "price": 5600,
+    "price": 6200,
     "resourceId": 50415165,
     "assetId": 83517
   },
@@ -84,7 +89,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 16000,
     "resourceId": 50603189,
     "assetId": 271541
   },
@@ -142,7 +147,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 8100,
+    "price": 9900,
     "resourceId": 50610904,
     "assetId": 279256
   },
@@ -184,7 +189,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 12000,
     "resourceId": 50611330,
     "assetId": 279682
   }

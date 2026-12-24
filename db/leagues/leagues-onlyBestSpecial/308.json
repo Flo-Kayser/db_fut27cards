@@ -38,7 +38,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 68500,
+    "price": 63000,
     "resourceId": 3622,
     "assetId": 3622
   },
@@ -252,7 +252,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 15250,
     "resourceId": 50418776,
     "assetId": 87128
   },
@@ -312,7 +312,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 397000,
+    "price": 409000,
     "resourceId": 50521010,
     "assetId": 189362
   },
@@ -366,7 +366,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14250,
     "resourceId": 50557344,
     "assetId": 225696
   },
@@ -452,7 +452,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 13000,
     "resourceId": 50566225,
     "assetId": 234577
   },
@@ -505,7 +505,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 22750,
+    "price": 23750,
     "resourceId": 50566782,
     "assetId": 235134
   },
@@ -560,7 +560,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 73500,
+    "price": 68500,
     "resourceId": 50570544,
     "assetId": 238896
   },
@@ -614,7 +614,7 @@
       92
     ],
     "hasDynamicImage": true,
-    "price": 21000,
+    "price": 18750,
     "resourceId": 50578820,
     "assetId": 247172
   },
@@ -714,7 +714,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 14750,
     "resourceId": 50584577,
     "assetId": 252929
   },
@@ -726,7 +726,7 @@
     "leagueId": 308,
     "countryId": 60,
     "versionId": "33",
-    "rating": 87,
+    "rating": 88,
     "preferredFoot": "Left",
     "weakFoot": 3,
     "skillMoves": 4,
@@ -738,6 +738,7 @@
     ],
     "playStyles": [
       12,
+      14,
       19,
       2,
       20,
@@ -762,12 +763,12 @@
       147
     ],
     "attributes": [
-      91,
-      81,
-      84,
-      87,
-      78,
-      82
+      92,
+      82,
+      85,
+      88,
+      79,
+      83
     ],
     "hasDynamicImage": true,
     "price": 12000,
@@ -819,7 +820,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 12000,
     "resourceId": 50590377,
     "assetId": 258729
   },
@@ -868,7 +869,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 12500,
+    "price": 11750,
     "resourceId": 50597341,
     "assetId": 265693
   },
@@ -880,7 +881,7 @@
     "leagueId": 308,
     "countryId": 195,
     "versionId": "33",
-    "rating": 86,
+    "rating": 87,
     "preferredFoot": "Right",
     "weakFoot": 3,
     "skillMoves": 4,
@@ -896,6 +897,7 @@
       2,
       20,
       21,
+      23,
       25,
       3
     ],
@@ -921,12 +923,12 @@
       144
     ],
     "attributes": [
-      95,
-      83,
-      82,
+      96,
       84,
-      50,
-      83
+      83,
+      85,
+      51,
+      84
     ],
     "hasDynamicImage": true,
     "sbcPrice": 21100,
@@ -955,6 +957,7 @@
       "ST"
     ],
     "playStyles": [
+      0,
       20,
       23,
       3,
@@ -992,7 +995,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 18500,
+    "price": 18000,
     "resourceId": 50602780,
     "assetId": 271132
   },
@@ -1093,7 +1096,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 22750,
+    "price": 21000,
     "resourceId": 50608900,
     "assetId": 277252
   },
@@ -1135,7 +1138,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 12750,
     "resourceId": 50609229,
     "assetId": 277581
   },
@@ -1252,7 +1255,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 11500,
     "resourceId": 50611417,
     "assetId": 279769
   },
@@ -1264,14 +1267,15 @@
     "leagueId": 308,
     "countryId": 54,
     "versionId": "62",
-    "rating": 72,
+    "rating": 73,
     "preferredFoot": "Left",
     "weakFoot": 3,
     "skillMoves": 3,
     "preferredPosition": "LB",
     "possiblePositions": [
       "LB",
-      "LM"
+      "LM",
+      "RB"
     ],
     "playStyles": [
       16,
@@ -1280,6 +1284,10 @@
     ],
     "playStylesPlus": [],
     "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
       107,
       108,
       109,
@@ -1288,18 +1296,19 @@
       128,
       129,
       130,
+      146,
       147
     ],
     "attributes": [
-      83,
-      48,
-      68,
-      72,
-      70,
-      70
+      84,
+      49,
+      69,
+      73,
+      71,
+      71
     ],
     "hasDynamicImage": true,
-    "price": 10000,
+    "price": 14000,
     "resourceId": 67192245,
     "assetId": 83381
   },
@@ -1405,7 +1414,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 16750,
     "resourceId": 67356819,
     "assetId": 247955
   },
@@ -1460,7 +1469,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 13000,
     "resourceId": 67360241,
     "assetId": 251377
   },
@@ -1523,7 +1532,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 169000,
+    "price": 166000,
     "resourceId": 83906855,
     "assetId": 20775
   }

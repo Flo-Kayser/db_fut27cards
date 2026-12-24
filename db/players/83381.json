@@ -28,7 +28,7 @@
       62
     ],
     "hasDynamicImage": false,
-    "price": 800,
+    "price": 600,
     "resourceId": 50415029,
     "assetId": 83381,
     "originalVersionId": 0
@@ -38,14 +38,15 @@
     "leagueId": 308,
     "countryId": 54,
     "versionId": "62",
-    "rating": 72,
+    "rating": 73,
     "preferredFoot": "Left",
     "weakFoot": 3,
     "skillMoves": 3,
     "preferredPosition": "LB",
     "possiblePositions": [
       "LB",
-      "LM"
+      "LM",
+      "RB"
     ],
     "playStyles": [
       16,
@@ -54,6 +55,10 @@
     ],
     "playStylesPlus": [],
     "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
       107,
       108,
       109,
@@ -62,18 +67,19 @@
       128,
       129,
       130,
+      146,
       147
     ],
     "attributes": [
-      83,
-      48,
-      68,
-      72,
-      70,
-      70
+      84,
+      49,
+      69,
+      73,
+      71,
+      71
     ],
     "hasDynamicImage": true,
-    "price": 10000,
+    "price": 14000,
     "resourceId": 67192245,
     "assetId": 83381,
     "originalVersionId": 62

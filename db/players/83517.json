@@ -37,12 +37,13 @@
     "leagueId": 54,
     "countryId": 45,
     "versionId": "62",
-    "rating": 73,
+    "rating": 74,
     "preferredFoot": "Right",
     "weakFoot": 3,
     "skillMoves": 2,
     "preferredPosition": "CM",
     "possiblePositions": [
+      "CAM",
       "CDM",
       "CM"
     ],
@@ -62,18 +63,22 @@
       120,
       121,
       122,
+      131,
+      132,
+      133,
+      134,
       149
     ],
     "attributes": [
+      76,
+      66,
+      72,
       75,
-      65,
-      71,
-      74,
-      67,
-      71
+      68,
+      72
     ],
     "hasDynamicImage": true,
-    "price": 5600,
+    "price": 6200,
     "resourceId": 50415165,
     "assetId": 83517,
     "originalVersionId": 62
