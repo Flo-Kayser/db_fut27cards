@@ -38,10 +38,108 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 22500,
+    "price": 19250,
     "resourceId": 275049,
     "assetId": 275049,
     "originalVersionId": 72
+  },
+  "84161129": {
+    "clubId": 114605,
+    "leagueId": 16,
+    "countryId": 60,
+    "versionId": "70",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      11,
+      22,
+      3,
+      4,
+      8
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      89,
+      84,
+      91,
+      46,
+      74
+    ],
+    "hasDynamicImage": true,
+    "price": 75500,
+    "resourceId": 84161129,
+    "assetId": 275049,
+    "originalVersionId": 70
+  },
+  "100938345": {
+    "clubId": 114605,
+    "leagueId": 353,
+    "countryId": 60,
+    "versionId": "70",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      20,
+      3,
+      4,
+      5,
+      8
+    ],
+    "playStylesPlus": [
+      22
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      90,
+      86,
+      81,
+      89,
+      42,
+      80
+    ],
+    "hasDynamicImage": true,
+    "price": 25250,
+    "resourceId": 100938345,
+    "assetId": 275049,
+    "originalVersionId": 70
   },
   "cardName": "Francescoli",
   "name": "Enzo Francescoli"

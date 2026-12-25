@@ -152,48 +152,6 @@
       "resourceId": 219715,
       "assetId": 219715
     },
-    "224232": {
-      "name": "Nicolò Barella",
-      "cardName": "Barella",
-      "originalVersionId": "0",
-      "clubId": 131682,
-      "leagueId": 31,
-      "countryId": 27,
-      "versionId": "2002",
-      "rating": 87,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        10,
-        11,
-        24,
-        26,
-        9
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        49,
-        118
-      ],
-      "attributes": [
-        77,
-        78,
-        84,
-        86,
-        81,
-        72
-      ],
-      "hasDynamicImage": false,
-      "price": 4100,
-      "resourceId": 224232,
-      "assetId": 224232
-    },
     "224987": {
       "name": "Ivan Provedel",
       "cardName": "Provedel",
@@ -457,9 +415,64 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 850,
       "resourceId": 278318,
       "assetId": 278318
+    },
+    "50555880": {
+      "name": "Nicolò Barella",
+      "cardName": "Barella",
+      "originalVersionId": "117",
+      "clubId": 131682,
+      "leagueId": 31,
+      "countryId": 27,
+      "versionId": "117",
+      "rating": 89,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 4,
+      "preferredPosition": "CM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        0,
+        10,
+        11,
+        12,
+        13,
+        24,
+        9
+      ],
+      "playStylesPlus": [
+        8
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        84,
+        87,
+        91,
+        89,
+        83,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 88000,
+      "resourceId": 50555880,
+      "assetId": 224232
     },
     "50557916": {
       "name": "Federico Dimarco",
@@ -507,7 +520,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 12500,
+      "price": 11750,
       "resourceId": 50557916,
       "assetId": 226268
     },
@@ -564,7 +577,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 26250,
+      "price": 25500,
       "resourceId": 50563126,
       "assetId": 231478
     },
@@ -672,7 +685,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 25250,
+      "price": 19250,
       "resourceId": 50574082,
       "assetId": 242434
     },
@@ -816,7 +829,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 15750,
+      "price": 15000,
       "resourceId": 50591213,
       "assetId": 259565
     },
@@ -926,7 +939,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 37000,
+      "price": 25750,
       "resourceId": 50608975,
       "assetId": 277327
     },
@@ -983,7 +996,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 12500,
       "resourceId": 67316992,
       "assetId": 208128
     },
@@ -1029,7 +1042,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 67500,
+      "price": 53000,
       "resourceId": 67346247,
       "assetId": 237383
     },
@@ -1073,7 +1086,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 16250,
+      "price": 14000,
       "resourceId": 84114173,
       "assetId": 228093
     }

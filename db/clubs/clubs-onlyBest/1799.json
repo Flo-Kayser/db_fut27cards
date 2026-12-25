@@ -76,7 +76,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 2100,
       "resourceId": 74133,
       "assetId": 74133
     },
@@ -148,7 +148,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 2300,
       "resourceId": 203824,
       "assetId": 203824
     },
@@ -184,7 +184,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 650,
       "resourceId": 206516,
       "assetId": 206516
     },
@@ -225,7 +225,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 700,
       "resourceId": 213991,
       "assetId": 213991
     },
@@ -338,7 +338,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 900,
       "resourceId": 232938,
       "assetId": 232938
     },
@@ -489,7 +489,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 2300,
+      "price": 700,
       "resourceId": 236988,
       "assetId": 236988
     },
@@ -524,7 +524,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 750,
       "resourceId": 238756,
       "assetId": 238756
     },
@@ -603,7 +603,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 2100,
+      "price": 850,
       "resourceId": 242619,
       "assetId": 242619
     },
@@ -645,7 +645,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 2800,
+      "price": 1300,
       "resourceId": 243282,
       "assetId": 243282
     },
@@ -756,7 +756,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 5000,
       "resourceId": 258490,
       "assetId": 258490
     },
@@ -961,7 +961,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 850,
       "resourceId": 278875,
       "assetId": 278875
     },
@@ -998,7 +998,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 1300,
       "resourceId": 50406131,
       "assetId": 74483
     },
@@ -1036,47 +1036,9 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 750,
       "resourceId": 50561590,
       "assetId": 229942
-    },
-    "50561632": {
-      "name": "Ben Chilwell",
-      "cardName": "Chilwell",
-      "originalVersionId": "0",
-      "clubId": 1799,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 77,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "LB",
-      "possiblePositions": [
-        "LB",
-        "LM"
-      ],
-      "playStyles": [
-        14
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        9,
-        28
-      ],
-      "attributes": [
-        68,
-        60,
-        77,
-        74,
-        76,
-        69
-      ],
-      "hasDynamicImage": false,
-      "price": 1000,
-      "resourceId": 50561632,
-      "assetId": 229984
     },
     "50590888": {
       "name": "Adam Wharton",
@@ -1137,7 +1099,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 12250,
       "resourceId": 50590888,
       "assetId": 259240
     },
@@ -1183,9 +1145,60 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 1400,
       "resourceId": 50609660,
       "assetId": 278012
+    },
+    "67338848": {
+      "name": "Ben Chilwell",
+      "cardName": "Chilwell",
+      "originalVersionId": "59",
+      "clubId": 1799,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "59",
+      "rating": 87,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "LB",
+      "possiblePositions": [
+        "LB",
+        "LM"
+      ],
+      "playStyles": [
+        10,
+        12,
+        13,
+        15,
+        28
+      ],
+      "playStylesPlus": [
+        14
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        127,
+        128,
+        129,
+        130,
+        147
+      ],
+      "attributes": [
+        88,
+        70,
+        87,
+        84,
+        87,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 67338848,
+      "assetId": 229984
     },
     "67360670": {
       "name": "Quinten Timber",
@@ -1237,7 +1250,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 130000,
+      "price": 145000,
       "resourceId": 67360670,
       "assetId": 251806
     }

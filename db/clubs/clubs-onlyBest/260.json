@@ -69,7 +69,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 6700,
+      "price": 0,
       "resourceId": 73318,
       "assetId": 73318
     },
@@ -260,7 +260,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 228961,
       "assetId": 228961
     },
@@ -605,46 +605,6 @@
       "resourceId": 264270,
       "assetId": 264270
     },
-    "264490": {
-      "name": "Noel",
-      "cardName": "Noel",
-      "originalVersionId": "0",
-      "clubId": 260,
-      "leagueId": 54,
-      "countryId": 45,
-      "versionId": "2001",
-      "rating": 65,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW",
-        "RM",
-        "ST"
-      ],
-      "playStyles": [
-        20
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        27,
-        38
-      ],
-      "attributes": [
-        81,
-        61,
-        55,
-        68,
-        28,
-        54
-      ],
-      "hasDynamicImage": false,
-      "price": 350,
-      "resourceId": 264490,
-      "assetId": 264490
-    },
     "270855": {
       "name": "Roko Jureškin",
       "cardName": "Jureškin",
@@ -716,7 +676,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 1100,
       "resourceId": 272469,
       "assetId": 272469
     },
@@ -936,6 +896,65 @@
       "price": 200,
       "resourceId": 50404883,
       "assetId": 73235
+    },
+    "50596138": {
+      "name": "Noel",
+      "cardName": "Noel",
+      "originalVersionId": "59",
+      "clubId": 260,
+      "leagueId": 54,
+      "countryId": 45,
+      "versionId": "59",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        20,
+        24,
+        7,
+        9
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        93,
+        84,
+        79,
+        86,
+        50,
+        75
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50596138,
+      "assetId": 264490
     },
     "50604117": {
       "name": "Alassan",

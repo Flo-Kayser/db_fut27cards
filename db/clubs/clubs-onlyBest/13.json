@@ -226,48 +226,6 @@
       "resourceId": 77152,
       "assetId": 77152
     },
-    "198032": {
-      "name": "Dan Burn",
-      "cardName": "Burn",
-      "originalVersionId": "0",
-      "clubId": 13,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "CB",
-      "possiblePositions": [
-        "CB",
-        "LB"
-      ],
-      "playStyles": [
-        27,
-        28,
-        4
-      ],
-      "playStylesPlus": [
-        19
-      ],
-      "rolesPlus": [
-        7,
-        11
-      ],
-      "attributes": [
-        42,
-        36,
-        66,
-        63,
-        79,
-        84
-      ],
-      "hasDynamicImage": false,
-      "price": 700,
-      "resourceId": 198032,
-      "assetId": 198032
-    },
     "198039": {
       "name": "Mark Gillespie",
       "cardName": "Gillespie",
@@ -336,7 +294,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 2700,
+      "price": 650,
       "resourceId": 203841,
       "assetId": 203841
     },
@@ -525,7 +483,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 850,
       "resourceId": 237329,
       "assetId": 237329
     },
@@ -678,7 +636,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 700,
       "resourceId": 257345,
       "assetId": 257345
     },
@@ -753,7 +711,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 650,
       "resourceId": 258936,
       "assetId": 258936
     },
@@ -863,9 +821,72 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 4000,
+      "price": 5000,
       "resourceId": 278210,
       "assetId": 278210
+    },
+    "50529680": {
+      "name": "Dan Burn",
+      "cardName": "Burn",
+      "originalVersionId": "117",
+      "clubId": 13,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "117",
+      "rating": 88,
+      "preferredFoot": "Left",
+      "weakFoot": 5,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "CB",
+        "LB",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        1,
+        19,
+        2,
+        29,
+        6,
+        7
+      ],
+      "playStylesPlus": [
+        4
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144,
+        147,
+        148
+      ],
+      "attributes": [
+        87,
+        90,
+        80,
+        81,
+        82,
+        88
+      ],
+      "hasDynamicImage": true,
+      "price": 56000,
+      "resourceId": 50529680,
+      "assetId": 198032
     },
     "50586717": {
       "name": "Nico González",
@@ -944,7 +965,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 30250,
+      "price": 19750,
       "resourceId": 50597775,
       "assetId": 266127
     },
@@ -1058,7 +1079,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 13250,
+      "price": 11250,
       "resourceId": 67343606,
       "assetId": 234742
     },
@@ -1111,7 +1132,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 15000,
+      "price": 14500,
       "resourceId": 67384912,
       "assetId": 276048
     }

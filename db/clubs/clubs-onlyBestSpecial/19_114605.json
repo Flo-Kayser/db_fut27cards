@@ -37,7 +37,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 75500,
+    "price": 57500,
     "resourceId": 5454,
     "assetId": 5454,
     "name": "Bixente Lizarazu",
@@ -84,7 +84,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 13500,
+    "price": 11750,
     "resourceId": 8473,
     "assetId": 8473,
     "name": "Tomáš Rosický",
@@ -229,7 +229,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 139000,
+    "price": 105000,
     "resourceId": 28765,
     "assetId": 28765,
     "name": "Zé Roberto",
@@ -239,45 +239,66 @@
     "clubId": 114605,
     "leagueId": 19,
     "countryId": 21,
-    "versionId": "72",
-    "rating": 86,
+    "versionId": "67",
+    "rating": 89,
     "preferredFoot": "Right",
     "weakFoot": 4,
     "skillMoves": 4,
-    "preferredPosition": "RM",
+    "preferredPosition": "ST",
     "possiblePositions": [
       "CAM",
       "LM",
       "LW",
       "RM",
-      "RW"
+      "RW",
+      "ST"
     ],
     "playStyles": [
+      0,
       12,
+      20,
       21,
-      6
-    ],
-    "playStylesPlus": [
       25
     ],
+    "playStylesPlus": [
+      6
+    ],
     "rolesPlus": [
-      26,
-      30,
-      33,
       123,
-      135
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
     ],
     "attributes": [
-      93,
-      81,
-      80,
+      95,
       87,
-      39,
-      74
+      83,
+      89,
+      42,
+      77
     ],
-    "hasDynamicImage": false,
-    "price": 30250,
-    "resourceId": 81644,
+    "hasDynamicImage": true,
+    "sbcPrice": 75900,
+    "price": 0,
+    "resourceId": 83967724,
     "assetId": 81644,
     "name": "Uli Hoeneß",
     "cardName": "Hoeneß"
@@ -318,7 +339,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 15000,
+    "price": 12250,
     "resourceId": 150418,
     "assetId": 150418,
     "name": "Mario Gomez",
@@ -361,7 +382,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 73500,
+    "price": 46000,
     "resourceId": 166676,
     "assetId": 166676,
     "name": "Rudi Völler",
@@ -410,7 +431,7 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 232000,
+    "price": 217000,
     "resourceId": 84067863,
     "assetId": 181783,
     "name": "Mario Mandžukić",
@@ -452,7 +473,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 52000,
+    "price": 31750,
     "resourceId": 261593,
     "assetId": 261593,
     "name": "Jürgen Kohler",

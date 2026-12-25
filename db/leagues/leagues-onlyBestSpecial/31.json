@@ -41,7 +41,7 @@
     ],
     "hasDynamicImage": false,
     "sbcPrice": 216900,
-    "price": 20750,
+    "price": 14250,
     "resourceId": 1025,
     "assetId": 1025
   },
@@ -83,7 +83,7 @@
       87
     ],
     "hasDynamicImage": false,
-    "price": 198000,
+    "price": 141000,
     "resourceId": 16619,
     "assetId": 16619
   },
@@ -129,7 +129,7 @@
       87
     ],
     "hasDynamicImage": false,
-    "price": 96000,
+    "price": 72000,
     "resourceId": 53302,
     "assetId": 53302
   },
@@ -176,7 +176,7 @@
       70
     ],
     "hasDynamicImage": false,
-    "price": 377000,
+    "price": 364000,
     "resourceId": 120274,
     "assetId": 120274
   },
@@ -218,7 +218,7 @@
       85
     ],
     "hasDynamicImage": false,
-    "price": 75500,
+    "price": 61500,
     "resourceId": 137186,
     "assetId": 137186
   },
@@ -264,7 +264,7 @@
       81
     ],
     "hasDynamicImage": false,
-    "price": 32250,
+    "price": 20500,
     "resourceId": 138123,
     "assetId": 138123
   },
@@ -310,7 +310,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 63500,
+    "price": 40750,
     "resourceId": 173210,
     "assetId": 173210
   },
@@ -352,7 +352,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 13500,
+    "price": 11750,
     "resourceId": 215732,
     "assetId": 215732
   },
@@ -394,7 +394,7 @@
       79
     ],
     "hasDynamicImage": false,
-    "price": 19250,
+    "price": 16750,
     "resourceId": 233700,
     "assetId": 233700
   },
@@ -436,7 +436,7 @@
       67
     ],
     "hasDynamicImage": false,
-    "price": 15000,
+    "price": 12500,
     "resourceId": 242625,
     "assetId": 242625
   },
@@ -479,7 +479,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 16250,
+    "price": 13750,
     "resourceId": 262271,
     "assetId": 262271
   },
@@ -529,7 +529,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 50000,
+    "price": 32250,
     "resourceId": 274750,
     "assetId": 274750
   },
@@ -574,7 +574,7 @@
       89
     ],
     "hasDynamicImage": false,
-    "price": 62000,
+    "price": 46000,
     "resourceId": 274966,
     "assetId": 274966
   },
@@ -615,7 +615,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 48750,
+    "price": 35250,
     "resourceId": 50402614,
     "assetId": 70966
   },
@@ -657,7 +657,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 11750,
     "resourceId": 50403985,
     "assetId": 72337
   },
@@ -902,7 +902,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 90000,
+    "price": 64500,
     "resourceId": 50500699,
     "assetId": 169051
   },
@@ -959,7 +959,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 64500,
+    "price": 42750,
     "resourceId": 50502381,
     "assetId": 170733
   },
@@ -1017,7 +1017,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 121000,
+    "price": 107000,
     "resourceId": 50511823,
     "assetId": 180175
   },
@@ -1062,7 +1062,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 13500,
     "resourceId": 50518275,
     "assetId": 186627
   },
@@ -1106,7 +1106,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 80500,
+    "price": 58000,
     "resourceId": 50520076,
     "assetId": 188428
   },
@@ -1147,9 +1147,69 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 11250,
     "resourceId": 50521556,
     "assetId": 189908
+  },
+  "50522461": {
+    "name": "Stephan El Shaarawy",
+    "cardName": "El Shaarawy",
+    "originalVersionId": "59",
+    "clubId": 110556,
+    "leagueId": 31,
+    "countryId": 27,
+    "versionId": "59",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 5,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      13,
+      20,
+      25
+    ],
+    "playStylesPlus": [
+      23
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      85,
+      85,
+      88,
+      60,
+      70
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 7500,
+    "price": 0,
+    "resourceId": 50522461,
+    "assetId": 190813
   },
   "50522850": {
     "name": "Nemanja Matić",
@@ -1249,7 +1309,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 13500,
     "resourceId": 50524633,
     "assetId": 192985
   },
@@ -1377,63 +1437,9 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 18250,
+    "price": 15250,
     "resourceId": 50536198,
     "assetId": 204550
-  },
-  "50541656": {
-    "name": "Adrien Rabiot",
-    "cardName": "Rabiot",
-    "originalVersionId": "3",
-    "clubId": 131681,
-    "leagueId": 31,
-    "countryId": 18,
-    "versionId": "3",
-    "rating": 86,
-    "preferredFoot": "Left",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "CDM",
-      "CM"
-    ],
-    "playStyles": [
-      16,
-      17,
-      24,
-      9
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      114,
-      115,
-      116,
-      117,
-      118,
-      119,
-      120,
-      121,
-      122,
-      131,
-      132,
-      133,
-      134,
-      149
-    ],
-    "attributes": [
-      82,
-      80,
-      83,
-      83,
-      80,
-      86
-    ],
-    "hasDynamicImage": true,
-    "price": 16000,
-    "resourceId": 50541656,
-    "assetId": 210008
   },
   "50542583": {
     "name": "Domenico Berardi",
@@ -1480,7 +1486,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 12750,
     "resourceId": 50542583,
     "assetId": 210935
   },
@@ -1628,9 +1634,64 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 11750,
     "resourceId": 50552150,
     "assetId": 220502
+  },
+  "50555880": {
+    "name": "Nicolò Barella",
+    "cardName": "Barella",
+    "originalVersionId": "117",
+    "clubId": 131682,
+    "leagueId": 31,
+    "countryId": 27,
+    "versionId": "117",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CAM",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      0,
+      10,
+      11,
+      12,
+      13,
+      24,
+      9
+    ],
+    "playStylesPlus": [
+      8
+    ],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      84,
+      87,
+      91,
+      89,
+      83,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 88000,
+    "resourceId": 50555880,
+    "assetId": 224232
   },
   "50557916": {
     "name": "Federico Dimarco",
@@ -1678,7 +1739,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 12500,
+    "price": 11750,
     "resourceId": 50557916,
     "assetId": 226268
   },
@@ -1727,7 +1788,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 12000,
     "resourceId": 50558884,
     "assetId": 227236
   },
@@ -1836,7 +1897,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 58000,
+    "price": 85000,
     "resourceId": 50561316,
     "assetId": 229668
   },
@@ -1893,7 +1954,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 26250,
+    "price": 25500,
     "resourceId": 50563126,
     "assetId": 231478
   },
@@ -1936,7 +1997,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 72500,
+    "price": 52500,
     "resourceId": 50564404,
     "assetId": 232756
   },
@@ -1992,7 +2053,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 64500,
+    "price": 53000,
     "resourceId": 50568886,
     "assetId": 237238
   },
@@ -2057,7 +2118,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 12000,
+    "price": 11250,
     "resourceId": 50569327,
     "assetId": 237679
   },
@@ -2121,7 +2182,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 13250,
     "resourceId": 50570392,
     "assetId": 238744
   },
@@ -2215,7 +2276,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 111800,
+    "sbcPrice": 50600,
     "price": 0,
     "resourceId": 50571228,
     "assetId": 239580
@@ -2427,7 +2488,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 25250,
+    "price": 19250,
     "resourceId": 50574082,
     "assetId": 242434
   },
@@ -2630,7 +2691,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 65500,
+    "price": 58500,
     "resourceId": 50579480,
     "assetId": 247832
   },
@@ -2676,7 +2737,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 11250,
     "resourceId": 50580377,
     "assetId": 248729
   },
@@ -2820,7 +2881,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 16500,
     "resourceId": 50586951,
     "assetId": 255303
   },
@@ -3019,7 +3080,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 19750,
+    "price": 19000,
     "resourceId": 50591047,
     "assetId": 259399
   },
@@ -3062,7 +3123,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 15750,
+    "price": 15000,
     "resourceId": 50591213,
     "assetId": 259565
   },
@@ -3120,7 +3181,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 24000,
+    "price": 17750,
     "resourceId": 50592698,
     "assetId": 261050
   },
@@ -3161,7 +3222,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 30750,
+    "price": 28500,
     "resourceId": 50595905,
     "assetId": 264257
   },
@@ -3306,7 +3367,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 46250,
+    "price": 39250,
     "resourceId": 50597771,
     "assetId": 266123
   },
@@ -3425,7 +3486,7 @@
       67
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 14500,
     "resourceId": 50600351,
     "assetId": 268703
   },
@@ -3466,7 +3527,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 13250,
     "resourceId": 50600830,
     "assetId": 269182
   },
@@ -3565,7 +3626,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 26000,
+    "price": 21750,
     "resourceId": 50601687,
     "assetId": 270039
   },
@@ -3607,7 +3668,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 11250,
     "resourceId": 50601712,
     "assetId": 270064
   },
@@ -3709,7 +3770,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 15750,
     "resourceId": 50608354,
     "assetId": 276706
   },
@@ -3749,7 +3810,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 13750,
     "resourceId": 50608373,
     "assetId": 276725
   },
@@ -3790,7 +3851,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 37000,
+    "price": 25750,
     "resourceId": 50608975,
     "assetId": 277327
   },
@@ -3849,7 +3910,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 189000,
+    "price": 165000,
     "resourceId": 50609602,
     "assetId": 277954
   },
@@ -3896,7 +3957,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 26750,
+    "price": 22000,
     "resourceId": 50609974,
     "assetId": 278326
   },
@@ -3937,7 +3998,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 13000,
+    "sbcPrice": 6100,
     "price": 0,
     "resourceId": 67301944,
     "assetId": 193080
@@ -4039,7 +4100,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 12500,
     "resourceId": 67316992,
     "assetId": 208128
   },
@@ -4085,7 +4146,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 67500,
+    "price": 53000,
     "resourceId": 67346247,
     "assetId": 237383
   },
@@ -4126,7 +4187,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 32500,
+    "price": 30250,
     "resourceId": 67351699,
     "assetId": 242835
   },
@@ -4227,7 +4288,7 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 45750,
+    "price": 36250,
     "resourceId": 67369009,
     "assetId": 260145
   },
@@ -4283,7 +4344,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 93600,
+    "sbcPrice": 42750,
     "price": 0,
     "resourceId": 84057957,
     "assetId": 171877
@@ -4328,7 +4389,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 14000,
     "resourceId": 84114173,
     "assetId": 228093
   },
@@ -4380,7 +4441,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 46000,
+    "price": 34000,
     "resourceId": 84165253,
     "assetId": 279173
   },
@@ -4447,10 +4508,73 @@
       68
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 46800,
+    "sbcPrice": 21400,
     "price": 0,
     "resourceId": 117617515,
     "assetId": 177003
+  },
+  "117650520": {
+    "name": "Adrien Rabiot",
+    "cardName": "Rabiot",
+    "originalVersionId": "117",
+    "clubId": 131681,
+    "leagueId": 31,
+    "countryId": 18,
+    "versionId": "117",
+    "rating": 89,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CAM",
+      "CB",
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      15,
+      16,
+      19,
+      24,
+      29,
+      9
+    ],
+    "playStylesPlus": [
+      17
+    ],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      148,
+      149
+    ],
+    "attributes": [
+      83,
+      82,
+      85,
+      86,
+      88,
+      89
+    ],
+    "hasDynamicImage": true,
+    "price": 93500,
+    "resourceId": 117650520,
+    "assetId": 210008
   },
   "117701990": {
     "name": "Tasos Douvikas",
@@ -4490,7 +4614,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 38000,
+    "price": 36000,
     "resourceId": 117701990,
     "assetId": 261478
   },
@@ -4541,7 +4665,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 18000,
+    "price": 23500,
     "resourceId": 134292294,
     "assetId": 74566
   },
@@ -4585,7 +4709,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 29300,
+    "sbcPrice": 13750,
     "price": 0,
     "resourceId": 134449175,
     "assetId": 231447

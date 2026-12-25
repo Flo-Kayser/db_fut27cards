@@ -31,7 +31,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 1100,
       "resourceId": 74822,
       "assetId": 74822
     },
@@ -65,7 +65,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 500,
       "resourceId": 76063,
       "assetId": 76063
     },
@@ -99,7 +99,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 500,
       "resourceId": 78232,
       "assetId": 78232
     },
@@ -141,7 +141,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1500,
+      "price": 900,
       "resourceId": 227254,
       "assetId": 227254
     },
@@ -182,7 +182,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 4400,
+      "price": 2900,
       "resourceId": 233746,
       "assetId": 233746
     },
@@ -342,7 +342,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 6900,
+      "price": 2200,
       "resourceId": 245830,
       "assetId": 245830
     },
@@ -383,7 +383,7 @@
         88
       ],
       "hasDynamicImage": false,
-      "price": 17000,
+      "price": 14000,
       "resourceId": 246219,
       "assetId": 246219
     },
@@ -553,7 +553,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 4400,
+      "price": 4300,
       "resourceId": 257008,
       "assetId": 257008
     },
@@ -633,7 +633,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 850,
       "resourceId": 264875,
       "assetId": 264875
     },
@@ -667,7 +667,7 @@
         51
       ],
       "hasDynamicImage": false,
-      "price": 550,
+      "price": 450,
       "resourceId": 264996,
       "assetId": 264996
     },
@@ -782,7 +782,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 550,
       "resourceId": 266451,
       "assetId": 266451
     },
@@ -900,7 +900,7 @@
         57
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 450,
       "resourceId": 276350,
       "assetId": 276350
     },
@@ -993,7 +993,7 @@
         79
       ],
       "hasDynamicImage": true,
-      "price": 29750,
+      "price": 24000,
       "resourceId": 50577478,
       "assetId": 245830
     },
@@ -1036,7 +1036,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 41000,
+      "price": 35000,
       "resourceId": 50577867,
       "assetId": 246219
     },
@@ -1083,7 +1083,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 13250,
       "resourceId": 50588656,
       "assetId": 257008
     },
@@ -1123,7 +1123,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 50596682,
       "assetId": 265034
     },
@@ -1260,9 +1260,57 @@
         67
       ],
       "hasDynamicImage": true,
-      "price": 12000,
+      "price": 11500,
       "resourceId": 50607554,
       "assetId": 275906
+    },
+    "117697520": {
+      "name": "Lauren Hemp",
+      "cardName": "Hemp",
+      "originalVersionId": "117",
+      "clubId": 116017,
+      "leagueId": 2216,
+      "countryId": 14,
+      "versionId": "117",
+      "rating": 89,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LM",
+      "possiblePositions": [
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        0,
+        12,
+        22,
+        25
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        96,
+        82,
+        85,
+        89,
+        66,
+        74
+      ],
+      "hasDynamicImage": true,
+      "price": 75500,
+      "resourceId": 117697520,
+      "assetId": 257008
     }
   }
 }

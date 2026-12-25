@@ -245,7 +245,7 @@
       53
     ],
     "hasDynamicImage": false,
-    "price": 950,
+    "price": 1100,
     "resourceId": 87028,
     "assetId": 87028
   },
@@ -614,55 +614,6 @@
     "price": 200,
     "resourceId": 245131,
     "assetId": 245131
-  },
-  "247635": {
-    "name": "Khvicha Kvaratskhelia",
-    "cardName": "Kvaratskhelia",
-    "originalVersionId": "0",
-    "clubId": 73,
-    "leagueId": 16,
-    "countryId": 20,
-    "versionId": "2002",
-    "rating": 89,
-    "preferredFoot": "Right",
-    "weakFoot": 5,
-    "skillMoves": 5,
-    "preferredPosition": "LW",
-    "possiblePositions": [
-      "LM",
-      "LW",
-      "RM",
-      "RW"
-    ],
-    "playStyles": [
-      0,
-      13,
-      2,
-      22,
-      26,
-      7
-    ],
-    "playStylesPlus": [
-      20
-    ],
-    "rolesPlus": [
-      26,
-      30,
-      136,
-      139
-    ],
-    "attributes": [
-      86,
-      85,
-      84,
-      90,
-      59,
-      81
-    ],
-    "hasDynamicImage": false,
-    "price": 12500,
-    "resourceId": 247635,
-    "assetId": 247635
   },
   "257242": {
     "name": "Guram Giorbelidze",
@@ -1155,70 +1106,6 @@
     "resourceId": 50401900,
     "assetId": 70252
   },
-  "50579283": {
-    "name": "Khvicha Kvaratskhelia",
-    "cardName": "Kvaratskhelia",
-    "originalVersionId": "151",
-    "clubId": 73,
-    "leagueId": 16,
-    "countryId": 20,
-    "versionId": "151",
-    "rating": 89,
-    "preferredFoot": "Right",
-    "weakFoot": 5,
-    "skillMoves": 5,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "LM",
-      "LW",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      13,
-      2,
-      20,
-      22,
-      7
-    ],
-    "playStylesPlus": [
-      6
-    ],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      129,
-      130,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      87,
-      88,
-      84,
-      91,
-      59,
-      81
-    ],
-    "hasDynamicImage": true,
-    "price": 398000,
-    "resourceId": 50579283,
-    "assetId": 247635
-  },
   "50586199": {
     "name": "Georges Mikautadze",
     "cardName": "Mikautadze",
@@ -1258,7 +1145,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 191000,
+    "price": 163000,
     "resourceId": 50586199,
     "assetId": 254551
   },
@@ -1317,8 +1204,67 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 11250,
     "resourceId": 50592461,
     "assetId": 260813
+  },
+  "84133715": {
+    "name": "Khvicha Kvaratskhelia",
+    "cardName": "Kvaratskhelia",
+    "originalVersionId": "117",
+    "clubId": 73,
+    "leagueId": 16,
+    "countryId": 20,
+    "versionId": "117",
+    "rating": 91,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 5,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      13,
+      2,
+      21,
+      22,
+      6,
+      7
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      90,
+      89,
+      85,
+      94,
+      60,
+      83
+    ],
+    "hasDynamicImage": true,
+    "price": 545000,
+    "resourceId": 84133715,
+    "assetId": 247635
   }
 }

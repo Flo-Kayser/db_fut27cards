@@ -221,7 +221,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1600,
+      "price": 650,
       "resourceId": 200110,
       "assetId": 200110
     },
@@ -257,7 +257,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 850,
+      "price": 650,
       "resourceId": 212419,
       "assetId": 212419
     },
@@ -374,7 +374,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 750,
       "resourceId": 231352,
       "assetId": 231352
     },
@@ -492,43 +492,6 @@
       "resourceId": 248465,
       "assetId": 248465
     },
-    "255981": {
-      "name": "Zion Suzuki",
-      "cardName": "Suzuki",
-      "originalVersionId": "0",
-      "clubId": 2,
-      "leagueId": 13,
-      "countryId": 163,
-      "versionId": "2002",
-      "rating": 76,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [
-        32,
-        35
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        45
-      ],
-      "attributes": [
-        76,
-        75,
-        76,
-        76,
-        56,
-        74
-      ],
-      "hasDynamicImage": false,
-      "price": 1200,
-      "resourceId": 255981,
-      "assetId": 255981
-    },
     "257057": {
       "name": "Amadou Onana",
       "cardName": "Onana",
@@ -642,7 +605,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 264209,
       "assetId": 264209
     },
@@ -720,7 +683,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 650,
       "resourceId": 273463,
       "assetId": 273463
     },
@@ -763,7 +726,7 @@
         52
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 700,
       "resourceId": 50406097,
       "assetId": 74449
     },
@@ -828,7 +791,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 39250,
+      "price": 39750,
       "resourceId": 50542529,
       "assetId": 210881
     },
@@ -1002,9 +965,52 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 650,
       "resourceId": 50584441,
       "assetId": 252793
+    },
+    "50587629": {
+      "name": "Zion Suzuki",
+      "cardName": "Suzuki",
+      "originalVersionId": "117",
+      "clubId": 2,
+      "leagueId": 13,
+      "countryId": 163,
+      "versionId": "117",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        10,
+        32,
+        35,
+        9
+      ],
+      "playStylesPlus": [
+        31
+      ],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        86,
+        86,
+        84,
+        87,
+        83,
+        86
+      ],
+      "hasDynamicImage": true,
+      "price": 25250,
+      "resourceId": 50587629,
+      "assetId": 255981
     },
     "50608342": {
       "name": "Johan Manzambi",
@@ -1103,7 +1109,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 13000,
+      "price": 11250,
       "resourceId": 83969048,
       "assetId": 82968
     },

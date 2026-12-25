@@ -41,7 +41,7 @@
       61
     ],
     "hasDynamicImage": false,
-    "price": 59000,
+    "price": 48500,
     "resourceId": 570,
     "assetId": 570,
     "name": "Jay-Jay Okocha",
@@ -85,7 +85,7 @@
       64
     ],
     "hasDynamicImage": false,
-    "price": 14750,
+    "price": 12500,
     "resourceId": 1551,
     "assetId": 1551,
     "name": "Ludovic Giuly",
@@ -144,7 +144,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 187000,
+    "price": 200000,
     "resourceId": 84053505,
     "assetId": 167425,
     "name": "Abedi Pelé",
@@ -154,10 +154,10 @@
     "clubId": 114605,
     "leagueId": 16,
     "countryId": 18,
-    "versionId": "72",
-    "rating": 86,
+    "versionId": "70",
+    "rating": 89,
     "preferredFoot": "Left",
-    "weakFoot": 3,
+    "weakFoot": 4,
     "skillMoves": 3,
     "preferredPosition": "CDM",
     "possiblePositions": [
@@ -165,31 +165,38 @@
       "CM"
     ],
     "playStyles": [
-      16,
       17,
       24,
       25,
-      26
-    ],
-    "playStylesPlus": [
+      26,
       9
     ],
+    "playStylesPlus": [
+      16
+    ],
     "rolesPlus": [
-      17,
-      18,
-      114
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
     ],
     "attributes": [
-      83,
-      72,
-      79,
-      78,
-      84,
-      85
+      86,
+      75,
+      82,
+      82,
+      90,
+      88
     ],
-    "hasDynamicImage": false,
-    "price": 396000,
-    "resourceId": 170890,
+    "hasDynamicImage": true,
+    "price": 672000,
+    "resourceId": 100834186,
     "assetId": 170890,
     "name": "Blaise Matuidi",
     "cardName": "Matuidi"
@@ -247,10 +254,60 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 2250000,
+    "price": 2087000,
     "resourceId": 84078052,
     "assetId": 191972,
     "name": "David Ginola",
     "cardName": "Ginola"
+  },
+  {
+    "clubId": 114605,
+    "leagueId": 16,
+    "countryId": 60,
+    "versionId": "70",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      11,
+      22,
+      3,
+      4,
+      8
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      89,
+      84,
+      91,
+      46,
+      74
+    ],
+    "hasDynamicImage": true,
+    "price": 75500,
+    "resourceId": 84161129,
+    "assetId": 275049,
+    "name": "Enzo Francescoli",
+    "cardName": "Francescoli"
   }
 ]

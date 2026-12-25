@@ -40,55 +40,9 @@
       76
     ],
     "hasDynamicImage": false,
-    "price": 38500,
+    "price": 36000,
     "resourceId": 266691,
     "assetId": 266691
-  },
-  "275049": {
-    "name": "Enzo Francescoli",
-    "cardName": "Francescoli",
-    "originalVersionId": "72",
-    "clubId": 114605,
-    "leagueId": 353,
-    "countryId": 60,
-    "versionId": "72",
-    "rating": 88,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 4,
-    "preferredPosition": "CAM",
-    "possiblePositions": [
-      "CAM",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      20,
-      3,
-      4,
-      5,
-      8
-    ],
-    "playStylesPlus": [
-      22
-    ],
-    "rolesPlus": [
-      31,
-      132,
-      143
-    ],
-    "attributes": [
-      86,
-      88,
-      83,
-      90,
-      44,
-      72
-    ],
-    "hasDynamicImage": false,
-    "price": 22500,
-    "resourceId": 275049,
-    "assetId": 275049
   },
   "50514142": {
     "name": "Fernando Muslera",
@@ -127,7 +81,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 15250,
     "resourceId": 50514142,
     "assetId": 182494
   },
@@ -194,7 +148,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 735000,
+    "price": 617000,
     "resourceId": 50570701,
     "assetId": 239053
   },
@@ -235,7 +189,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 14750,
     "resourceId": 50572311,
     "assetId": 240663
   },
@@ -332,7 +286,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 11500,
     "resourceId": 50583259,
     "assetId": 251611
   },
@@ -385,7 +339,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 11500,
     "resourceId": 50584720,
     "assetId": 253072
   },
@@ -493,7 +447,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 26250,
+    "price": 27000,
     "resourceId": 50584944,
     "assetId": 253296
   },
@@ -591,7 +545,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 15500,
     "resourceId": 50591227,
     "assetId": 259579
   },
@@ -646,7 +600,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 11750,
     "resourceId": 67360241,
     "assetId": 251377
   },
@@ -692,8 +646,59 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 14250,
     "resourceId": 67383910,
     "assetId": 275046
+  },
+  "84161129": {
+    "name": "Enzo Francescoli",
+    "cardName": "Francescoli",
+    "originalVersionId": "70",
+    "clubId": 114605,
+    "leagueId": 16,
+    "countryId": 60,
+    "versionId": "70",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      11,
+      22,
+      3,
+      4,
+      8
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      89,
+      84,
+      91,
+      46,
+      74
+    ],
+    "hasDynamicImage": true,
+    "price": 75500,
+    "resourceId": 84161129,
+    "assetId": 275049
   }
 }
