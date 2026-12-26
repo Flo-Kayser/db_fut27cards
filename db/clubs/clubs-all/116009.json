@@ -181,7 +181,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1100,
       "resourceId": 227110,
       "assetId": 227110
     },
@@ -307,7 +307,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 9000,
+      "price": 9400,
       "resourceId": 237288,
       "assetId": 237288
     },
@@ -392,7 +392,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 2300,
+      "price": 2700,
       "resourceId": 243404,
       "assetId": 243404
     },
@@ -472,7 +472,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 1400,
       "resourceId": 246426,
       "assetId": 246426
     },
@@ -512,7 +512,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1400,
       "resourceId": 248343,
       "assetId": 248343
     },
@@ -557,7 +557,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 2800,
+      "price": 3200,
       "resourceId": 253436,
       "assetId": 253436
     },
@@ -607,7 +607,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 2100,
+      "price": 2500,
       "resourceId": 257001,
       "assetId": 257001
     },
@@ -727,7 +727,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 6200,
+      "price": 6100,
       "resourceId": 258980,
       "assetId": 258980
     },
@@ -1097,7 +1097,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 78500,
+      "price": 78000,
       "resourceId": 50568936,
       "assetId": 237288
     },
@@ -1148,7 +1148,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 16750,
+      "price": 16500,
       "resourceId": 50575052,
       "assetId": 243404
     },
@@ -1217,7 +1217,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 32000,
+      "price": 29250,
       "resourceId": 50585084,
       "assetId": 253436
     },
@@ -1372,7 +1372,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 15750,
       "resourceId": 50590628,
       "assetId": 258980
     },
@@ -1437,7 +1437,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 13750,
       "resourceId": 50596584,
       "assetId": 264936
     },
@@ -1547,6 +1547,58 @@
       "price": 0,
       "resourceId": 50608200,
       "assetId": 276552
+    },
+    "117683916": {
+      "name": "Georgia Stanway",
+      "cardName": "Stanway",
+      "originalVersionId": "117",
+      "clubId": 116009,
+      "leagueId": 2216,
+      "countryId": 14,
+      "versionId": "117",
+      "rating": 89,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        10,
+        14,
+        17,
+        20,
+        22
+      ],
+      "playStylesPlus": [
+        9
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        86,
+        83,
+        84,
+        89,
+        84,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 117683916,
+      "assetId": 243404
     }
   }
 }

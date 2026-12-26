@@ -179,7 +179,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 350,
     "resourceId": 228591,
     "assetId": 228591
   },
@@ -304,7 +304,7 @@
       63
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 600,
     "resourceId": 235456,
     "assetId": 235456
   },
@@ -379,7 +379,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 1200,
+    "price": 900,
     "resourceId": 247335,
     "assetId": 247335
   },
@@ -532,7 +532,7 @@
       78
     ],
     "hasDynamicImage": false,
-    "price": 200,
+    "price": 300,
     "resourceId": 265610,
     "assetId": 265610
   },
@@ -624,7 +624,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 26000,
+    "price": 23250,
     "resourceId": 265898,
     "assetId": 265898
   },
@@ -662,7 +662,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 350,
     "resourceId": 268805,
     "assetId": 268805
   },
@@ -1006,7 +1006,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 12750,
     "resourceId": 50569088,
     "assetId": 237440
   },
@@ -1106,8 +1106,83 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 481000,
+    "price": 496000,
     "resourceId": 67374762,
+    "assetId": 265898
+  },
+  "84151978": {
+    "name": "Melchie Dumornay",
+    "cardName": "Dumornay",
+    "originalVersionId": "117",
+    "clubId": 116033,
+    "leagueId": 2218,
+    "countryId": 80,
+    "versionId": "117",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "LM",
+      "LW",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      20,
+      6,
+      7,
+      8
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      94,
+      87,
+      83,
+      92,
+      63,
+      77
+    ],
+    "hasDynamicImage": true,
+    "price": 0,
+    "resourceId": 84151978,
     "assetId": 265898
   }
 }

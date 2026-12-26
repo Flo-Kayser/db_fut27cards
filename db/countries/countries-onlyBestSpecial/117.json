@@ -93,65 +93,65 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 17250,
+    "price": 20500,
     "resourceId": 50544661,
     "assetId": 213013
   },
-  "50572884": {
-    "name": "Antoine Semenyo",
-    "cardName": "Semenyo",
-    "originalVersionId": "3",
-    "clubId": 10,
-    "leagueId": 13,
+  "50547849": {
+    "name": "Iñaki Williams",
+    "cardName": "Iñaki Williams",
+    "originalVersionId": "117",
+    "clubId": 448,
+    "leagueId": 53,
     "countryId": 117,
-    "versionId": "3",
-    "rating": 86,
+    "versionId": "117",
+    "rating": 88,
     "preferredFoot": "Right",
-    "weakFoot": 5,
-    "skillMoves": 3,
-    "preferredPosition": "LM",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
     "possiblePositions": [
-      "LM",
-      "LW",
       "RM",
-      "RW"
+      "RW",
+      "ST"
     ],
     "playStyles": [
-      20,
-      24,
+      0,
+      1,
+      2,
+      22,
+      25,
       29,
-      6,
-      8
+      6
     ],
-    "playStylesPlus": [],
+    "playStylesPlus": [
+      21
+    ],
     "rolesPlus": [
       123,
       124,
       125,
       126,
-      127,
-      128,
-      129,
-      130,
       135,
       136,
       137,
-      138,
-      139,
-      140
+      141,
+      142,
+      143,
+      144
     ],
     "attributes": [
-      84,
-      86,
-      81,
+      95,
+      87,
+      82,
       85,
-      47,
-      82
+      55,
+      88
     ],
     "hasDynamicImage": true,
-    "price": 12500,
-    "resourceId": 50572884,
-    "assetId": 241236
+    "price": 89000,
+    "resourceId": 50547849,
+    "assetId": 216201
   },
   "83931754": {
     "name": "Michaël Essien",
@@ -201,7 +201,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 101000,
+    "price": 105000,
     "resourceId": 83931754,
     "assetId": 45674
   },
@@ -261,8 +261,68 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 200000,
+    "price": 172000,
     "resourceId": 84053505,
     "assetId": 167425
+  },
+  "84127316": {
+    "name": "Antoine Semenyo",
+    "cardName": "Semenyo",
+    "originalVersionId": "117",
+    "clubId": 10,
+    "leagueId": 13,
+    "countryId": 117,
+    "versionId": "117",
+    "rating": 88,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 5,
+    "preferredPosition": "RW",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW"
+    ],
+    "playStyles": [
+      2,
+      21,
+      24,
+      27,
+      29,
+      6,
+      8
+    ],
+    "playStylesPlus": [
+      20
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "attributes": [
+      87,
+      89,
+      85,
+      88,
+      50,
+      85
+    ],
+    "hasDynamicImage": true,
+    "price": 50500,
+    "resourceId": 84127316,
+    "assetId": 241236
   }
 }

@@ -74,7 +74,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 600,
       "resourceId": 85652,
       "assetId": 85652
     },
@@ -200,7 +200,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 9600,
+      "price": 8500,
       "resourceId": 235212,
       "assetId": 235212
     },
@@ -321,7 +321,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 5400,
+      "price": 5900,
       "resourceId": 272834,
       "assetId": 272834
     },
@@ -419,7 +419,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 0,
       "resourceId": 50410197,
       "assetId": 78549
     },
@@ -554,7 +554,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 18500,
+      "price": 19250,
       "resourceId": 50539513,
       "assetId": 207865
     },
@@ -608,7 +608,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 142000,
+      "price": 164000,
       "resourceId": 50557919,
       "assetId": 226271
     },
@@ -668,7 +668,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 2990000,
+      "price": 2923000,
       "resourceId": 50563091,
       "assetId": 231443
     },
@@ -782,7 +782,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 825000,
+      "price": 740000,
       "resourceId": 50586901,
       "assetId": 255253
     },
@@ -833,7 +833,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 207000,
+      "price": 217000,
       "resourceId": 50587844,
       "assetId": 256196
     },
@@ -881,7 +881,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 46750,
+      "price": 38250,
       "resourceId": 50590026,
       "assetId": 258378
     },
@@ -1015,72 +1015,9 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 173000,
+      "price": 195000,
       "resourceId": 50602321,
       "assetId": 270673
-    },
-    "50603069": {
-      "name": "Désiré Doué",
-      "cardName": "Doué",
-      "originalVersionId": "8",
-      "clubId": 73,
-      "leagueId": 16,
-      "countryId": 18,
-      "versionId": "8",
-      "rating": 87,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 5,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "CM",
-        "LM",
-        "LW",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        13,
-        22,
-        23,
-        25,
-        6,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        118,
-        119,
-        120,
-        121,
-        122,
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        130,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        85,
-        83,
-        80,
-        91,
-        56,
-        81
-      ],
-      "hasDynamicImage": true,
-      "price": 792000,
-      "resourceId": 50603069,
-      "assetId": 271421
     },
     "67349089": {
       "name": "Matvey Safonov",
@@ -1118,7 +1055,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 17000,
       "resourceId": 67349089,
       "assetId": 240225
     },
@@ -1177,7 +1114,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 545000,
+      "price": 477000,
       "resourceId": 84133715,
       "assetId": 247635
     },
@@ -1232,6 +1169,76 @@
       "price": 999000,
       "resourceId": 84138225,
       "assetId": 252145
+    },
+    "84157501": {
+      "name": "Désiré Doué",
+      "cardName": "Doué",
+      "originalVersionId": "117",
+      "clubId": 73,
+      "leagueId": 16,
+      "countryId": 18,
+      "versionId": "117",
+      "rating": 89,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 5,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CM",
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        13,
+        22,
+        23,
+        24,
+        25,
+        7
+      ],
+      "playStylesPlus": [
+        0
+      ],
+      "rolesPlus": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        88,
+        86,
+        83,
+        95,
+        60,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 500000,
+      "resourceId": 84157501,
+      "assetId": 271421
     }
   }
 }

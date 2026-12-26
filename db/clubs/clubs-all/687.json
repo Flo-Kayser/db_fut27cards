@@ -71,7 +71,7 @@
         47
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 1000,
       "resourceId": 71481,
       "assetId": 71481
     },
@@ -348,7 +348,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 400,
       "resourceId": 207877,
       "assetId": 207877
     },
@@ -385,7 +385,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 211575,
       "assetId": 211575
     },
@@ -424,7 +424,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 212401,
       "assetId": 212401
     },
@@ -495,7 +495,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 600,
       "resourceId": 225508,
       "assetId": 225508
     },
@@ -692,7 +692,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 245855,
       "assetId": 245855
     },
@@ -851,7 +851,7 @@
         48
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 258456,
       "assetId": 258456
     },
@@ -929,7 +929,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 266390,
       "assetId": 266390
     },
@@ -1073,9 +1073,54 @@
         47
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 450,
       "resourceId": 50403129,
       "assetId": 71481
+    },
+    "50557156": {
+      "name": "Eric Bailly",
+      "cardName": "Bailly",
+      "originalVersionId": "117",
+      "clubId": 687,
+      "leagueId": 39,
+      "countryId": 108,
+      "versionId": "117",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB"
+      ],
+      "playStyles": [
+        15,
+        16,
+        19,
+        28,
+        4
+      ],
+      "playStylesPlus": [
+        18
+      ],
+      "rolesPlus": [
+        111,
+        112,
+        113,
+        148
+      ],
+      "attributes": [
+        82,
+        60,
+        75,
+        80,
+        90,
+        87
+      ],
+      "hasDynamicImage": true,
+      "price": 35250,
+      "resourceId": 50557156,
+      "assetId": 225508
     },
     "50587510": {
       "name": "Santiago Rodríguez",

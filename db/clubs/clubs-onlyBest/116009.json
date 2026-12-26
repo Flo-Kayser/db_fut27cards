@@ -181,7 +181,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1100,
       "resourceId": 227110,
       "assetId": 227110
     },
@@ -383,7 +383,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 1400,
       "resourceId": 246426,
       "assetId": 246426
     },
@@ -423,7 +423,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1400,
       "resourceId": 248343,
       "assetId": 248343
     },
@@ -778,60 +778,9 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 78500,
+      "price": 78000,
       "resourceId": 50568936,
       "assetId": 237288
-    },
-    "50575052": {
-      "name": "Georgia Stanway",
-      "cardName": "Stanway",
-      "originalVersionId": "3",
-      "clubId": 116009,
-      "leagueId": 2216,
-      "countryId": 14,
-      "versionId": "3",
-      "rating": 87,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        10,
-        14,
-        20,
-        22
-      ],
-      "playStylesPlus": [
-        9
-      ],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        149
-      ],
-      "attributes": [
-        83,
-        81,
-        82,
-        87,
-        80,
-        80
-      ],
-      "hasDynamicImage": true,
-      "price": 16750,
-      "resourceId": 50575052,
-      "assetId": 243404
     },
     "50585084": {
       "name": "Ona Batlle",
@@ -898,7 +847,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 32000,
+      "price": 29250,
       "resourceId": 50585084,
       "assetId": 253436
     },
@@ -1053,7 +1002,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 15750,
       "resourceId": 50590628,
       "assetId": 258980
     },
@@ -1118,7 +1067,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 13750,
       "resourceId": 50596584,
       "assetId": 264936
     },
@@ -1228,6 +1177,58 @@
       "price": 0,
       "resourceId": 50608200,
       "assetId": 276552
+    },
+    "117683916": {
+      "name": "Georgia Stanway",
+      "cardName": "Stanway",
+      "originalVersionId": "117",
+      "clubId": 116009,
+      "leagueId": 2216,
+      "countryId": 14,
+      "versionId": "117",
+      "rating": 89,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        10,
+        14,
+        17,
+        20,
+        22
+      ],
+      "playStylesPlus": [
+        9
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        86,
+        83,
+        84,
+        89,
+        84,
+        83
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 117683916,
+      "assetId": 243404
     }
   }
 }

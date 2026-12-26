@@ -115,7 +115,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 6800,
+      "price": 5400,
       "resourceId": 234378,
       "assetId": 234378
     },
@@ -203,49 +203,6 @@
       "resourceId": 242656,
       "assetId": 242656
     },
-    "246669": {
-      "name": "Bukayo Saka",
-      "cardName": "Saka",
-      "originalVersionId": "0",
-      "clubId": 1,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 87,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        0,
-        20,
-        6
-      ],
-      "playStylesPlus": [
-        12
-      ],
-      "rolesPlus": [
-        37,
-        126,
-        136
-      ],
-      "attributes": [
-        79,
-        82,
-        85,
-        87,
-        60,
-        73
-      ],
-      "hasDynamicImage": false,
-      "price": 3000,
-      "resourceId": 246669,
-      "assetId": 246669
-    },
     "247851": {
       "name": "Bruno Guimarães",
       "cardName": "Bruno Guimarães",
@@ -286,7 +243,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 1700,
+      "price": 2000,
       "resourceId": 247851,
       "assetId": 247851
     },
@@ -529,7 +486,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 18250,
+      "price": 18500,
       "resourceId": 50559326,
       "assetId": 227678
     },
@@ -677,9 +634,65 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 288000,
+      "price": 227000,
       "resourceId": 50575363,
       "assetId": 243715
+    },
+    "50578317": {
+      "name": "Bukayo Saka",
+      "cardName": "Saka",
+      "originalVersionId": "59",
+      "clubId": 1,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "59",
+      "rating": 89,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 5,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        12,
+        25,
+        6,
+        9
+      ],
+      "playStylesPlus": [
+        20
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        91,
+        87,
+        88,
+        90,
+        62,
+        77
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 144000,
+      "price": 0,
+      "resourceId": 50578317,
+      "assetId": 246669
     },
     "50588596": {
       "name": "Christos Tzolis",
@@ -841,7 +854,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 156000,
+      "price": 170000,
       "resourceId": 50610421,
       "assetId": 278773
     },
@@ -883,7 +896,7 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 32000,
+      "price": 34250,
       "resourceId": 67329765,
       "assetId": 220901
     },
@@ -934,7 +947,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 20250,
+      "price": 20500,
       "resourceId": 117663177,
       "assetId": 222665
     },
@@ -982,7 +995,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 12250,
+      "price": 12500,
       "resourceId": 117672448,
       "assetId": 231936
     },
@@ -1040,7 +1053,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 235000,
+      "price": 239000,
       "resourceId": 117673092,
       "assetId": 232580
     }

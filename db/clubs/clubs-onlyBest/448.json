@@ -34,7 +34,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 76945,
       "assetId": 76945
     },
@@ -139,7 +139,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 80342,
       "assetId": 80342
     },
@@ -336,49 +336,6 @@
       "price": 700,
       "resourceId": 212218,
       "assetId": 212218
-    },
-    "216201": {
-      "name": "Iñaki Williams",
-      "cardName": "Iñaki Williams",
-      "originalVersionId": "0",
-      "clubId": 448,
-      "leagueId": 53,
-      "countryId": 117,
-      "versionId": "2002",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "RW",
-      "possiblePositions": [
-        "RM",
-        "RW",
-        "ST"
-      ],
-      "playStyles": [
-        0,
-        2,
-        21,
-        25
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        23,
-        35,
-        42
-      ],
-      "attributes": [
-        92,
-        79,
-        74,
-        77,
-        47,
-        83
-      ],
-      "hasDynamicImage": false,
-      "price": 650,
-      "resourceId": 216201,
-      "assetId": 216201
     },
     "227950": {
       "name": "Yeray",
@@ -578,7 +535,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 259422,
       "assetId": 259422
     },
@@ -808,7 +765,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 278408,
       "assetId": 278408
     },
@@ -903,6 +860,62 @@
       "resourceId": 50406911,
       "assetId": 75263
     },
+    "50547849": {
+      "name": "Iñaki Williams",
+      "cardName": "Iñaki Williams",
+      "originalVersionId": "117",
+      "clubId": 448,
+      "leagueId": 53,
+      "countryId": 117,
+      "versionId": "117",
+      "rating": 88,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        1,
+        2,
+        22,
+        25,
+        29,
+        6
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        135,
+        136,
+        137,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        95,
+        87,
+        82,
+        85,
+        55,
+        88
+      ],
+      "hasDynamicImage": true,
+      "price": 89000,
+      "resourceId": 50547849,
+      "assetId": 216201
+    },
     "50556849": {
       "name": "Berenguer",
       "cardName": "Berenguer",
@@ -958,7 +971,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 13500,
       "resourceId": 50556849,
       "assetId": 225201
     },
@@ -998,7 +1011,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 12500,
+      "price": 12000,
       "resourceId": 50562517,
       "assetId": 230869
     },
@@ -1150,7 +1163,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 1300,
       "resourceId": 50602950,
       "assetId": 271302
     },
@@ -1198,7 +1211,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 13000,
+      "price": 12250,
       "resourceId": 50611252,
       "assetId": 279604
     },

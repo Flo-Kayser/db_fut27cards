@@ -1,65 +1,6 @@
 {
   "clubName": "Philadelphia",
   "players": {
-    "50405513": {
-      "name": "Cavan Sullivan",
-      "cardName": "Sullivan",
-      "originalVersionId": "3",
-      "clubId": 112134,
-      "leagueId": 39,
-      "countryId": 95,
-      "versionId": "3",
-      "rating": 80,
-      "preferredFoot": "Left",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "RM",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        1,
-        20,
-        25
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        86,
-        76,
-        77,
-        83,
-        50,
-        75
-      ],
-      "hasDynamicImage": true,
-      "price": 13750,
-      "resourceId": 50405513,
-      "assetId": 73865
-    },
     "50409131": {
       "name": "Frankie Westfield",
       "cardName": "Westfield",
@@ -170,7 +111,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 15250,
+      "price": 13000,
       "resourceId": 50586923,
       "assetId": 255275
     },
@@ -216,9 +157,68 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 15250,
       "resourceId": 67383910,
       "assetId": 275046
+    },
+    "117514377": {
+      "name": "Cavan Sullivan",
+      "cardName": "Sullivan",
+      "originalVersionId": "59",
+      "clubId": 112134,
+      "leagueId": 39,
+      "countryId": 95,
+      "versionId": "59",
+      "rating": 87,
+      "preferredFoot": "Left",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        0,
+        12,
+        20,
+        24,
+        25
+      ],
+      "playStylesPlus": [
+        8
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        91,
+        86,
+        88,
+        89,
+        60,
+        82
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 33700,
+      "price": 0,
+      "resourceId": 117514377,
+      "assetId": 73865
     }
   }
 }

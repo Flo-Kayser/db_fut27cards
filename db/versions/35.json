@@ -52,7 +52,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 1961000,
+    "price": 2031000,
     "resourceId": 67110479,
     "assetId": 1615
   },
@@ -114,7 +114,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 709000,
+    "price": 685000,
     "resourceId": 83886121,
     "assetId": 41
   },
@@ -165,7 +165,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 196000,
+    "price": 184000,
     "resourceId": 83887695,
     "assetId": 1615
   },
@@ -209,9 +209,120 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 296000,
+    "price": 223000,
     "resourceId": 83891559,
     "assetId": 5479
+  },
+  "83968172": {
+    "name": "Mario Kempes",
+    "cardName": "Kempes",
+    "originalVersionId": "35",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 52,
+    "versionId": "35",
+    "rating": 89,
+    "preferredFoot": "Left",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      2,
+      22,
+      24,
+      4
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      88,
+      92,
+      80,
+      89,
+      48,
+      83
+    ],
+    "hasDynamicImage": true,
+    "price": 151000,
+    "resourceId": 83968172,
+    "assetId": 82092
+  },
+  "84024529": {
+    "name": "Kaká",
+    "cardName": "Kaká",
+    "originalVersionId": "35",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 54,
+    "versionId": "35",
+    "rating": 91,
+    "preferredFoot": "Right",
+    "weakFoot": 5,
+    "skillMoves": 5,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      11,
+      21,
+      22,
+      25,
+      8
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      131,
+      132,
+      133,
+      134,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      91,
+      87,
+      89,
+      91,
+      45,
+      72
+    ],
+    "hasDynamicImage": true,
+    "price": 1750000,
+    "resourceId": 84024529,
+    "assetId": 138449
   },
   "84042696": {
     "name": "Franck Ribéry",
@@ -283,9 +394,61 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 430000,
+    "price": 279000,
     "resourceId": 84042696,
     "assetId": 156616
+  },
+  "84053760": {
+    "name": "Ronald Koeman",
+    "cardName": "Koeman",
+    "originalVersionId": "35",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 34,
+    "versionId": "35",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB",
+      "CDM"
+    ],
+    "playStyles": [
+      10,
+      16,
+      18,
+      2,
+      28,
+      3
+    ],
+    "playStylesPlus": [
+      17
+    ],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      148,
+      149
+    ],
+    "attributes": [
+      84,
+      87,
+      88,
+      80,
+      90,
+      87
+    ],
+    "hasDynamicImage": true,
+    "price": 148000,
+    "resourceId": 84053760,
+    "assetId": 167680
   },
   "84054553": {
     "name": "Franz Beckenbauer",
@@ -346,9 +509,79 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 1699000,
+    "price": 1640000,
     "resourceId": 84054553,
     "assetId": 168473
+  },
+  "84062756": {
+    "name": "Marcelo",
+    "cardName": "Marcelo",
+    "originalVersionId": "35",
+    "clubId": 112658,
+    "leagueId": 2118,
+    "countryId": 54,
+    "versionId": "35",
+    "rating": 90,
+    "preferredFoot": "Left",
+    "weakFoot": 4,
+    "skillMoves": 5,
+    "preferredPosition": "CM",
+    "possiblePositions": [
+      "CM",
+      "LB",
+      "LM",
+      "RB",
+      "RM"
+    ],
+    "playStyles": [
+      10,
+      11,
+      12,
+      14,
+      17,
+      22,
+      25
+    ],
+    "playStylesPlus": [
+      8
+    ],
+    "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      146,
+      147
+    ],
+    "attributes": [
+      90,
+      80,
+      88,
+      90,
+      86,
+      83
+    ],
+    "hasDynamicImage": true,
+    "price": 590000,
+    "resourceId": 84062756,
+    "assetId": 176676
   },
   "84076122": {
     "name": "Diego Armando Maradona",
@@ -405,7 +638,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 5536000,
+    "price": 5134000,
     "resourceId": 84076122,
     "assetId": 190042
   },
@@ -456,7 +689,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 910000,
+    "price": 900000,
     "resourceId": 84112381,
     "assetId": 226301
   },
@@ -506,7 +739,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 250000,
+    "price": 182000,
     "resourceId": 84113343,
     "assetId": 227263
   },
@@ -557,7 +790,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 6700000,
+    "price": 6530000,
     "resourceId": 84123147,
     "assetId": 237067
   },
@@ -609,7 +842,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 1471000,
+    "price": 1529000,
     "resourceId": 84124519,
     "assetId": 238439
   },
@@ -673,7 +906,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 4078000,
+    "price": 3449000,
     "resourceId": 84128599,
     "assetId": 242519
   },
@@ -716,7 +949,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 104000,
+    "price": 89000,
     "resourceId": 100668775,
     "assetId": 5479
   },
@@ -766,7 +999,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 75500,
+    "price": 45500,
     "resourceId": 100819912,
     "assetId": 156616
   },
@@ -825,7 +1058,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 285000,
+    "price": 243000,
     "resourceId": 100853338,
     "assetId": 190042
   },
@@ -879,7 +1112,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 95500,
+    "price": 84500,
     "resourceId": 100889597,
     "assetId": 226301
   },
@@ -938,7 +1171,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 320000,
+    "price": 217000,
     "resourceId": 100900363,
     "assetId": 237067
   },
@@ -984,7 +1217,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 340000,
+    "price": 228000,
     "resourceId": 100905815,
     "assetId": 242519
   },
@@ -1044,7 +1277,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 850000,
+    "price": 917000,
     "resourceId": 100931809,
     "assetId": 268513
   },
@@ -1112,7 +1345,7 @@
       93
     ],
     "hasDynamicImage": true,
-    "price": 3950000,
+    "price": 3130000,
     "resourceId": 151209044,
     "assetId": 214100
   }

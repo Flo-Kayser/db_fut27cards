@@ -36,7 +36,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 13750,
+      "price": 13500,
       "resourceId": 50535894,
       "assetId": 204246
     },
@@ -78,7 +78,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 49500,
+      "price": 50500,
       "resourceId": 50562269,
       "assetId": 230621
     },
@@ -136,7 +136,7 @@
         57
       ],
       "hasDynamicImage": true,
-      "price": 161000,
+      "price": 169000,
       "resourceId": 50569340,
       "assetId": 237692
     },
@@ -184,7 +184,7 @@
         91
       ],
       "hasDynamicImage": true,
-      "price": 569000,
+      "price": 581000,
       "resourceId": 50570733,
       "assetId": 239085
     },
@@ -232,62 +232,6 @@
       "price": 32750,
       "resourceId": 50571466,
       "assetId": 239818
-    },
-    "50572884": {
-      "name": "Antoine Semenyo",
-      "cardName": "Semenyo",
-      "originalVersionId": "3",
-      "clubId": 10,
-      "leagueId": 13,
-      "countryId": 117,
-      "versionId": "3",
-      "rating": 86,
-      "preferredFoot": "Right",
-      "weakFoot": 5,
-      "skillMoves": 3,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "LM",
-        "LW",
-        "RM",
-        "RW"
-      ],
-      "playStyles": [
-        20,
-        24,
-        29,
-        6,
-        8
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129,
-        130,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "attributes": [
-        84,
-        86,
-        81,
-        85,
-        47,
-        82
-      ],
-      "hasDynamicImage": true,
-      "price": 12500,
-      "resourceId": 50572884,
-      "assetId": 241236
     },
     "50578068": {
       "name": "Jérémy Doku",
@@ -343,7 +287,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 69500,
+      "price": 64500,
       "resourceId": 50578068,
       "assetId": 246420
     },
@@ -522,7 +466,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 395000,
+      "price": 421000,
       "resourceId": 50608679,
       "assetId": 277031
     },
@@ -601,7 +545,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 50600,
+      "sbcPrice": 86000,
       "price": 0,
       "resourceId": 50609075,
       "assetId": 277427
@@ -719,7 +663,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 197000,
+      "price": 199000,
       "resourceId": 67355954,
       "assetId": 247090
     },
@@ -777,7 +721,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 334000,
+      "price": 340000,
       "resourceId": 67360434,
       "assetId": 251570
     },
@@ -823,9 +767,69 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 93500,
+      "price": 94000,
       "resourceId": 84125165,
       "assetId": 239085
+    },
+    "84127316": {
+      "name": "Antoine Semenyo",
+      "cardName": "Semenyo",
+      "originalVersionId": "117",
+      "clubId": 10,
+      "leagueId": 13,
+      "countryId": 117,
+      "versionId": "117",
+      "rating": 88,
+      "preferredFoot": "Right",
+      "weakFoot": 5,
+      "skillMoves": 5,
+      "preferredPosition": "RW",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW"
+      ],
+      "playStyles": [
+        2,
+        21,
+        24,
+        27,
+        29,
+        6,
+        8
+      ],
+      "playStylesPlus": [
+        20
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "attributes": [
+        87,
+        89,
+        85,
+        88,
+        50,
+        85
+      ],
+      "hasDynamicImage": true,
+      "price": 50500,
+      "resourceId": 84127316,
+      "assetId": 241236
     }
   }
 }

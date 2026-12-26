@@ -1,4 +1,57 @@
 {
   "clubName": "Bergamo Calcio",
-  "players": {}
+  "players": {
+    "50562586": {
+      "name": "Franck Yannick Kessié",
+      "cardName": "Kessié",
+      "originalVersionId": "117",
+      "clubId": 115845,
+      "leagueId": 31,
+      "countryId": 108,
+      "versionId": "117",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        2,
+        24,
+        26,
+        27,
+        9
+      ],
+      "playStylesPlus": [
+        16
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        149
+      ],
+      "attributes": [
+        83,
+        87,
+        82,
+        84,
+        86,
+        91
+      ],
+      "hasDynamicImage": true,
+      "price": 35250,
+      "resourceId": 50562586,
+      "assetId": 230938
+    }
+  }
 }
