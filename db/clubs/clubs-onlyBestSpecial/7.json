@@ -54,21 +54,21 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 17250,
+      "price": 18500,
       "resourceId": 50575305,
       "assetId": 243657
     },
-    "50607943": {
+    "117716807": {
       "name": "Thierno Barry",
       "cardName": "Barry",
-      "originalVersionId": "3",
+      "originalVersionId": "59",
       "clubId": 7,
       "leagueId": 13,
       "countryId": 18,
-      "versionId": "3",
-      "rating": 80,
+      "versionId": "59",
+      "rating": 87,
       "preferredFoot": "Right",
-      "weakFoot": 4,
+      "weakFoot": 5,
       "skillMoves": 3,
       "preferredPosition": "ST",
       "possiblePositions": [
@@ -76,10 +76,14 @@
       ],
       "playStyles": [
         0,
+        1,
+        22,
         29,
-        4
+        6
       ],
-      "playStylesPlus": [],
+      "playStylesPlus": [
+        2
+      ],
       "rolesPlus": [
         141,
         142,
@@ -87,16 +91,17 @@
         144
       ],
       "attributes": [
-        84,
-        80,
-        72,
+        88,
+        87,
         79,
-        29,
-        78
+        86,
+        40,
+        85
       ],
       "hasDynamicImage": true,
-      "price": 22750,
-      "resourceId": 50607943,
+      "sbcPrice": 19200,
+      "price": 0,
+      "resourceId": 117716807,
       "assetId": 276295
     }
   }
