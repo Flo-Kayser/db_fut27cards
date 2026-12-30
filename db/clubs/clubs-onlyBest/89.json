@@ -75,43 +75,9 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 500,
       "resourceId": 72909,
       "assetId": 72909
-    },
-    "187157": {
-      "name": "Matt Godden",
-      "cardName": "Godden",
-      "originalVersionId": "0",
-      "clubId": 89,
-      "leagueId": 14,
-      "countryId": 14,
-      "versionId": "2001",
-      "rating": 68,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        41
-      ],
-      "attributes": [
-        64,
-        69,
-        56,
-        65,
-        31,
-        65
-      ],
-      "hasDynamicImage": false,
-      "price": 400,
-      "resourceId": 187157,
-      "assetId": 187157
     },
     "205897": {
       "name": "Nathaniel Chalobah",
@@ -302,7 +268,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 450,
       "resourceId": 225668,
       "assetId": 225668
     },
@@ -606,7 +572,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 450,
+      "price": 550,
       "resourceId": 246671,
       "assetId": 246671
     },
@@ -721,7 +687,7 @@
         47
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 550,
       "resourceId": 259507,
       "assetId": 259507
     },
@@ -1030,6 +996,50 @@
       "price": 200,
       "resourceId": 50412076,
       "assetId": 80428
+    },
+    "50518805": {
+      "name": "Matt Godden",
+      "cardName": "Godden",
+      "originalVersionId": "3",
+      "clubId": 89,
+      "leagueId": 14,
+      "countryId": 14,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        2,
+        25,
+        29,
+        4
+      ],
+      "playStylesPlus": [
+        6
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        84,
+        86,
+        75,
+        85,
+        48,
+        82
+      ],
+      "hasDynamicImage": false,
+      "price": 13750,
+      "resourceId": 50518805,
+      "assetId": 187157
     },
     "50572690": {
       "name": "Oliver Skipp",

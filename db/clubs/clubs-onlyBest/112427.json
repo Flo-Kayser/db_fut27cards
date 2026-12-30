@@ -1,49 +1,6 @@
 {
   "clubName": "WS Wanderers",
   "players": {
-    "70177": {
-      "name": "Aydan Hammond",
-      "cardName": "Hammond",
-      "originalVersionId": "0",
-      "clubId": 112427,
-      "leagueId": 351,
-      "countryId": 195,
-      "versionId": "2000",
-      "rating": 60,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 3,
-      "preferredPosition": "RM",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW",
-        "RM",
-        "RW",
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        24,
-        26,
-        30,
-        32,
-        36
-      ],
-      "attributes": [
-        84,
-        54,
-        54,
-        59,
-        22,
-        46
-      ],
-      "hasDynamicImage": false,
-      "price": 200,
-      "resourceId": 70177,
-      "assetId": 70177
-    },
     "71563": {
       "name": "Nathan Barrie",
       "cardName": "Barrie",
@@ -217,7 +174,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 5000,
+      "price": 2700,
       "resourceId": 81486,
       "assetId": 81486
     },
@@ -811,6 +768,71 @@
       "price": 250,
       "resourceId": 278838,
       "assetId": 278838
+    },
+    "50401825": {
+      "name": "Aydan Hammond",
+      "cardName": "Hammond",
+      "originalVersionId": "3",
+      "clubId": 112427,
+      "leagueId": 351,
+      "countryId": 195,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        21,
+        22,
+        6,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        90,
+        78,
+        78,
+        83,
+        44,
+        72
+      ],
+      "hasDynamicImage": false,
+      "price": 13500,
+      "resourceId": 50401825,
+      "assetId": 70177
     },
     "50413134": {
       "name": "Ricky Fransen",

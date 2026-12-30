@@ -252,40 +252,6 @@
       "resourceId": 83780,
       "assetId": 83780
     },
-    "83995": {
-      "name": "Fernando",
-      "cardName": "Fernando",
-      "originalVersionId": "0",
-      "clubId": 1438,
-      "leagueId": 308,
-      "countryId": 54,
-      "versionId": "2000",
-      "rating": 63,
-      "preferredFoot": "Right",
-      "weakFoot": 2,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        41
-      ],
-      "attributes": [
-        72,
-        64,
-        60,
-        64,
-        30,
-        56
-      ],
-      "hasDynamicImage": false,
-      "price": 200,
-      "resourceId": 83995,
-      "assetId": 83995
-    },
     "86830": {
       "name": "Kamika",
       "cardName": "Kamika",
@@ -495,7 +461,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 450,
       "resourceId": 216452,
       "assetId": 216452
     },
@@ -901,6 +867,48 @@
       "price": 200,
       "resourceId": 50415139,
       "assetId": 83491
+    },
+    "50415643": {
+      "name": "Fernando",
+      "cardName": "Fernando",
+      "originalVersionId": "3",
+      "clubId": 1438,
+      "leagueId": 308,
+      "countryId": 54,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        21,
+        22,
+        4
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        88,
+        82,
+        80,
+        83,
+        50,
+        76
+      ],
+      "hasDynamicImage": false,
+      "price": 13250,
+      "resourceId": 50415643,
+      "assetId": 83995
     }
   }
 }

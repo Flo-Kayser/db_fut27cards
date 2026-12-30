@@ -65,7 +65,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 4900,
+      "price": 4800,
       "resourceId": 75162,
       "assetId": 75162
     },
@@ -299,7 +299,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 500,
       "resourceId": 240453,
       "assetId": 240453
     },
@@ -340,7 +340,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1100,
       "resourceId": 241522,
       "assetId": 241522
     },
@@ -374,7 +374,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 500,
       "resourceId": 241976,
       "assetId": 241976
     },
@@ -418,7 +418,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 850,
       "resourceId": 245597,
       "assetId": 245597
     },
@@ -496,7 +496,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 900,
       "resourceId": 255471,
       "assetId": 255471
     },
@@ -575,7 +575,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 1000,
       "resourceId": 259070,
       "assetId": 259070
     },
@@ -649,7 +649,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1300,
       "resourceId": 264191,
       "assetId": 264191
     },
@@ -727,7 +727,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 450,
       "resourceId": 264438,
       "assetId": 264438
     },
@@ -764,7 +764,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 550,
       "resourceId": 268468,
       "assetId": 268468
     },
@@ -805,7 +805,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 550,
       "resourceId": 269922,
       "assetId": 269922
     },
@@ -853,7 +853,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 2200,
+      "price": 2800,
       "resourceId": 271132,
       "assetId": 271132
     },
@@ -895,7 +895,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 450,
       "resourceId": 271495,
       "assetId": 271495
     },
@@ -930,7 +930,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 500,
       "resourceId": 276304,
       "assetId": 276304
     },
@@ -967,7 +967,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 450,
       "resourceId": 277871,
       "assetId": 277871
     },
@@ -1009,7 +1009,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 550,
       "resourceId": 279769,
       "assetId": 279769
     },
@@ -1048,7 +1048,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 550,
       "resourceId": 279896,
       "assetId": 279896
     },
@@ -1060,7 +1060,7 @@
       "leagueId": 308,
       "countryId": 54,
       "versionId": "33",
-      "rating": 86,
+      "rating": 87,
       "preferredFoot": "Right",
       "weakFoot": 3,
       "skillMoves": 4,
@@ -1103,15 +1103,15 @@
         144
       ],
       "attributes": [
-        96,
-        83,
-        81,
-        85,
-        34,
-        72
+        97,
+        84,
+        82,
+        86,
+        35,
+        73
       ],
       "hasDynamicImage": false,
-      "price": 21000,
+      "price": 23000,
       "resourceId": 50602780,
       "assetId": 271132
     },
@@ -1139,7 +1139,8 @@
         12,
         14,
         18,
-        25
+        25,
+        8
       ],
       "playStylesPlus": [],
       "rolesPlus": [
@@ -1170,13 +1171,75 @@
         74,
         80,
         84,
-        78,
-        81
+        79,
+        82
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 14750,
       "resourceId": 50611417,
       "assetId": 279769
+    },
+    "84157212": {
+      "name": "Gabriel Silva",
+      "cardName": "Gabriel Silva",
+      "originalVersionId": "3",
+      "clubId": 1896,
+      "leagueId": 308,
+      "countryId": 54,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "RM",
+      "possiblePositions": [
+        "LM",
+        "LW",
+        "RM",
+        "RW",
+        "ST"
+      ],
+      "playStyles": [
+        20,
+        25,
+        3,
+        7
+      ],
+      "playStylesPlus": [
+        0
+      ],
+      "rolesPlus": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        96,
+        79,
+        77,
+        82,
+        37,
+        70
+      ],
+      "hasDynamicImage": false,
+      "price": 13500,
+      "resourceId": 84157212,
+      "assetId": 271132
     }
   }
 }

@@ -137,46 +137,9 @@
         61
       ],
       "hasDynamicImage": false,
-      "price": 4900,
+      "price": 0,
       "resourceId": 78115,
       "assetId": 78115
-    },
-    "79284": {
-      "name": "Lee Bonis",
-      "cardName": "Bonis",
-      "originalVersionId": "0",
-      "clubId": 1924,
-      "leagueId": 61,
-      "countryId": 35,
-      "versionId": "2000",
-      "rating": 63,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        5
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42,
-        44
-      ],
-      "attributes": [
-        73,
-        62,
-        47,
-        61,
-        27,
-        68
-      ],
-      "hasDynamicImage": false,
-      "price": 250,
-      "resourceId": 79284,
-      "assetId": 79284
     },
     "80473": {
       "name": "Malik Owolabi-Belewu",
@@ -317,7 +280,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 5000,
+      "price": 4500,
       "resourceId": 87914,
       "assetId": 87914
     },
@@ -425,7 +388,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 3600,
       "resourceId": 194122,
       "assetId": 194122
     },
@@ -539,7 +502,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 4500,
+      "price": 5000,
       "resourceId": 226102,
       "assetId": 226102
     },
@@ -1054,6 +1017,48 @@
       "price": 250,
       "resourceId": 267419,
       "assetId": 267419
+    },
+    "50410932": {
+      "name": "Lee Bonis",
+      "cardName": "Bonis",
+      "originalVersionId": "3",
+      "clubId": 1924,
+      "leagueId": 61,
+      "countryId": 35,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        1,
+        25,
+        29,
+        5
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        87,
+        82,
+        70,
+        81,
+        45,
+        85
+      ],
+      "hasDynamicImage": false,
+      "price": 12500,
+      "resourceId": 50410932,
+      "assetId": 79284
     },
     "50576519": {
       "name": "Joel Randall",

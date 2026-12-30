@@ -47,7 +47,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 5211000,
+    "price": 5192000,
     "resourceId": 84161323,
     "assetId": 275243,
     "cardName": "Hamm",
@@ -111,7 +111,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 1919000,
+    "price": 1938000,
     "resourceId": 117718155,
     "assetId": 277643,
     "cardName": "Lamine Yamal",
@@ -231,7 +231,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 1436000,
+    "price": 1399000,
     "resourceId": 84112844,
     "assetId": 226764,
     "cardName": "Best",
@@ -286,7 +286,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 312000,
+    "price": 320000,
     "resourceId": 84076126,
     "assetId": 190046,
     "cardName": "Sócrates",
@@ -336,7 +336,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 290000,
+    "price": 324000,
     "resourceId": 83887168,
     "assetId": 1088,
     "cardName": "Nesta",
@@ -382,7 +382,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 315000,
+    "price": 354000,
     "resourceId": 67310990,
     "assetId": 202126,
     "cardName": "Kane",
@@ -445,7 +445,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 293000,
+    "price": 294000,
     "resourceId": 50558750,
     "assetId": 227102,
     "cardName": "Graham Hansen",
@@ -550,7 +550,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 240000,
+    "price": 260000,
     "resourceId": 50543846,
     "assetId": 212198,
     "cardName": "Bruno Fernandes",
@@ -625,7 +625,7 @@
       90
     ],
     "hasDynamicImage": true,
-    "price": 185000,
+    "price": 194000,
     "resourceId": 50602321,
     "assetId": 270673,
     "cardName": "Zaïre-Emery",
@@ -734,7 +734,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "price": 60500,
+    "price": 60000,
     "resourceId": 50578905,
     "assetId": 247257,
     "cardName": "Ibañez",
@@ -802,7 +802,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 26500,
+    "price": 26250,
     "resourceId": 50603811,
     "assetId": 272163,
     "cardName": "Elena Julve",
@@ -868,11 +868,73 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14500,
     "resourceId": 50603742,
     "assetId": 272094,
     "cardName": "Fiamma Benítez",
     "name": "Fiamma Benítez"
+  },
+  {
+    "clubId": 1896,
+    "leagueId": 308,
+    "countryId": 54,
+    "versionId": 33,
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "LM",
+      "LW",
+      "RM",
+      "RW",
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      20,
+      23,
+      3,
+      7
+    ],
+    "playStylesPlus": [
+      25
+    ],
+    "rolesPlus": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      97,
+      84,
+      82,
+      86,
+      35,
+      73
+    ],
+    "hasDynamicImage": false,
+    "price": 23000,
+    "resourceId": 50602780,
+    "assetId": 271132,
+    "cardName": "Gabriel Silva",
+    "name": "Gabriel Silva"
   },
   {
     "clubId": 116326,
@@ -932,7 +994,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 19750,
+    "price": 19500,
     "resourceId": 50597057,
     "assetId": 265409,
     "cardName": "Levels",
@@ -993,7 +1055,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 168000,
+    "price": 174000,
     "resourceId": 50596101,
     "assetId": 264453,
     "cardName": "van de Ven",
@@ -1059,7 +1121,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 20750,
+    "price": 21250,
     "resourceId": 50574082,
     "assetId": 242434,
     "cardName": "Jones",
@@ -1131,67 +1193,5 @@
     "assetId": 227796,
     "cardName": "Pulisic",
     "name": "Christian Pulisic"
-  },
-  {
-    "clubId": 1896,
-    "leagueId": 308,
-    "countryId": 54,
-    "versionId": 33,
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 4,
-    "preferredPosition": "LW",
-    "possiblePositions": [
-      "LM",
-      "LW",
-      "RM",
-      "RW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      20,
-      23,
-      3,
-      7
-    ],
-    "playStylesPlus": [
-      25
-    ],
-    "rolesPlus": [
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      129,
-      130,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      96,
-      83,
-      81,
-      85,
-      34,
-      72
-    ],
-    "hasDynamicImage": false,
-    "price": 21000,
-    "resourceId": 50602780,
-    "assetId": 271132,
-    "cardName": "Gabriel Silva",
-    "name": "Gabriel Silva"
   }
 ]

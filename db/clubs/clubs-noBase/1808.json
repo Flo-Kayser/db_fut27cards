@@ -87,7 +87,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 18500,
+      "price": 18250,
       "resourceId": 50522413,
       "assetId": 190765
     },
@@ -147,7 +147,7 @@
       "leagueId": 13,
       "countryId": 7,
       "versionId": "105",
-      "rating": 86,
+      "rating": 87,
       "preferredFoot": "Left",
       "weakFoot": 4,
       "skillMoves": 3,
@@ -182,15 +182,15 @@
         147
       ],
       "attributes": [
-        86,
-        81,
         87,
-        84,
-        81,
-        82
+        82,
+        88,
+        85,
+        82,
+        83
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 13500,
       "resourceId": 50583127,
       "assetId": 251479
     },
@@ -243,7 +243,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 18500,
+      "price": 17000,
       "resourceId": 50589048,
       "assetId": 257400
     },
@@ -305,7 +305,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 14750,
+      "price": 16000,
       "resourceId": 50600926,
       "assetId": 269278
     },
@@ -351,6 +351,68 @@
       "resourceId": 50606840,
       "assetId": 275192
     },
+    "50608931": {
+      "name": "Jack Hinshelwood",
+      "cardName": "Hinshelwood",
+      "originalVersionId": "3",
+      "clubId": 1808,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "3",
+      "rating": 85,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 3,
+      "preferredPosition": "CAM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM",
+        "RB"
+      ],
+      "playStyles": [
+        11,
+        16,
+        19,
+        6
+      ],
+      "playStylesPlus": [
+        9
+      ],
+      "rolesPlus": [
+        103,
+        104,
+        105,
+        106,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        146,
+        149
+      ],
+      "attributes": [
+        80,
+        79,
+        85,
+        85,
+        82,
+        80
+      ],
+      "hasDynamicImage": false,
+      "price": 13750,
+      "resourceId": 50608931,
+      "assetId": 277283
+    },
     "67308779": {
       "name": "Lewis Dunk",
       "cardName": "Dunk",
@@ -388,7 +450,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 14750,
       "resourceId": 67308779,
       "assetId": 199915
     },
@@ -430,7 +492,7 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 84500,
+      "price": 69500,
       "resourceId": 67384056,
       "assetId": 275192
     },

@@ -175,43 +175,6 @@
     "resourceId": 78949,
     "assetId": 78949
   },
-  "79284": {
-    "name": "Lee Bonis",
-    "cardName": "Bonis",
-    "originalVersionId": "0",
-    "clubId": 1924,
-    "leagueId": 61,
-    "countryId": 35,
-    "versionId": "2000",
-    "rating": 63,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 2,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      5
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      42,
-      44
-    ],
-    "attributes": [
-      73,
-      62,
-      47,
-      61,
-      27,
-      68
-    ],
-    "hasDynamicImage": false,
-    "price": 250,
-    "resourceId": 79284,
-    "assetId": 79284
-  },
   "80881": {
     "name": "Lewis McCann",
     "cardName": "McCann",
@@ -648,7 +611,7 @@
       55
     ],
     "hasDynamicImage": false,
-    "price": 700,
+    "price": 550,
     "resourceId": 87991,
     "assetId": 87991
   },
@@ -764,7 +727,7 @@
       60
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 3600,
     "resourceId": 194122,
     "assetId": 194122
   },
@@ -964,7 +927,7 @@
       64
     ],
     "hasDynamicImage": false,
-    "price": 650,
+    "price": 200,
     "resourceId": 212990,
     "assetId": 212990
   },
@@ -999,7 +962,7 @@
       75
     ],
     "hasDynamicImage": false,
-    "price": 600,
+    "price": 500,
     "resourceId": 213697,
     "assetId": 213697
   },
@@ -1654,7 +1617,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 1100,
+    "price": 700,
     "resourceId": 243908,
     "assetId": 243908
   },
@@ -2301,7 +2264,7 @@
       58
     ],
     "hasDynamicImage": false,
-    "price": 650,
+    "price": 400,
     "resourceId": 268415,
     "assetId": 268415
   },
@@ -2906,6 +2869,48 @@
     "resourceId": 50406913,
     "assetId": 75265
   },
+  "50410932": {
+    "name": "Lee Bonis",
+    "cardName": "Bonis",
+    "originalVersionId": "3",
+    "clubId": 1924,
+    "leagueId": 61,
+    "countryId": 35,
+    "versionId": "3",
+    "rating": 82,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      1,
+      25,
+      29,
+      5
+    ],
+    "playStylesPlus": [],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      87,
+      82,
+      70,
+      81,
+      45,
+      85
+    ],
+    "hasDynamicImage": false,
+    "price": 12500,
+    "resourceId": 50410932,
+    "assetId": 79284
+  },
   "50536060": {
     "name": "George Saville",
     "cardName": "Saville",
@@ -2943,7 +2948,7 @@
       71
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 400,
     "resourceId": 50536060,
     "assetId": 204412
   },
@@ -2981,7 +2986,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 350,
     "resourceId": 50536903,
     "assetId": 205255
   },
@@ -3073,7 +3078,7 @@
       85
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 14500,
     "resourceId": 50574189,
     "assetId": 242541
   },
@@ -3113,7 +3118,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 21000,
+    "price": 20000,
     "resourceId": 50605487,
     "assetId": 273839
   },
@@ -3160,7 +3165,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 17250,
+    "price": 16750,
     "resourceId": 50607718,
     "assetId": 276070
   },
@@ -3209,7 +3214,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 17000,
+    "price": 17250,
     "resourceId": 50608343,
     "assetId": 276695
   },
@@ -3309,7 +3314,7 @@
       73
     ],
     "hasDynamicImage": true,
-    "price": 1436000,
+    "price": 1399000,
     "resourceId": 84112844,
     "assetId": 226764
   }

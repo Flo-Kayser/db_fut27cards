@@ -35,7 +35,7 @@
       66
     ],
     "hasDynamicImage": false,
-    "price": 17000,
+    "price": 14500,
     "resourceId": 1845,
     "assetId": 1845
   },
@@ -84,7 +84,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 86500,
+    "price": 89000,
     "resourceId": 84415,
     "assetId": 84415
   },
@@ -148,7 +148,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 293000,
+    "price": 294000,
     "resourceId": 50558750,
     "assetId": 227102
   },
@@ -198,7 +198,7 @@
       82
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 13250,
     "resourceId": 50558958,
     "assetId": 227310
   },
@@ -254,7 +254,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 13000,
     "resourceId": 50558971,
     "assetId": 227323
   },
@@ -311,7 +311,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 14000,
+    "sbcPrice": 13300,
     "price": 0,
     "resourceId": 50559017,
     "assetId": 227369
@@ -374,7 +374,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 14750,
+    "price": 14500,
     "resourceId": 50561539,
     "assetId": 229891
   },
@@ -428,57 +428,9 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 16000,
     "resourceId": 50569584,
     "assetId": 237936
-  },
-  "50570733": {
-    "name": "Erling Haaland",
-    "cardName": "Haaland",
-    "originalVersionId": "22",
-    "clubId": 10,
-    "leagueId": 13,
-    "countryId": 36,
-    "versionId": "22",
-    "rating": 92,
-    "preferredFoot": "Left",
-    "weakFoot": 4,
-    "skillMoves": 3,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      1,
-      2,
-      22,
-      29,
-      4,
-      6,
-      7
-    ],
-    "playStylesPlus": [
-      25
-    ],
-    "rolesPlus": [
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      89,
-      94,
-      74,
-      82,
-      48,
-      91
-    ],
-    "hasDynamicImage": true,
-    "price": 659000,
-    "resourceId": 50570733,
-    "assetId": 239085
   },
   "67155721": {
     "name": "Morten Gamst Pedersen",
@@ -583,7 +535,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 16000,
+    "price": 14750,
     "resourceId": 67192374,
     "assetId": 83510
   },
@@ -641,55 +593,9 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 95000,
+    "price": 90000,
     "resourceId": 67193279,
     "assetId": 84415
-  },
-  "84125165": {
-    "name": "Erling Haaland",
-    "cardName": "Haaland",
-    "originalVersionId": "3",
-    "clubId": 10,
-    "leagueId": 13,
-    "countryId": 36,
-    "versionId": "3",
-    "rating": 92,
-    "preferredFoot": "Left",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      1,
-      2,
-      29,
-      4,
-      5,
-      7
-    ],
-    "playStylesPlus": [
-      6
-    ],
-    "rolesPlus": [
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      88,
-      93,
-      73,
-      81,
-      49,
-      90
-    ],
-    "hasDynamicImage": true,
-    "price": 106000,
-    "resourceId": 84125165,
-    "assetId": 239085
   },
   "84161047": {
     "name": "John Arne Riise",
@@ -790,7 +696,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 28250,
+    "price": 29250,
     "resourceId": 117663177,
     "assetId": 222665
   },
@@ -848,8 +754,54 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 283000,
+    "price": 328000,
     "resourceId": 134480591,
     "assetId": 262863
+  },
+  "151234029": {
+    "name": "Erling Haaland",
+    "cardName": "Haaland",
+    "originalVersionId": "3",
+    "clubId": 10,
+    "leagueId": 13,
+    "countryId": 36,
+    "versionId": "3",
+    "rating": 93,
+    "preferredFoot": "Left",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      2,
+      25,
+      29,
+      4,
+      5,
+      7
+    ],
+    "playStylesPlus": [
+      6
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      89,
+      94,
+      75,
+      83,
+      50,
+      91
+    ],
+    "hasDynamicImage": false,
+    "price": 370000,
+    "resourceId": 151234029,
+    "assetId": 239085
   }
 }

@@ -1,41 +1,6 @@
 {
   "clubName": "R. Union St.-G.",
   "players": {
-    "74443": {
-      "name": "Massiré Sylla",
-      "cardName": "Sylla",
-      "originalVersionId": "0",
-      "clubId": 2014,
-      "leagueId": 4,
-      "countryId": 136,
-      "versionId": "2000",
-      "rating": 61,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 2,
-      "preferredPosition": "CB",
-      "possiblePositions": [
-        "CB",
-        "CDM"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        11
-      ],
-      "attributes": [
-        46,
-        40,
-        45,
-        56,
-        59,
-        69
-      ],
-      "hasDynamicImage": false,
-      "price": 200,
-      "resourceId": 74443,
-      "assetId": 74443
-    },
     "76976": {
       "name": "Marc Giger",
       "cardName": "Giger",
@@ -420,7 +385,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 350,
       "resourceId": 235572,
       "assetId": 235572
     },
@@ -501,7 +466,7 @@
         77
       ],
       "hasDynamicImage": false,
-      "price": 800,
+      "price": 300,
       "resourceId": 247972,
       "assetId": 247972
     },
@@ -965,6 +930,54 @@
       "resourceId": 275197,
       "assetId": 275197
     },
+    "50406091": {
+      "name": "Massiré Sylla",
+      "cardName": "Sylla",
+      "originalVersionId": "3",
+      "clubId": 2014,
+      "leagueId": 4,
+      "countryId": 136,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 2,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB",
+        "CDM"
+      ],
+      "playStyles": [
+        17,
+        18,
+        19,
+        28
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        148,
+        149
+      ],
+      "attributes": [
+        76,
+        61,
+        68,
+        77,
+        80,
+        86
+      ],
+      "hasDynamicImage": false,
+      "price": 11750,
+      "resourceId": 50406091,
+      "assetId": 74443
+    },
     "50407937": {
       "name": "Denzel De Roeve",
       "cardName": "De Roeve",
@@ -1036,7 +1049,7 @@
         43
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 50610102,
       "assetId": 278454
     }

@@ -154,40 +154,6 @@
       "resourceId": 202464,
       "assetId": 202464
     },
-    "202686": {
-      "name": "Nahki Wells",
-      "cardName": "Wells",
-      "originalVersionId": "0",
-      "clubId": 1923,
-      "leagueId": 60,
-      "countryId": 68,
-      "versionId": "2001",
-      "rating": 66,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        42
-      ],
-      "attributes": [
-        66,
-        67,
-        63,
-        68,
-        43,
-        62
-      ],
-      "hasDynamicImage": false,
-      "price": 400,
-      "resourceId": 202686,
-      "assetId": 202686
-    },
     "205054": {
       "name": "Kal Naismith",
       "cardName": "Naismith",
@@ -223,7 +189,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 500,
       "resourceId": 205054,
       "assetId": 205054
     },
@@ -497,7 +463,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 400,
+      "price": 550,
       "resourceId": 240912,
       "assetId": 240912
     },
@@ -989,6 +955,48 @@
       "resourceId": 279739,
       "assetId": 279739
     },
+    "50534334": {
+      "name": "Nahki Wells",
+      "cardName": "Wells",
+      "originalVersionId": "3",
+      "clubId": 1923,
+      "leagueId": 60,
+      "countryId": 68,
+      "versionId": "3",
+      "rating": 82,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        22,
+        4,
+        7,
+        9
+      ],
+      "playStylesPlus": [],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        82,
+        83,
+        80,
+        84,
+        59,
+        78
+      ],
+      "hasDynamicImage": false,
+      "price": 13500,
+      "resourceId": 50534334,
+      "assetId": 202686
+    },
     "50600091": {
       "name": "Daniel Gore",
       "cardName": "Gore",
@@ -1022,7 +1030,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 50600091,
       "assetId": 268443
     },
