@@ -181,7 +181,7 @@
       65
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 200,
     "resourceId": 81233,
     "assetId": 81233
   },
@@ -433,7 +433,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 400,
+    "price": 200,
     "resourceId": 192342,
     "assetId": 192342
   },
@@ -512,7 +512,7 @@
       74
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 200,
     "resourceId": 214169,
     "assetId": 214169
   },
@@ -549,7 +549,7 @@
       77
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 200,
     "resourceId": 214584,
     "assetId": 214584
   },
@@ -591,7 +591,7 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 300,
+    "price": 250,
     "resourceId": 215071,
     "assetId": 215071
   },
@@ -751,7 +751,7 @@
       64
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 200,
     "resourceId": 234955,
     "assetId": 234955
   },
@@ -829,7 +829,7 @@
       73
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 200,
     "resourceId": 242267,
     "assetId": 242267
   },
@@ -979,7 +979,7 @@
       66
     ],
     "hasDynamicImage": false,
-    "price": 350,
+    "price": 200,
     "resourceId": 251841,
     "assetId": 251841
   },
@@ -1132,5 +1132,61 @@
     "price": 350,
     "resourceId": 274245,
     "assetId": 274245
+  },
+  "50530358": {
+    "name": "James Rodríguez",
+    "cardName": "Rodríguez",
+    "originalVersionId": "59",
+    "clubId": 101100,
+    "leagueId": 2209,
+    "countryId": 56,
+    "versionId": "59",
+    "rating": 87,
+    "preferredFoot": "Left",
+    "weakFoot": 5,
+    "skillMoves": 4,
+    "preferredPosition": "CAM",
+    "possiblePositions": [
+      "CAM",
+      "CM",
+      "RW"
+    ],
+    "playStyles": [
+      13,
+      2,
+      20,
+      6,
+      8
+    ],
+    "playStylesPlus": [
+      9
+    ],
+    "rolesPlus": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "attributes": [
+      87,
+      89,
+      92,
+      88,
+      55,
+      72
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 27500,
+    "price": 0,
+    "resourceId": 50530358,
+    "assetId": 198710
   }
 }
