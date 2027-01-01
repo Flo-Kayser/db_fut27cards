@@ -32,7 +32,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 74606,
       "assetId": 74606
     },
@@ -137,7 +137,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1700,
       "resourceId": 75378,
       "assetId": 75378
     },
@@ -600,7 +600,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 269197,
       "assetId": 269197
     },
@@ -636,7 +636,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 269639,
       "assetId": 269639
     },
@@ -841,7 +841,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 50567943,
       "assetId": 236295
     },
@@ -885,7 +885,7 @@
         63
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 50579377,
       "assetId": 247729
     },
@@ -926,7 +926,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 50600270,
       "assetId": 268622
     },
@@ -965,34 +965,36 @@
         66
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 250,
       "resourceId": 50604373,
       "assetId": 272725
     },
-    "117515210": {
+    "134292426": {
       "name": "Yassir Zabiri",
       "cardName": "Zabiri",
-      "originalVersionId": "86",
+      "originalVersionId": "52",
       "clubId": 456,
       "leagueId": 53,
       "countryId": 129,
-      "versionId": "86",
-      "rating": 86,
+      "versionId": "52",
+      "rating": 91,
       "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
+      "weakFoot": 4,
+      "skillMoves": 4,
       "preferredPosition": "ST",
       "possiblePositions": [
         "ST"
       ],
       "playStyles": [
         0,
+        13,
         20,
         21,
-        25,
+        25
+      ],
+      "playStylesPlus": [
         6
       ],
-      "playStylesPlus": [],
       "rolesPlus": [
         141,
         142,
@@ -1000,17 +1002,16 @@
         144
       ],
       "attributes": [
-        90,
-        87,
-        78,
-        87,
-        43,
-        77
+        93,
+        91,
+        84,
+        91,
+        48,
+        82
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 11350,
-      "price": 0,
-      "resourceId": 117515210,
+      "price": 790000,
+      "resourceId": 134292426,
       "assetId": 74698
     }
   }

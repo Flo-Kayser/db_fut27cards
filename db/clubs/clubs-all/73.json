@@ -79,7 +79,7 @@
         56
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 500,
       "resourceId": 78549,
       "assetId": 78549
     },
@@ -121,7 +121,7 @@
         55
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 350,
       "resourceId": 80674,
       "assetId": 80674
     },
@@ -270,7 +270,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 3000,
+      "price": 4700,
       "resourceId": 207865,
       "assetId": 207865
     },
@@ -355,7 +355,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 2400,
       "resourceId": 226271,
       "assetId": 226271
     },
@@ -405,7 +405,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 339000,
+      "price": 366000,
       "resourceId": 231443,
       "assetId": 231443
     },
@@ -450,7 +450,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 10000,
+      "price": 12250,
       "resourceId": 235212,
       "assetId": 235212
     },
@@ -577,7 +577,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 14750,
+      "price": 12250,
       "resourceId": 247635,
       "assetId": 247635
     },
@@ -658,7 +658,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 36250,
+      "price": 37000,
       "resourceId": 252145,
       "assetId": 252145
     },
@@ -704,7 +704,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 15000,
+      "price": 16500,
       "resourceId": 255253,
       "assetId": 255253
     },
@@ -967,7 +967,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 4300,
+      "price": 3000,
       "resourceId": 271421,
       "assetId": 271421
     },
@@ -1013,7 +1013,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 6200,
+      "price": 7400,
       "resourceId": 272834,
       "assetId": 272834
     },
@@ -1164,7 +1164,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 12000,
+      "price": 12750,
       "resourceId": 50412322,
       "assetId": 80674
     },
@@ -1203,7 +1203,7 @@
         66
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 0,
       "resourceId": 50418505,
       "assetId": 86857
     },
@@ -1246,7 +1246,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 21500,
+      "price": 20000,
       "resourceId": 50539513,
       "assetId": 207865
     },
@@ -1300,7 +1300,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 148000,
+      "price": 159000,
       "resourceId": 50557919,
       "assetId": 226271
     },
@@ -1360,7 +1360,7 @@
         71
       ],
       "hasDynamicImage": true,
-      "price": 2946000,
+      "price": 3029000,
       "resourceId": 50563091,
       "assetId": 231443
     },
@@ -1474,7 +1474,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 309000,
+      "price": 330000,
       "resourceId": 50579283,
       "assetId": 247635
     },
@@ -1526,7 +1526,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 800000,
+      "price": 824000,
       "resourceId": 50583793,
       "assetId": 252145
     },
@@ -1590,7 +1590,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 819000,
+      "price": 811000,
       "resourceId": 50586901,
       "assetId": 255253
     },
@@ -1641,7 +1641,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 236000,
+      "price": 224000,
       "resourceId": 50587844,
       "assetId": 256196
     },
@@ -1689,7 +1689,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 49500,
+      "price": 50000,
       "resourceId": 50590026,
       "assetId": 258378
     },
@@ -1823,7 +1823,7 @@
         90
       ],
       "hasDynamicImage": true,
-      "price": 200000,
+      "price": 213000,
       "resourceId": 50602321,
       "assetId": 270673
     },
@@ -1886,7 +1886,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 565000,
+      "price": 549000,
       "resourceId": 50603069,
       "assetId": 271421
     },
@@ -1926,7 +1926,7 @@
         85
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 18500,
       "resourceId": 67349089,
       "assetId": 240225
     },
@@ -1980,6 +1980,52 @@
       "price": 0,
       "resourceId": 67350325,
       "assetId": 241461
+    },
+    "84093945": {
+      "name": "Marquinhos",
+      "cardName": "Marquinhos",
+      "originalVersionId": "52",
+      "clubId": 73,
+      "leagueId": 16,
+      "countryId": 54,
+      "versionId": "52",
+      "rating": 90,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 3,
+      "preferredPosition": "CB",
+      "possiblePositions": [
+        "CB"
+      ],
+      "playStyles": [
+        14,
+        15,
+        16,
+        18,
+        19,
+        9
+      ],
+      "playStylesPlus": [
+        17
+      ],
+      "rolesPlus": [
+        111,
+        112,
+        113,
+        148
+      ],
+      "attributes": [
+        81,
+        60,
+        78,
+        77,
+        92,
+        87
+      ],
+      "hasDynamicImage": true,
+      "price": 125000,
+      "resourceId": 84093945,
+      "assetId": 207865
     },
     "84133715": {
       "name": "Khvicha Kvaratskhelia",
@@ -2036,7 +2082,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 401000,
+      "price": 441000,
       "resourceId": 84133715,
       "assetId": 247635
     },
@@ -2088,7 +2134,7 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 1000000,
+      "price": 963000,
       "resourceId": 84138225,
       "assetId": 252145
     },
@@ -2158,7 +2204,7 @@
         83
       ],
       "hasDynamicImage": true,
-      "price": 289000,
+      "price": 309000,
       "resourceId": 84157501,
       "assetId": 271421
     }

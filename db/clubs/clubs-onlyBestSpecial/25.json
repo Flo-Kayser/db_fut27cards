@@ -42,64 +42,9 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 12250,
       "resourceId": 50539510,
       "assetId": 207862
-    },
-    "50601353": {
-      "name": "Derry Scherhant",
-      "cardName": "Scherhant",
-      "originalVersionId": "3",
-      "clubId": 25,
-      "leagueId": 19,
-      "countryId": 21,
-      "versionId": "3",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW",
-        "ST"
-      ],
-      "playStyles": [
-        21,
-        22,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        127,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134,
-        138,
-        139,
-        140,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        86,
-        78,
-        75,
-        83,
-        37,
-        74
-      ],
-      "hasDynamicImage": true,
-      "price": 16000,
-      "resourceId": 50601353,
-      "assetId": 269705
     },
     "67371770": {
       "name": "Yannik Engelhardt",
@@ -145,9 +90,69 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 23000,
       "resourceId": 67371770,
       "assetId": 262906
+    },
+    "117710217": {
+      "name": "Derry Scherhant",
+      "cardName": "Scherhant",
+      "originalVersionId": "52",
+      "clubId": 25,
+      "leagueId": 19,
+      "countryId": 21,
+      "versionId": "52",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        20,
+        22,
+        6,
+        7,
+        8
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        90,
+        86,
+        85,
+        86,
+        41,
+        76
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 9100,
+      "price": 0,
+      "resourceId": 117710217,
+      "assetId": 269705
     }
   }
 }

@@ -40,7 +40,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 600,
       "resourceId": 74431,
       "assetId": 74431
     },
@@ -76,7 +76,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 76570,
       "assetId": 76570
     },
@@ -148,7 +148,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 550,
       "resourceId": 207897,
       "assetId": 207897
     },
@@ -229,7 +229,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 950,
       "resourceId": 209846,
       "assetId": 209846
     },
@@ -421,7 +421,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 234833,
       "assetId": 234833
     },
@@ -459,7 +459,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 234875,
       "assetId": 234875
     },
@@ -504,7 +504,7 @@
         44
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 239696,
       "assetId": 239696
     },
@@ -587,7 +587,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 300,
       "resourceId": 250931,
       "assetId": 250931
     },
@@ -663,7 +663,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 700,
       "resourceId": 259750,
       "assetId": 259750
     },
@@ -707,7 +707,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 1400,
+      "price": 750,
       "resourceId": 262666,
       "assetId": 262666
     },
@@ -743,7 +743,7 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 4400,
+      "price": 6400,
       "resourceId": 262668,
       "assetId": 262668
     },
@@ -782,7 +782,7 @@
         67
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 450,
       "resourceId": 263022,
       "assetId": 263022
     },
@@ -855,7 +855,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 400,
       "resourceId": 270923,
       "assetId": 270923
     },
@@ -893,7 +893,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 279045,
       "assetId": 279045
     },
@@ -934,7 +934,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 279115,
       "assetId": 279115
     },
@@ -979,7 +979,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 12250,
       "resourceId": 50539510,
       "assetId": 207862
     },
@@ -1015,64 +1015,9 @@
         74
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 50594316,
       "assetId": 262668
-    },
-    "50601353": {
-      "name": "Derry Scherhant",
-      "cardName": "Scherhant",
-      "originalVersionId": "3",
-      "clubId": 25,
-      "leagueId": 19,
-      "countryId": 21,
-      "versionId": "3",
-      "rating": 80,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 4,
-      "preferredPosition": "LM",
-      "possiblePositions": [
-        "CAM",
-        "LM",
-        "LW",
-        "ST"
-      ],
-      "playStyles": [
-        21,
-        22,
-        7
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        127,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134,
-        138,
-        139,
-        140,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        86,
-        78,
-        75,
-        83,
-        37,
-        74
-      ],
-      "hasDynamicImage": true,
-      "price": 16000,
-      "resourceId": 50601353,
-      "assetId": 269705
     },
     "67371770": {
       "name": "Yannik Engelhardt",
@@ -1118,9 +1063,69 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 20000,
+      "price": 23000,
       "resourceId": 67371770,
       "assetId": 262906
+    },
+    "117710217": {
+      "name": "Derry Scherhant",
+      "cardName": "Scherhant",
+      "originalVersionId": "52",
+      "clubId": 25,
+      "leagueId": 19,
+      "countryId": 21,
+      "versionId": "52",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "CAM",
+        "LM",
+        "LW",
+        "ST"
+      ],
+      "playStyles": [
+        20,
+        22,
+        6,
+        7,
+        8
+      ],
+      "playStylesPlus": [
+        21
+      ],
+      "rolesPlus": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        90,
+        86,
+        85,
+        86,
+        41,
+        76
+      ],
+      "hasDynamicImage": true,
+      "sbcPrice": 9100,
+      "price": 0,
+      "resourceId": 117710217,
+      "assetId": 269705
     }
   }
 }

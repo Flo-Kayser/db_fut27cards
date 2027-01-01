@@ -221,6 +221,19 @@
         "tertiaryColor": "#ff4be0"
       }
     },
+    "52": {
+      "count": 34,
+      "file": "db/versions/52.json",
+      "details": {
+        "name": "Running Riot",
+        "hasStrip": true,
+        "createdAt": "2026-12-25T18:15:01.665Z",
+        "url": "https://assets.easysbc.io/fc27/cards/e_52_0.png",
+        "primaryColor": "#fff1d5",
+        "secondaryColor": "#7a210c",
+        "tertiaryColor": "#ff4e4e"
+      }
+    },
     "53": {
       "count": 1,
       "file": "db/versions/53.json",
@@ -639,8 +652,8 @@
     }
   },
   "meta": {
-    "totalVersions": 49,
-    "totalVersionsWithoutBase": 46,
-    "updatedAt": "2026-12-31T23:26:57.032Z"
+    "totalVersions": 50,
+    "totalVersionsWithoutBase": 47,
+    "updatedAt": "2027-01-01T23:29:14.406Z"
   }
 }

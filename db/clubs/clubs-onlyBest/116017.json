@@ -31,7 +31,7 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 800,
       "resourceId": 74822,
       "assetId": 74822
     },
@@ -141,7 +141,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 1700,
       "resourceId": 227254,
       "assetId": 227254
     },
@@ -182,7 +182,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 3400,
+      "price": 4000,
       "resourceId": 233746,
       "assetId": 233746
     },
@@ -504,7 +504,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 950,
+      "price": 1600,
       "resourceId": 264875,
       "assetId": 264875
     },
@@ -538,7 +538,7 @@
         51
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 264996,
       "assetId": 264996
     },
@@ -617,7 +617,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 600,
+      "price": 450,
       "resourceId": 266451,
       "assetId": 266451
     },
@@ -737,64 +737,6 @@
       "resourceId": 279532,
       "assetId": 279532
     },
-    "50577478": {
-      "name": "Yui Hasegawa",
-      "cardName": "Hasegawa",
-      "originalVersionId": "31",
-      "clubId": 116017,
-      "leagueId": 2216,
-      "countryId": 163,
-      "versionId": "31",
-      "rating": 89,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 4,
-      "preferredPosition": "CDM",
-      "possiblePositions": [
-        "CAM",
-        "CDM",
-        "CM"
-      ],
-      "playStyles": [
-        11,
-        13,
-        14,
-        16,
-        24,
-        8
-      ],
-      "playStylesPlus": [
-        9
-      ],
-      "rolesPlus": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        131,
-        132,
-        133,
-        134,
-        149
-      ],
-      "attributes": [
-        81,
-        75,
-        89,
-        89,
-        85,
-        79
-      ],
-      "hasDynamicImage": true,
-      "price": 27250,
-      "resourceId": 50577478,
-      "assetId": 245830
-    },
     "50577867": {
       "name": "Khadija Shaw",
       "cardName": "Shaw",
@@ -834,7 +776,7 @@
         89
       ],
       "hasDynamicImage": true,
-      "price": 40000,
+      "price": 44000,
       "resourceId": 50577867,
       "assetId": 246219
     },
@@ -1011,9 +953,68 @@
         67
       ],
       "hasDynamicImage": true,
-      "price": 12750,
+      "price": 14000,
       "resourceId": 50607554,
       "assetId": 275906
+    },
+    "84131910": {
+      "name": "Yui Hasegawa",
+      "cardName": "Hasegawa",
+      "originalVersionId": "52",
+      "clubId": 116017,
+      "leagueId": 2216,
+      "countryId": 163,
+      "versionId": "52",
+      "rating": 90,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "CDM",
+      "possiblePositions": [
+        "CAM",
+        "CDM",
+        "CM"
+      ],
+      "playStyles": [
+        13,
+        16,
+        17,
+        20,
+        24,
+        8,
+        9
+      ],
+      "playStylesPlus": [
+        11
+      ],
+      "rolesPlus": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        131,
+        132,
+        133,
+        134,
+        149
+      ],
+      "attributes": [
+        85,
+        76,
+        90,
+        90,
+        87,
+        80
+      ],
+      "hasDynamicImage": true,
+      "price": 85500,
+      "resourceId": 84131910,
+      "assetId": 245830
     },
     "117697520": {
       "name": "Lauren Hemp",
@@ -1059,7 +1060,7 @@
         74
       ],
       "hasDynamicImage": true,
-      "price": 26750,
+      "price": 32000,
       "resourceId": 117697520,
       "assetId": 257008
     }

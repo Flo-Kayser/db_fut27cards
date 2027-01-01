@@ -1,4 +1,61 @@
 {
   "clubName": "Birmingham City",
-  "players": {}
+  "players": {
+    "50599709": {
+      "name": "Océane Hurtré",
+      "cardName": "Hurtré",
+      "originalVersionId": "52",
+      "clubId": 116019,
+      "leagueId": 2216,
+      "countryId": 18,
+      "versionId": "52",
+      "rating": 86,
+      "preferredFoot": "Left",
+      "weakFoot": 3,
+      "skillMoves": 5,
+      "preferredPosition": "LW",
+      "possiblePositions": [
+        "LB",
+        "LM",
+        "LW"
+      ],
+      "playStyles": [
+        0,
+        10,
+        12,
+        21,
+        22,
+        6
+      ],
+      "playStylesPlus": [
+        20
+      ],
+      "rolesPlus": [
+        107,
+        108,
+        109,
+        110,
+        127,
+        128,
+        129,
+        130,
+        138,
+        139,
+        140,
+        147
+      ],
+      "attributes": [
+        87,
+        82,
+        85,
+        90,
+        80,
+        82
+      ],
+      "hasDynamicImage": true,
+      "price": 11750,
+      "resourceId": 50599709,
+      "assetId": 268061
+    }
+  }
 }

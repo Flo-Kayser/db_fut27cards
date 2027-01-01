@@ -33,7 +33,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 300,
+      "price": 350,
       "resourceId": 73353,
       "assetId": 73353
     },
@@ -69,7 +69,7 @@
         54
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 85700,
       "assetId": 85700
     },
@@ -139,7 +139,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 350,
       "resourceId": 88606,
       "assetId": 88606
     },
@@ -179,7 +179,7 @@
         53
       ],
       "hasDynamicImage": false,
-      "price": 350,
+      "price": 400,
       "resourceId": 88609,
       "assetId": 88609
     },
@@ -288,7 +288,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 800,
       "resourceId": 229266,
       "assetId": 229266
     },
@@ -364,7 +364,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 1000,
       "resourceId": 231554,
       "assetId": 231554
     },
@@ -441,7 +441,7 @@
         68
       ],
       "hasDynamicImage": false,
-      "price": 1800,
+      "price": 750,
       "resourceId": 236764,
       "assetId": 236764
     },
@@ -481,7 +481,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 1300,
       "resourceId": 236822,
       "assetId": 236822
     },
@@ -519,7 +519,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 800,
       "resourceId": 244238,
       "assetId": 244238
     },
@@ -556,7 +556,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 1500,
+      "price": 850,
       "resourceId": 244591,
       "assetId": 244591
     },
@@ -600,7 +600,7 @@
         62
       ],
       "hasDynamicImage": false,
-      "price": 1200,
+      "price": 750,
       "resourceId": 247361,
       "assetId": 247361
     },
@@ -636,7 +636,7 @@
         69
       ],
       "hasDynamicImage": false,
-      "price": 1300,
+      "price": 1000,
       "resourceId": 248384,
       "assetId": 248384
     },
@@ -716,45 +716,9 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 7300,
+      "price": 6800,
       "resourceId": 262027,
       "assetId": 262027
-    },
-    "263063": {
-      "name": "James Trafford",
-      "cardName": "Trafford",
-      "originalVersionId": "0",
-      "clubId": 8,
-      "leagueId": 13,
-      "countryId": 14,
-      "versionId": "2002",
-      "rating": 79,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [
-        30
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        45
-      ],
-      "attributes": [
-        79,
-        77,
-        78,
-        80,
-        48,
-        78
-      ],
-      "hasDynamicImage": false,
-      "price": 700,
-      "resourceId": 263063,
-      "assetId": 263063
     },
     "270206": {
       "name": "Mateo Joseph",
@@ -792,7 +756,7 @@
         72
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 850,
       "resourceId": 270206,
       "assetId": 270206
     },
@@ -887,7 +851,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 19750,
+      "price": 18500,
       "resourceId": 50553139,
       "assetId": 221491
     },
@@ -978,7 +942,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 15000,
       "resourceId": 50568809,
       "assetId": 237161
     },
@@ -1033,7 +997,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 33500,
+      "price": 59000,
       "resourceId": 50574178,
       "assetId": 242530
     },
@@ -1082,6 +1046,47 @@
       "price": 650,
       "resourceId": 50586196,
       "assetId": 254548
+    },
+    "50594711": {
+      "name": "James Trafford",
+      "cardName": "Trafford",
+      "originalVersionId": "52",
+      "clubId": 8,
+      "leagueId": 13,
+      "countryId": 14,
+      "versionId": "52",
+      "rating": 86,
+      "preferredFoot": "Right",
+      "weakFoot": 3,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        30,
+        33
+      ],
+      "playStylesPlus": [
+        34
+      ],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        86,
+        85,
+        86,
+        88,
+        55,
+        84
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 50594711,
+      "assetId": 263063
     },
     "67344599": {
       "name": "Ethan Ampadu",

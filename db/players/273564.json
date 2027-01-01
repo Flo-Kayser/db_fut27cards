@@ -26,7 +26,7 @@
       57
     ],
     "hasDynamicImage": false,
-    "price": 250,
+    "price": 750,
     "resourceId": 273564,
     "assetId": 273564,
     "originalVersionId": 0
@@ -65,10 +65,53 @@
       68
     ],
     "hasDynamicImage": true,
-    "price": 15250,
+    "price": 15750,
     "resourceId": 67382428,
     "assetId": 273564,
     "originalVersionId": 3
+  },
+  "84159644": {
+    "clubId": 132392,
+    "leagueId": 68,
+    "countryId": 133,
+    "versionId": "52",
+    "rating": 88,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      2,
+      22,
+      25,
+      29,
+      6
+    ],
+    "playStylesPlus": [
+      7
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      90,
+      92,
+      81,
+      89,
+      35,
+      77
+    ],
+    "hasDynamicImage": true,
+    "price": 24750,
+    "resourceId": 84159644,
+    "assetId": 273564,
+    "originalVersionId": 52
   },
   "cardName": "Orban",
   "name": "Gift Orban"

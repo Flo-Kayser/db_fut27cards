@@ -228,7 +228,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 957000,
+    "price": 1047000,
     "resourceId": 50594853,
     "assetId": 263205
   },
@@ -269,64 +269,9 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 14000,
+    "price": 15250,
     "resourceId": 50599553,
     "assetId": 267905
-  },
-  "50600296": {
-    "name": "Selen Altunkulak",
-    "cardName": "Altunkulak",
-    "originalVersionId": "3",
-    "clubId": 132831,
-    "leagueId": 2218,
-    "countryId": 48,
-    "versionId": "3",
-    "rating": 80,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 3,
-    "preferredPosition": "LM",
-    "possiblePositions": [
-      "CAM",
-      "LM",
-      "LW",
-      "ST"
-    ],
-    "playStyles": [
-      0,
-      20,
-      3
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133,
-      134,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      84,
-      82,
-      76,
-      84,
-      67,
-      65
-    ],
-    "hasDynamicImage": true,
-    "price": 17500,
-    "resourceId": 50600296,
-    "assetId": 268648
   },
   "50609602": {
     "name": "Kenan Yıldız",
@@ -383,7 +328,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 210000,
+    "price": 200000,
     "resourceId": 50609602,
     "assetId": 277954
   },
@@ -498,23 +443,83 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 14250,
     "resourceId": 67316992,
     "assetId": 208128
   },
-  "117704821": {
+  "117709160": {
+    "name": "Selen Altunkulak",
+    "cardName": "Altunkulak",
+    "originalVersionId": "52",
+    "clubId": 132831,
+    "leagueId": 2218,
+    "countryId": 48,
+    "versionId": "52",
+    "rating": 86,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 3,
+    "preferredPosition": "LM",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      12,
+      13,
+      2,
+      20,
+      7,
+      8
+    ],
+    "playStylesPlus": [
+      0
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      90,
+      88,
+      85,
+      90,
+      73,
+      71
+    ],
+    "hasDynamicImage": true,
+    "price": 11750,
+    "resourceId": 117709160,
+    "assetId": 268648
+  },
+  "134482037": {
     "name": "Arda Güler",
     "cardName": "Güler",
-    "originalVersionId": "8",
+    "originalVersionId": "52",
     "clubId": 243,
     "leagueId": 53,
     "countryId": 48,
-    "versionId": "8",
-    "rating": 85,
+    "versionId": "52",
+    "rating": 87,
     "preferredFoot": "Left",
-    "weakFoot": 3,
+    "weakFoot": 4,
     "skillMoves": 4,
-    "preferredPosition": "CAM",
+    "preferredPosition": "RM",
     "possiblePositions": [
       "CAM",
       "CDM",
@@ -524,13 +529,15 @@
     ],
     "playStyles": [
       0,
-      11,
       13,
       20,
+      21,
       3,
       8
     ],
-    "playStylesPlus": [],
+    "playStylesPlus": [
+      11
+    ],
     "rolesPlus": [
       114,
       115,
@@ -555,17 +562,16 @@
       149
     ],
     "attributes": [
-      84,
-      82,
-      88,
       87,
-      60,
-      66
+      85,
+      90,
+      90,
+      62,
+      68
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 28600,
-    "price": 0,
-    "resourceId": 117704821,
+    "price": 71500,
+    "resourceId": 134482037,
     "assetId": 264309
   }
 }

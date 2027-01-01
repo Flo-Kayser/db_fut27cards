@@ -1,48 +1,6 @@
 {
   "clubName": "Al Ahli",
   "players": {
-    "50543876": {
-      "name": "Ivan Toney",
-      "cardName": "Toney",
-      "originalVersionId": "3",
-      "clubId": 112387,
-      "leagueId": 350,
-      "countryId": 14,
-      "versionId": "3",
-      "rating": 85,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "ST"
-      ],
-      "playStyles": [
-        20,
-        29,
-        4,
-        6
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        82,
-        86,
-        75,
-        82,
-        54,
-        86
-      ],
-      "hasDynamicImage": true,
-      "price": 14250,
-      "resourceId": 50543876,
-      "assetId": 212228
-    },
     "50570193": {
       "name": "Feras Al Brikan",
       "cardName": "Al Brikan",
@@ -151,7 +109,7 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 15250,
+      "price": 17750,
       "resourceId": 50571130,
       "assetId": 239482
     },
@@ -215,9 +173,54 @@
         88
       ],
       "hasDynamicImage": true,
-      "price": 66000,
+      "price": 79500,
       "resourceId": 50578905,
       "assetId": 247257
+    },
+    "117652740": {
+      "name": "Ivan Toney",
+      "cardName": "Toney",
+      "originalVersionId": "52",
+      "clubId": 112387,
+      "leagueId": 350,
+      "countryId": 14,
+      "versionId": "52",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        1,
+        20,
+        28,
+        4
+      ],
+      "playStylesPlus": [
+        6
+      ],
+      "rolesPlus": [
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        86,
+        89,
+        77,
+        85,
+        58,
+        88
+      ],
+      "hasDynamicImage": true,
+      "price": 0,
+      "resourceId": 117652740,
+      "assetId": 212228
     }
   }
 }

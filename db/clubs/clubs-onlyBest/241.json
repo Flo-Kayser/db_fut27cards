@@ -39,7 +39,7 @@
         79
       ],
       "hasDynamicImage": false,
-      "price": 900,
+      "price": 700,
       "resourceId": 74462,
       "assetId": 74462
     },
@@ -123,7 +123,7 @@
         59
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 1900,
       "resourceId": 88043,
       "assetId": 88043
     },
@@ -197,7 +197,7 @@
         71
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 800,
       "resourceId": 213661,
       "assetId": 213661
     },
@@ -292,7 +292,7 @@
         82
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 1500,
       "resourceId": 245037,
       "assetId": 245037
     },
@@ -331,7 +331,7 @@
         84
       ],
       "hasDynamicImage": false,
-      "price": 2600,
+      "price": 3400,
       "resourceId": 259532,
       "assetId": 259532
     },
@@ -459,7 +459,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 500,
+      "price": 700,
       "resourceId": 265600,
       "assetId": 265600
     },
@@ -499,7 +499,7 @@
         81
       ],
       "hasDynamicImage": false,
-      "price": 2000,
+      "price": 3000,
       "resourceId": 278046,
       "assetId": 278046
     },
@@ -660,7 +660,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 39750,
+      "price": 48750,
       "resourceId": 50542162,
       "assetId": 210514
     },
@@ -728,7 +728,7 @@
         87
       ],
       "hasDynamicImage": true,
-      "price": 418000,
+      "price": 427000,
       "resourceId": 50560350,
       "assetId": 228702
     },
@@ -825,7 +825,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 68350,
+      "sbcPrice": 93600,
       "price": 0,
       "resourceId": 50573134,
       "assetId": 241486
@@ -863,7 +863,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 700,
       "resourceId": 50573319,
       "assetId": 241671
     },
@@ -987,63 +987,9 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 1605000,
+      "price": 1585000,
       "resourceId": 50583502,
       "assetId": 251854
-    },
-    "50608827": {
-      "name": "Fermín",
-      "cardName": "Fermín",
-      "originalVersionId": "3",
-      "clubId": 241,
-      "leagueId": 53,
-      "countryId": 45,
-      "versionId": "3",
-      "rating": 86,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 3,
-      "preferredPosition": "CM",
-      "possiblePositions": [
-        "CAM",
-        "CM",
-        "LM"
-      ],
-      "playStyles": [
-        13,
-        22,
-        26,
-        8,
-        9
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        118,
-        119,
-        120,
-        121,
-        122,
-        127,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134
-      ],
-      "attributes": [
-        83,
-        85,
-        82,
-        86,
-        65,
-        75
-      ],
-      "hasDynamicImage": true,
-      "price": 16250,
-      "resourceId": 50608827,
-      "assetId": 277179
     },
     "67340730": {
       "name": "Rodri",
@@ -1095,7 +1041,7 @@
         86
       ],
       "hasDynamicImage": true,
-      "price": 634000,
+      "price": 617000,
       "resourceId": 67340730,
       "assetId": 231866
     },
@@ -1162,7 +1108,7 @@
         72
       ],
       "hasDynamicImage": true,
-      "price": 40000,
+      "price": 43500,
       "resourceId": 67360716,
       "assetId": 251852
     },
@@ -1213,7 +1159,7 @@
         76
       ],
       "hasDynamicImage": true,
-      "price": 173000,
+      "price": 192000,
       "resourceId": 84129044,
       "assetId": 242964
     },
@@ -1271,47 +1217,46 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 314000,
+      "price": 320000,
       "resourceId": 84137934,
       "assetId": 251854
     },
-    "100896715": {
-      "name": "Raphinha",
-      "cardName": "Raphinha",
-      "originalVersionId": "151",
+    "117717691": {
+      "name": "Fermín",
+      "cardName": "Fermín",
+      "originalVersionId": "52",
       "clubId": 241,
       "leagueId": 53,
-      "countryId": 54,
-      "versionId": "151",
-      "rating": 90,
-      "preferredFoot": "Left",
-      "weakFoot": 5,
+      "countryId": 45,
+      "versionId": "52",
+      "rating": 88,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
       "skillMoves": 4,
       "preferredPosition": "CAM",
       "possiblePositions": [
         "CAM",
+        "CM",
         "LM",
-        "LW",
-        "RM",
-        "RW",
-        "ST"
+        "LW"
       ],
       "playStyles": [
-        0,
-        21,
+        13,
+        22,
+        24,
         6,
         7,
-        8,
         9
       ],
       "playStylesPlus": [
-        20
+        8
       ],
       "rolesPlus": [
-        123,
-        124,
-        125,
-        126,
+        118,
+        119,
+        120,
+        121,
+        122,
         127,
         128,
         129,
@@ -1320,29 +1265,23 @@
         132,
         133,
         134,
-        135,
-        136,
-        137,
         138,
         139,
-        140,
-        141,
-        142,
-        143,
-        144
+        140
       ],
       "attributes": [
-        93,
+        87,
         88,
-        90,
-        89,
-        57,
-        79
+        85,
+        88,
+        74,
+        84
       ],
       "hasDynamicImage": true,
-      "price": 3740000,
-      "resourceId": 100896715,
-      "assetId": 233419
+      "sbcPrice": 25300,
+      "price": 0,
+      "resourceId": 117717691,
+      "assetId": 277179
     },
     "117718155": {
       "name": "Lamine Yamal",
@@ -1405,19 +1344,19 @@
         73
       ],
       "hasDynamicImage": true,
-      "price": 1968000,
+      "price": 2010000,
       "resourceId": 117718155,
       "assetId": 277643
     },
-    "134451147": {
+    "201560011": {
       "name": "Raphinha",
       "cardName": "Raphinha",
-      "originalVersionId": "3",
+      "originalVersionId": "52",
       "clubId": 241,
       "leagueId": 53,
       "countryId": 54,
-      "versionId": "3",
-      "rating": 90,
+      "versionId": "52",
+      "rating": 91,
       "preferredFoot": "Left",
       "weakFoot": 4,
       "skillMoves": 4,
@@ -1433,13 +1372,13 @@
       "playStyles": [
         0,
         2,
+        20,
         21,
         23,
-        26,
-        6
+        25
       ],
       "playStylesPlus": [
-        25
+        6
       ],
       "rolesPlus": [
         123,
@@ -1466,16 +1405,16 @@
         144
       ],
       "attributes": [
-        93,
-        88,
+        94,
         89,
-        89,
-        57,
-        80
+        91,
+        90,
+        60,
+        81
       ],
       "hasDynamicImage": true,
-      "price": 1154000,
-      "resourceId": 134451147,
+      "price": 2532000,
+      "resourceId": 201560011,
       "assetId": 233419
     }
   }

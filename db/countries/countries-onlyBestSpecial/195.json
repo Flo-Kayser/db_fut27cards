@@ -40,7 +40,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 49500,
+    "price": 54500,
     "resourceId": 266801,
     "assetId": 266801
   },
@@ -105,56 +105,9 @@
       72
     ],
     "hasDynamicImage": false,
-    "price": 12000,
+    "price": 13750,
     "resourceId": 50401825,
     "assetId": 70177
-  },
-  "50571678": {
-    "name": "Ellie Carpenter",
-    "cardName": "Carpenter",
-    "originalVersionId": "3",
-    "clubId": 116010,
-    "leagueId": 2216,
-    "countryId": 195,
-    "versionId": "3",
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "RB",
-    "possiblePositions": [
-      "RB",
-      "RM"
-    ],
-    "playStyles": [
-      15,
-      16,
-      21
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      103,
-      104,
-      105,
-      106,
-      123,
-      124,
-      125,
-      126,
-      146
-    ],
-    "attributes": [
-      86,
-      52,
-      80,
-      79,
-      82,
-      85
-    ],
-    "hasDynamicImage": true,
-    "price": 13750,
-    "resourceId": 50571678,
-    "assetId": 240030
   },
   "50584116": {
     "name": "Al Hassan Touré",
@@ -216,7 +169,7 @@
       81
     ],
     "hasDynamicImage": true,
-    "price": 14250,
+    "price": 16500,
     "resourceId": 50584116,
     "assetId": 252468
   },
@@ -339,5 +292,57 @@
     "price": 0,
     "resourceId": 83937492,
     "assetId": 51412
+  },
+  "117680542": {
+    "name": "Ellie Carpenter",
+    "cardName": "Carpenter",
+    "originalVersionId": "52",
+    "clubId": 116010,
+    "leagueId": 2216,
+    "countryId": 195,
+    "versionId": "52",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 4,
+    "preferredPosition": "RB",
+    "possiblePositions": [
+      "RB",
+      "RM"
+    ],
+    "playStyles": [
+      12,
+      14,
+      15,
+      17,
+      20,
+      27
+    ],
+    "playStylesPlus": [
+      21
+    ],
+    "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      123,
+      124,
+      125,
+      126,
+      146
+    ],
+    "attributes": [
+      90,
+      56,
+      84,
+      83,
+      88,
+      89
+    ],
+    "hasDynamicImage": true,
+    "price": 76000,
+    "resourceId": 117680542,
+    "assetId": 240030
   }
 }

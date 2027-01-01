@@ -194,7 +194,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 18250,
+      "price": 15750,
       "resourceId": 50589048,
       "assetId": 257400
     },
@@ -256,7 +256,7 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 14250,
+      "price": 15750,
       "resourceId": 50600926,
       "assetId": 269278
     },
@@ -360,7 +360,7 @@
         80
       ],
       "hasDynamicImage": false,
-      "price": 12500,
+      "price": 13250,
       "resourceId": 50608931,
       "assetId": 277283
     },
@@ -401,22 +401,22 @@
         82
       ],
       "hasDynamicImage": true,
-      "price": 14500,
+      "price": 15750,
       "resourceId": 67308779,
       "assetId": 199915
     },
-    "84076845": {
+    "100854061": {
       "name": "Pascal Groß",
       "cardName": "Groß",
-      "originalVersionId": "43",
+      "originalVersionId": "52",
       "clubId": 1808,
       "leagueId": 13,
       "countryId": 21,
-      "versionId": "43",
-      "rating": 84,
+      "versionId": "52",
+      "rating": 90,
       "preferredFoot": "Right",
       "weakFoot": 4,
-      "skillMoves": 3,
+      "skillMoves": 4,
       "preferredPosition": "CDM",
       "possiblePositions": [
         "CDM",
@@ -425,12 +425,14 @@
       "playStyles": [
         10,
         11,
-        12,
+        16,
         2,
-        3,
+        20,
+        9
+      ],
+      "playStylesPlus": [
         8
       ],
-      "playStylesPlus": [],
       "rolesPlus": [
         114,
         115,
@@ -444,17 +446,16 @@
         149
       ],
       "attributes": [
-        76,
-        79,
-        88,
         83,
-        77,
-        79
+        85,
+        93,
+        90,
+        84,
+        85
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 21850,
-      "price": 0,
-      "resourceId": 84076845,
+      "price": 421000,
+      "resourceId": 100854061,
       "assetId": 190765
     }
   }

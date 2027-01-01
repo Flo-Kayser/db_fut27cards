@@ -40,7 +40,7 @@
       82
     ],
     "hasDynamicImage": false,
-    "price": 64000,
+    "price": 72000,
     "resourceId": 5454,
     "assetId": 5454
   },
@@ -88,7 +88,7 @@
       69
     ],
     "hasDynamicImage": false,
-    "price": 12750,
+    "price": 14250,
     "resourceId": 8473,
     "assetId": 8473
   },
@@ -138,7 +138,7 @@
       80
     ],
     "hasDynamicImage": false,
-    "price": 110000,
+    "price": 127000,
     "resourceId": 28765,
     "assetId": 28765
   },
@@ -181,7 +181,7 @@
       83
     ],
     "hasDynamicImage": false,
-    "price": 15750,
+    "price": 15000,
     "resourceId": 150418,
     "assetId": 150418
   },
@@ -224,7 +224,7 @@
       90
     ],
     "hasDynamicImage": false,
-    "price": 44500,
+    "price": 51500,
     "resourceId": 261593,
     "assetId": 261593
   },
@@ -277,7 +277,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 12000,
     "resourceId": 50401685,
     "assetId": 70037
   },
@@ -371,7 +371,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 75000,
+    "price": 89000,
     "resourceId": 50407930,
     "assetId": 76282
   },
@@ -458,7 +458,7 @@
       50
     ],
     "hasDynamicImage": true,
-    "price": 15500,
+    "price": 17250,
     "resourceId": 50412102,
     "assetId": 80454
   },
@@ -604,7 +604,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 15750,
     "resourceId": 50503697,
     "assetId": 172049
   },
@@ -673,7 +673,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 16500,
     "resourceId": 50523966,
     "assetId": 192318
   },
@@ -779,7 +779,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 431000,
+    "price": 425000,
     "resourceId": 50536571,
     "assetId": 204923
   },
@@ -824,9 +824,68 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 12750,
+    "price": 12250,
     "resourceId": 50539510,
     "assetId": 207862
+  },
+  "50544270": {
+    "name": "Joshua Kimmich",
+    "cardName": "Kimmich",
+    "originalVersionId": "52",
+    "clubId": 21,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "52",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "CDM",
+    "possiblePositions": [
+      "CDM",
+      "CM",
+      "RB"
+    ],
+    "playStyles": [
+      10,
+      12,
+      16,
+      17,
+      24,
+      28
+    ],
+    "playStylesPlus": [
+      9
+    ],
+    "rolesPlus": [
+      103,
+      104,
+      105,
+      106,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      146,
+      149
+    ],
+    "attributes": [
+      83,
+      74,
+      91,
+      85,
+      87,
+      80
+    ],
+    "hasDynamicImage": true,
+    "price": 92000,
+    "resourceId": 50544270,
+    "assetId": 212622
   },
   "50547170": {
     "name": "Alexander Schlager",
@@ -864,7 +923,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 18000,
+    "price": 18500,
     "resourceId": 50547170,
     "assetId": 215522
   },
@@ -922,7 +981,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 17500,
+    "price": 18000,
     "resourceId": 50547923,
     "assetId": 216275
   },
@@ -977,7 +1036,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 21500,
+    "price": 18000,
     "resourceId": 50548002,
     "assetId": 216354
   },
@@ -1019,7 +1078,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 12250,
+    "price": 11750,
     "resourceId": 50555345,
     "assetId": 223697
   },
@@ -1079,7 +1138,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 266000,
+    "price": 250000,
     "resourceId": 50557023,
     "assetId": 225375
   },
@@ -1140,6 +1199,52 @@
     "price": 0,
     "resourceId": 50560461,
     "assetId": 228813
+  },
+  "50561124": {
+    "name": "Waldemar Anton",
+    "cardName": "Anton",
+    "originalVersionId": "52",
+    "clubId": 22,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "52",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 2,
+    "preferredPosition": "CB",
+    "possiblePositions": [
+      "CB"
+    ],
+    "playStyles": [
+      14,
+      15,
+      16,
+      18,
+      19,
+      9
+    ],
+    "playStylesPlus": [
+      17
+    ],
+    "rolesPlus": [
+      111,
+      112,
+      113,
+      148
+    ],
+    "attributes": [
+      81,
+      53,
+      74,
+      73,
+      91,
+      91
+    ],
+    "hasDynamicImage": true,
+    "price": 70500,
+    "resourceId": 50561124,
+    "assetId": 229476
   },
   "50561539": {
     "name": "Julian Ryerson",
@@ -1305,7 +1410,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "price": 29750,
+    "price": 31250,
     "resourceId": 50568125,
     "assetId": 236477
   },
@@ -1427,7 +1532,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 24500,
+    "price": 27000,
     "resourceId": 50574527,
     "assetId": 242879
   },
@@ -1476,7 +1581,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 13750,
     "resourceId": 50575824,
     "assetId": 244176
   },
@@ -1532,7 +1637,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 14250,
     "resourceId": 50576038,
     "assetId": 244390
   },
@@ -1639,7 +1744,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 14500,
     "resourceId": 50578266,
     "assetId": 246618
   },
@@ -1686,7 +1791,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 76500,
+    "price": 83500,
     "resourceId": 50579467,
     "assetId": 247819
   },
@@ -1741,7 +1846,7 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 166000,
+    "price": 184000,
     "resourceId": 50579475,
     "assetId": 247827
   },
@@ -1796,7 +1901,7 @@
       76
     ],
     "hasDynamicImage": true,
-    "price": 12000,
+    "price": 11500,
     "resourceId": 50584757,
     "assetId": 253109
   },
@@ -1856,7 +1961,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 644000,
+    "price": 703000,
     "resourceId": 50588438,
     "assetId": 256790
   },
@@ -1994,7 +2099,7 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 21250,
+    "price": 24500,
     "resourceId": 50588597,
     "assetId": 256949
   },
@@ -2066,7 +2171,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 13250,
+    "price": 14500,
     "resourceId": 50589188,
     "assetId": 257540
   },
@@ -2164,7 +2269,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 16500,
+    "price": 18250,
     "resourceId": 50593513,
     "assetId": 261865
   },
@@ -2212,7 +2317,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 13000,
+    "price": 13500,
     "resourceId": 50593786,
     "assetId": 262138
   },
@@ -2273,7 +2378,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 12250,
     "resourceId": 50595413,
     "assetId": 263765
   },
@@ -2320,7 +2425,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14250,
     "resourceId": 50597660,
     "assetId": 266012
   },
@@ -2368,64 +2473,9 @@
       75
     ],
     "hasDynamicImage": true,
-    "price": 68000,
+    "price": 81500,
     "resourceId": 50601349,
     "assetId": 269701
-  },
-  "50601353": {
-    "name": "Derry Scherhant",
-    "cardName": "Scherhant",
-    "originalVersionId": "3",
-    "clubId": 25,
-    "leagueId": 19,
-    "countryId": 21,
-    "versionId": "3",
-    "rating": 80,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 4,
-    "preferredPosition": "LM",
-    "possiblePositions": [
-      "CAM",
-      "LM",
-      "LW",
-      "ST"
-    ],
-    "playStyles": [
-      21,
-      22,
-      7
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133,
-      134,
-      138,
-      139,
-      140,
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      86,
-      78,
-      75,
-      83,
-      37,
-      74
-    ],
-    "hasDynamicImage": true,
-    "price": 16000,
-    "resourceId": 50601353,
-    "assetId": 269705
   },
   "50602612": {
     "name": "Jobe Bellingham",
@@ -2475,7 +2525,7 @@
       88
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 22800,
+    "sbcPrice": 31200,
     "price": 0,
     "resourceId": 50602612,
     "assetId": 270964
@@ -2591,7 +2641,7 @@
       72
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 11500,
     "resourceId": 50606677,
     "assetId": 275029
   },
@@ -2800,7 +2850,7 @@
       62
     ],
     "hasDynamicImage": true,
-    "price": 8500,
+    "price": 10000,
     "resourceId": 50609709,
     "assetId": 278061
   },
@@ -2842,7 +2892,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 11750,
+    "price": 12500,
     "resourceId": 50610428,
     "assetId": 278780
   },
@@ -2960,7 +3010,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14250,
     "resourceId": 67181023,
     "assetId": 72159
   },
@@ -3046,7 +3096,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 396000,
+    "price": 387000,
     "resourceId": 67310990,
     "assetId": 202126
   },
@@ -3088,7 +3138,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 16250,
+    "price": 15250,
     "resourceId": 67316655,
     "assetId": 207791
   },
@@ -3132,7 +3182,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 28000,
+    "price": 29500,
     "resourceId": 67324305,
     "assetId": 215441
   },
@@ -3343,7 +3393,7 @@
       80
     ],
     "hasDynamicImage": true,
-    "price": 17500,
+    "price": 19250,
     "resourceId": 67371523,
     "assetId": 262659
   },
@@ -3391,7 +3441,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 20000,
+    "price": 23000,
     "resourceId": 67371770,
     "assetId": 262906
   },
@@ -3610,7 +3660,7 @@
       77
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 122550,
+    "sbcPrice": 167700,
     "price": 0,
     "resourceId": 83967724,
     "assetId": 81644
@@ -3657,7 +3707,7 @@
       86
     ],
     "hasDynamicImage": true,
-    "price": 84500,
+    "price": 96000,
     "resourceId": 84052756,
     "assetId": 166676
   },
@@ -3707,54 +3757,9 @@
       89
     ],
     "hasDynamicImage": true,
-    "price": 357000,
+    "price": 246000,
     "resourceId": 84067863,
     "assetId": 181783
-  },
-  "84091511": {
-    "name": "Niclas Füllkrug",
-    "cardName": "Füllkrug",
-    "originalVersionId": "42",
-    "clubId": 38,
-    "leagueId": 19,
-    "countryId": 21,
-    "versionId": "42",
-    "rating": 86,
-    "preferredFoot": "Right",
-    "weakFoot": 4,
-    "skillMoves": 3,
-    "preferredPosition": "ST",
-    "possiblePositions": [
-      "ST"
-    ],
-    "playStyles": [
-      2,
-      24,
-      29,
-      4,
-      5,
-      6
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      141,
-      142,
-      143,
-      144
-    ],
-    "attributes": [
-      78,
-      91,
-      81,
-      88,
-      62,
-      90
-    ],
-    "hasDynamicImage": true,
-    "sbcPrice": 7350,
-    "price": 0,
-    "resourceId": 84091511,
-    "assetId": 205431
   },
   "84115638": {
     "name": "Dayot Upamecano",
@@ -3804,7 +3809,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 142000,
+    "price": 134000,
     "resourceId": 84115638,
     "assetId": 229558
   },
@@ -3864,6 +3869,52 @@
     "resourceId": 84133907,
     "assetId": 247827
   },
+  "100868727": {
+    "name": "Niclas Füllkrug",
+    "cardName": "Füllkrug",
+    "originalVersionId": "52",
+    "clubId": 38,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "52",
+    "rating": 90,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      2,
+      20,
+      22,
+      4,
+      6
+    ],
+    "playStylesPlus": [
+      29
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      84,
+      93,
+      85,
+      91,
+      67,
+      93
+    ],
+    "hasDynamicImage": true,
+    "price": 322000,
+    "resourceId": 100868727,
+    "assetId": 205431
+  },
   "100911123": {
     "name": "Michael Olise",
     "cardName": "Olise",
@@ -3915,9 +3966,69 @@
       71
     ],
     "hasDynamicImage": true,
-    "price": 389000,
+    "price": 383000,
     "resourceId": 100911123,
     "assetId": 247827
+  },
+  "117710217": {
+    "name": "Derry Scherhant",
+    "cardName": "Scherhant",
+    "originalVersionId": "52",
+    "clubId": 25,
+    "leagueId": 19,
+    "countryId": 21,
+    "versionId": "52",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "LW",
+    "possiblePositions": [
+      "CAM",
+      "LM",
+      "LW",
+      "ST"
+    ],
+    "playStyles": [
+      20,
+      22,
+      6,
+      7,
+      8
+    ],
+    "playStylesPlus": [
+      21
+    ],
+    "rolesPlus": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      90,
+      86,
+      85,
+      86,
+      41,
+      76
+    ],
+    "hasDynamicImage": true,
+    "sbcPrice": 9100,
+    "price": 0,
+    "resourceId": 117710217,
+    "assetId": 269705
   },
   "134450139": {
     "name": "Christopher Nkunku",
@@ -3962,7 +4073,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 13500,
+    "price": 14000,
     "resourceId": 134450139,
     "assetId": 232411
   },
@@ -4017,7 +4128,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 230000,
+    "price": 237000,
     "resourceId": 134458812,
     "assetId": 241084
   },
@@ -4075,7 +4186,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 299000,
+    "price": 331000,
     "resourceId": 134480591,
     "assetId": 262863
   }

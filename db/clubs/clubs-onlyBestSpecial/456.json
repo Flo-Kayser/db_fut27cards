@@ -56,30 +56,32 @@
       "resourceId": 50525442,
       "assetId": 193794
     },
-    "117515210": {
+    "134292426": {
       "name": "Yassir Zabiri",
       "cardName": "Zabiri",
-      "originalVersionId": "86",
+      "originalVersionId": "52",
       "clubId": 456,
       "leagueId": 53,
       "countryId": 129,
-      "versionId": "86",
-      "rating": 86,
+      "versionId": "52",
+      "rating": 91,
       "preferredFoot": "Left",
-      "weakFoot": 3,
-      "skillMoves": 3,
+      "weakFoot": 4,
+      "skillMoves": 4,
       "preferredPosition": "ST",
       "possiblePositions": [
         "ST"
       ],
       "playStyles": [
         0,
+        13,
         20,
         21,
-        25,
+        25
+      ],
+      "playStylesPlus": [
         6
       ],
-      "playStylesPlus": [],
       "rolesPlus": [
         141,
         142,
@@ -87,17 +89,16 @@
         144
       ],
       "attributes": [
-        90,
-        87,
-        78,
-        87,
-        43,
-        77
+        93,
+        91,
+        84,
+        91,
+        48,
+        82
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 11350,
-      "price": 0,
-      "resourceId": 117515210,
+      "price": 790000,
+      "resourceId": 134292426,
       "assetId": 74698
     }
   }

@@ -1,15 +1,15 @@
 {
   "clubName": "Toulouse FC",
   "players": {
-    "50600296": {
+    "117709160": {
       "name": "Selen Altunkulak",
       "cardName": "Altunkulak",
-      "originalVersionId": "3",
+      "originalVersionId": "52",
       "clubId": 132831,
       "leagueId": 2218,
       "countryId": 48,
-      "versionId": "3",
-      "rating": 80,
+      "versionId": "52",
+      "rating": 86,
       "preferredFoot": "Right",
       "weakFoot": 4,
       "skillMoves": 3,
@@ -21,11 +21,16 @@
         "ST"
       ],
       "playStyles": [
-        0,
+        12,
+        13,
+        2,
         20,
-        3
+        7,
+        8
       ],
-      "playStylesPlus": [],
+      "playStylesPlus": [
+        0
+      ],
       "rolesPlus": [
         127,
         128,
@@ -44,16 +49,16 @@
         144
       ],
       "attributes": [
-        84,
-        82,
-        76,
-        84,
-        67,
-        65
+        90,
+        88,
+        85,
+        90,
+        73,
+        71
       ],
       "hasDynamicImage": true,
-      "price": 17500,
-      "resourceId": 50600296,
+      "price": 11750,
+      "resourceId": 117709160,
       "assetId": 268648
     }
   }

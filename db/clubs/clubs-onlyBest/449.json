@@ -31,7 +31,7 @@
         60
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 450,
       "resourceId": 74717,
       "assetId": 74717
     },
@@ -65,7 +65,7 @@
         64
       ],
       "hasDynamicImage": false,
-      "price": 250,
+      "price": 2100,
       "resourceId": 76740,
       "assetId": 76740
     },
@@ -334,7 +334,7 @@
         73
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 800,
       "resourceId": 241184,
       "assetId": 241184
     },
@@ -377,7 +377,7 @@
         70
       ],
       "hasDynamicImage": false,
-      "price": 750,
+      "price": 650,
       "resourceId": 241867,
       "assetId": 241867
     },
@@ -458,47 +458,9 @@
         65
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 750,
       "resourceId": 246608,
       "assetId": 246608
-    },
-    "246657": {
-      "name": "Álvaro Valles",
-      "cardName": "Álvaro Valles",
-      "originalVersionId": "0",
-      "clubId": 449,
-      "leagueId": 53,
-      "countryId": 45,
-      "versionId": "2002",
-      "rating": 77,
-      "preferredFoot": "Right",
-      "weakFoot": 4,
-      "skillMoves": 1,
-      "preferredPosition": "GK",
-      "possiblePositions": [
-        "GK"
-      ],
-      "playStyles": [
-        30,
-        31,
-        32
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        45
-      ],
-      "attributes": [
-        77,
-        76,
-        77,
-        79,
-        41,
-        77
-      ],
-      "hasDynamicImage": false,
-      "price": 700,
-      "resourceId": 246657,
-      "assetId": 246657
     },
     "252324": {
       "name": "Riquelme",
@@ -583,7 +545,7 @@
         58
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 650,
       "resourceId": 252865,
       "assetId": 252865
     },
@@ -659,7 +621,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 650,
+      "price": 800,
       "resourceId": 258534,
       "assetId": 258534
     },
@@ -700,7 +662,7 @@
         78
       ],
       "hasDynamicImage": false,
-      "price": 1100,
+      "price": 750,
       "resourceId": 267430,
       "assetId": 267430
     },
@@ -776,7 +738,7 @@
         76
       ],
       "hasDynamicImage": false,
-      "price": 200,
+      "price": 300,
       "resourceId": 273849,
       "assetId": 273849
     },
@@ -823,7 +785,7 @@
         81
       ],
       "hasDynamicImage": true,
-      "price": 21750,
+      "price": 29750,
       "resourceId": 50568682,
       "assetId": 237034
     },
@@ -869,9 +831,52 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 18000,
+      "price": 20500,
       "resourceId": 50577550,
       "assetId": 245902
+    },
+    "50578305": {
+      "name": "Álvaro Valles",
+      "cardName": "Álvaro Valles",
+      "originalVersionId": "52",
+      "clubId": 449,
+      "leagueId": 53,
+      "countryId": 45,
+      "versionId": "52",
+      "rating": 87,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 1,
+      "preferredPosition": "GK",
+      "possiblePositions": [
+        "GK"
+      ],
+      "playStyles": [
+        10,
+        30,
+        32,
+        35
+      ],
+      "playStylesPlus": [
+        31
+      ],
+      "rolesPlus": [
+        101,
+        102,
+        145
+      ],
+      "attributes": [
+        87,
+        86,
+        87,
+        89,
+        53,
+        87
+      ],
+      "hasDynamicImage": true,
+      "price": 13250,
+      "resourceId": 50578305,
+      "assetId": 246657
     },
     "50596080": {
       "name": "Abde",
@@ -917,7 +922,7 @@
         75
       ],
       "hasDynamicImage": true,
-      "price": 18000,
+      "price": 19500,
       "resourceId": 50596080,
       "assetId": 264432
     },

@@ -97,7 +97,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 96000,
+    "price": 127000,
     "resourceId": 50414884,
     "assetId": 83236
   },
@@ -154,7 +154,7 @@
       74
     ],
     "hasDynamicImage": true,
-    "price": 52000,
+    "price": 54000,
     "resourceId": 50502381,
     "assetId": 170733
   },
@@ -198,7 +198,7 @@
       78
     ],
     "hasDynamicImage": true,
-    "price": 61500,
+    "price": 58500,
     "resourceId": 50520076,
     "assetId": 188428
   },
@@ -243,7 +243,7 @@
       87
     ],
     "hasDynamicImage": true,
-    "price": 12000,
+    "price": 12750,
     "resourceId": 50557156,
     "assetId": 225508
   },
@@ -353,7 +353,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 16500,
+    "price": 17000,
     "resourceId": 50562586,
     "assetId": 230938
   },
@@ -403,7 +403,7 @@
       65
     ],
     "hasDynamicImage": true,
-    "price": 14500,
+    "price": 16500,
     "resourceId": 50562620,
     "assetId": 230972
   },
@@ -502,7 +502,7 @@
       84
     ],
     "hasDynamicImage": true,
-    "price": 16750,
+    "price": 17000,
     "resourceId": 50591213,
     "assetId": 259565
   },
@@ -548,55 +548,6 @@
     "resourceId": 50602179,
     "assetId": 270531
   },
-  "50608167": {
-    "name": "Bernadette Amani",
-    "cardName": "Amani",
-    "originalVersionId": "3",
-    "clubId": 115995,
-    "leagueId": 2215,
-    "countryId": 108,
-    "versionId": "3",
-    "rating": 80,
-    "preferredFoot": "Right",
-    "weakFoot": 3,
-    "skillMoves": 3,
-    "preferredPosition": "CDM",
-    "possiblePositions": [
-      "CDM",
-      "CM"
-    ],
-    "playStyles": [
-      16,
-      17,
-      20,
-      28
-    ],
-    "playStylesPlus": [],
-    "rolesPlus": [
-      114,
-      115,
-      116,
-      117,
-      118,
-      119,
-      120,
-      121,
-      122,
-      149
-    ],
-    "attributes": [
-      75,
-      55,
-      74,
-      74,
-      80,
-      81
-    ],
-    "hasDynamicImage": true,
-    "price": 15250,
-    "resourceId": 50608167,
-    "assetId": 276519
-  },
   "50611505": {
     "name": "Richard Kone",
     "cardName": "Kone",
@@ -639,7 +590,7 @@
       83
     ],
     "hasDynamicImage": true,
-    "price": 15000,
+    "price": 16500,
     "resourceId": 50611505,
     "assetId": 279857
   },
@@ -776,7 +727,7 @@
       79
     ],
     "hasDynamicImage": true,
-    "price": 13750,
+    "price": 14750,
     "resourceId": 67386042,
     "assetId": 277178
   },
@@ -822,7 +773,7 @@
       91
     ],
     "hasDynamicImage": true,
-    "price": 186000,
+    "price": 184000,
     "resourceId": 83917512,
     "assetId": 31432
   },
@@ -880,8 +831,61 @@
       92
     ],
     "hasDynamicImage": true,
-    "price": 351000,
+    "price": 332000,
     "resourceId": 117460801,
     "assetId": 20289
+  },
+  "117717031": {
+    "name": "Bernadette Amani",
+    "cardName": "Amani",
+    "originalVersionId": "52",
+    "clubId": 115995,
+    "leagueId": 2215,
+    "countryId": 108,
+    "versionId": "52",
+    "rating": 87,
+    "preferredFoot": "Right",
+    "weakFoot": 3,
+    "skillMoves": 3,
+    "preferredPosition": "CDM",
+    "possiblePositions": [
+      "CDM",
+      "CM"
+    ],
+    "playStyles": [
+      11,
+      16,
+      17,
+      20,
+      8,
+      9
+    ],
+    "playStylesPlus": [
+      28
+    ],
+    "rolesPlus": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      149
+    ],
+    "attributes": [
+      83,
+      62,
+      82,
+      82,
+      87,
+      88
+    ],
+    "hasDynamicImage": true,
+    "price": 14000,
+    "resourceId": 117717031,
+    "assetId": 276519
   }
 }

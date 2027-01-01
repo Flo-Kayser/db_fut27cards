@@ -37,35 +37,37 @@
         80
       ],
       "hasDynamicImage": true,
-      "price": 18000,
+      "price": 18500,
       "resourceId": 50547170,
       "assetId": 215522
     },
-    "84091511": {
+    "100868727": {
       "name": "Niclas Füllkrug",
       "cardName": "Füllkrug",
-      "originalVersionId": "42",
+      "originalVersionId": "52",
       "clubId": 38,
       "leagueId": 19,
       "countryId": 21,
-      "versionId": "42",
-      "rating": 86,
+      "versionId": "52",
+      "rating": 90,
       "preferredFoot": "Right",
       "weakFoot": 4,
-      "skillMoves": 3,
+      "skillMoves": 4,
       "preferredPosition": "ST",
       "possiblePositions": [
         "ST"
       ],
       "playStyles": [
+        0,
         2,
-        24,
-        29,
+        20,
+        22,
         4,
-        5,
         6
       ],
-      "playStylesPlus": [],
+      "playStylesPlus": [
+        29
+      ],
       "rolesPlus": [
         141,
         142,
@@ -73,17 +75,16 @@
         144
       ],
       "attributes": [
-        78,
+        84,
+        93,
+        85,
         91,
-        81,
-        88,
-        62,
-        90
+        67,
+        93
       ],
       "hasDynamicImage": true,
-      "sbcPrice": 7350,
-      "price": 0,
-      "resourceId": 84091511,
+      "price": 322000,
+      "resourceId": 100868727,
       "assetId": 205431
     }
   }

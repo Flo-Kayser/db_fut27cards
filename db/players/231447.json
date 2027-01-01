@@ -30,7 +30,7 @@
       68
     ],
     "hasDynamicImage": false,
-    "price": 650,
+    "price": 700,
     "resourceId": 231447,
     "assetId": 231447,
     "originalVersionId": 0
@@ -110,7 +110,7 @@
       70
     ],
     "hasDynamicImage": true,
-    "price": 15750,
+    "price": 16750,
     "resourceId": 67340311,
     "assetId": 231447,
     "originalVersionId": 3
@@ -152,11 +152,55 @@
       71
     ],
     "hasDynamicImage": true,
-    "sbcPrice": 21600,
+    "sbcPrice": 29300,
     "price": 0,
     "resourceId": 134449175,
     "assetId": 231447,
     "originalVersionId": 114
+  },
+  "151226391": {
+    "clubId": 52,
+    "leagueId": 31,
+    "countryId": 34,
+    "versionId": "52",
+    "rating": 89,
+    "preferredFoot": "Right",
+    "weakFoot": 4,
+    "skillMoves": 4,
+    "preferredPosition": "ST",
+    "possiblePositions": [
+      "ST"
+    ],
+    "playStyles": [
+      0,
+      1,
+      20,
+      22,
+      25,
+      6
+    ],
+    "playStylesPlus": [
+      21
+    ],
+    "rolesPlus": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "attributes": [
+      91,
+      90,
+      80,
+      90,
+      42,
+      75
+    ],
+    "hasDynamicImage": true,
+    "price": 330000,
+    "resourceId": 151226391,
+    "assetId": 231447,
+    "originalVersionId": 52
   },
   "cardName": "Malen",
   "name": "Donyell Malen"

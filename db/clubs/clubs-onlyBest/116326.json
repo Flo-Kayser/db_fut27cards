@@ -177,7 +177,7 @@
         45
       ],
       "hasDynamicImage": false,
-      "price": 1000,
+      "price": 3600,
       "resourceId": 81549,
       "assetId": 81549
     },
@@ -385,7 +385,7 @@
         75
       ],
       "hasDynamicImage": false,
-      "price": 700,
+      "price": 750,
       "resourceId": 264725,
       "assetId": 264725
     },
@@ -622,55 +622,9 @@
         84
       ],
       "hasDynamicImage": true,
-      "price": 17000,
+      "price": 18000,
       "resourceId": 50411878,
       "assetId": 80230
-    },
-    "50416920": {
-      "name": "Felicia Schröder",
-      "cardName": "Schröder",
-      "originalVersionId": "3",
-      "clubId": 116326,
-      "leagueId": 2222,
-      "countryId": 46,
-      "versionId": "3",
-      "rating": 82,
-      "preferredFoot": "Right",
-      "weakFoot": 3,
-      "skillMoves": 3,
-      "preferredPosition": "ST",
-      "possiblePositions": [
-        "CAM",
-        "ST"
-      ],
-      "playStyles": [
-        2,
-        22,
-        25
-      ],
-      "playStylesPlus": [],
-      "rolesPlus": [
-        131,
-        132,
-        133,
-        134,
-        141,
-        142,
-        143,
-        144
-      ],
-      "attributes": [
-        83,
-        84,
-        68,
-        83,
-        29,
-        73
-      ],
-      "hasDynamicImage": true,
-      "price": 15250,
-      "resourceId": 50416920,
-      "assetId": 85272
     },
     "50572365": {
       "name": "Lineth Beerensteyn",
@@ -729,7 +683,7 @@
         78
       ],
       "hasDynamicImage": true,
-      "price": 35500,
+      "price": 34250,
       "resourceId": 50572365,
       "assetId": 240717
     },
@@ -973,7 +927,7 @@
         77
       ],
       "hasDynamicImage": true,
-      "price": 18750,
+      "price": 20000,
       "resourceId": 50597057,
       "assetId": 265409
     },
@@ -1078,7 +1032,7 @@
         70
       ],
       "hasDynamicImage": true,
-      "price": 51500,
+      "price": 53000,
       "resourceId": 50604801,
       "assetId": 273153
     },
@@ -1135,6 +1089,57 @@
       "price": 15250,
       "resourceId": 50609600,
       "assetId": 277952
+    },
+    "117525784": {
+      "name": "Felicia Schröder",
+      "cardName": "Schröder",
+      "originalVersionId": "52",
+      "clubId": 116326,
+      "leagueId": 2222,
+      "countryId": 46,
+      "versionId": "52",
+      "rating": 88,
+      "preferredFoot": "Right",
+      "weakFoot": 4,
+      "skillMoves": 4,
+      "preferredPosition": "ST",
+      "possiblePositions": [
+        "CAM",
+        "ST"
+      ],
+      "playStyles": [
+        0,
+        11,
+        22,
+        25,
+        6,
+        7
+      ],
+      "playStylesPlus": [
+        2
+      ],
+      "rolesPlus": [
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144
+      ],
+      "attributes": [
+        89,
+        90,
+        76,
+        90,
+        35,
+        81
+      ],
+      "hasDynamicImage": true,
+      "price": 29500,
+      "resourceId": 117525784,
+      "assetId": 85272
     }
   }
 }
